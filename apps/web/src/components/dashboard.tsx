@@ -43,12 +43,22 @@ export function UniqueTable({initial="",mode="catalog"}:{initial?:string;mode?:s
 
 function Rates(){
  const {feed}=usePrices(),[days,set]=useState("7D");
+ const [hourly,setHourly]=useState<{league:string;points:{hour:number;mirror:number|null;exalted:number|null}[]}>(),[hourError,setHourError]=useState(false);
+ const league=feed?.league;
+ useEffect(()=>{
+ if(days!=="24H"||!league)return;
+ const ctrl=new AbortController();
+ const load=()=>{setHourError(false);fetch("/api/economy/hourly?league="+encodeURIComponent(league),{signal:ctrl.signal}).then(async r=>{if(!r.ok)throw Error();const data=await r.json();if(!ctrl.signal.aborted)setHourly(data)}).catch(()=>{if(!ctrl.signal.aborted)setHourError(true)})};
+ load();const timer=setInterval(load,300000);return()=>{ctrl.abort();clearInterval(timer)};
+ },[days,league]);
+ const points=hourly?.league===league?hourly?.points:undefined;
  const pair=["mirror","exalted"].map(id=>feed?.currencies.find(c=>c.id===id));
- const prices=pair.map((r,k)=>r?series(r).slice(-parseInt(days)).map(n=>k?1/n:n):[]);
- const normalized=prices.map(arr=>arr.map(n=>pct(n,arr.find(Number.isFinite)!)));
- return <Card title="Currency trends" icon={<Activity/>} actions={<SegmentedControl label="Period" value={days} onChange={set} options={["3D","7D"].map(value=>({value,label:value}))}/>}>
+ const prices=days==="24H"?["mirror","exalted"].map(key=>(points??[]).map(p=>(key==="mirror"?p.mirror:p.exalted)??NaN)):pair.map((r,k)=>r?series(r).slice(-parseInt(days)).map(n=>k?1/n:n):[]);
+ const normalized=prices.map(arr=>arr.map(n=>pct(n,(days==="24H"?arr[0]:arr.find(Number.isFinite))!)));
+ return <Card title="Currency trends" icon={<Activity/>} actions={<SegmentedControl label="Period" value={days} onChange={set} options={["24H","3D","7D"].map(value=>({value,label:value}))}/>}>
  <div className="pair">{prices.map((s,i)=><div key={i}><small><i/>{i?"Exalted per Divine":"Divines per Mirror"}</small><strong>{fmt(s.at(-1)!)}</strong> <Badge n={normalized[i]!.at(-1)!}/></div>)}</div>
- <Plot values={normalized[0]!} second={normalized[1]!} unit="%"/>
+ {days==="24H"&&!points?<p className="note">{hourError?"Hourly history unavailable. Select 24H again to retry.":"Loading hourly GGG history…"}</p>:<Plot values={normalized[0]!} second={normalized[1]!} unit="%" labels={days==="24H"?points?.map(p=>new Date(p.hour*1000).toLocaleTimeString("en-GB",{hour:"2-digit",minute:"2-digit",timeZone:"UTC"})+" UTC"):undefined}/>}
+ {days==="24H"&&points&&<p className="note">GGG hourly trades · {points.filter(p=>p.mirror!==null||p.exalted!==null).length}/{points.length} snapshots · Missing hours are not estimated.{hourError?" Refresh failed.":""}</p>}
  <Link className="more" href="/market">Currency exchange <ArrowRight size={14}/></Link>
  </Card>
 }
