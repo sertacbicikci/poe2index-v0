@@ -61,7 +61,7 @@ function useEconomy() {
       if (!result.league || !result.divineQuotes.length || (league && result.league !== league)) throw Error("No rates available");
       if (current) { setData(result); setStatus("ready"); }
     }).catch(() => { if (current) setStatus("error"); }).finally(() => window.clearTimeout(timeout));
-    const interval = window.setInterval(retry, 15 * 60_000);
+    const interval = window.setInterval(retry, 5 * 60_000);
     return () => { current = false; controller.abort(); window.clearInterval(interval); window.clearTimeout(timeout); };
   }, [league, attempt]);
   const items = useMemo(() => {
