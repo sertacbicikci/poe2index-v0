@@ -26,7 +26,7 @@ const categories = ["UniqueWeapons", "UniqueArmours", "UniqueAccessories", "Uniq
 const baseUrl = "https://poe.ninja/poe2/api/economy";
 
 async function getCurrentLeague(): Promise<string | null> {
-  const response = await fetch(`${baseUrl}/leagues`, { headers: { Accept: "application/json", "User-Agent": "PoE2-Companion-Hub/0.1 (economy lookup)" }, next: { revalidate: 900 } });
+  const response = await fetch(`${baseUrl}/leagues`, { headers: { Accept: "application/json", "User-Agent": "PoE2-Companion-Hub/0.1 (economy lookup)" }, next: { revalidate: 300 } });
   if (!response.ok) return null;
   const leagues = await response.json() as LeagueReply[];
   return leagues.find((league) => !/standard|hardcore|ssf/i.test(league.id))?.id ?? null;
@@ -42,7 +42,7 @@ export async function GET(request: Request) {
     const [categoryReplies, exchangeReply] = await Promise.all([
       Promise.all(categories.map(async (type) => {
         const url = `${baseUrl}/stash/current/item/overview?${new URLSearchParams({ league, type })}`;
-        const response = await fetch(url, { headers, next: { revalidate: 900 },signal:AbortSignal.timeout(12000) }).catch(()=>null);
+        const response = await fetch(url, { headers, next: { revalidate: 300 },signal:AbortSignal.timeout(12000) }).catch(()=>null);
         if (!response?.ok) return [];
         const data = await response.json() as ItemReply;
         return (data.lines ?? []).map(line => ({
@@ -52,7 +52,7 @@ export async function GET(request: Request) {
           mods: line.explicitModifiers?.flatMap(m=>m.statIds??[])??[], series: line.sparkLine?.data??[], type
         }));
       })),
-      fetch(`${baseUrl}/exchange/current/overview?${new URLSearchParams({ league, type: "Currency" })}`, { headers, next: { revalidate: 900 } })
+      fetch(`${baseUrl}/exchange/current/overview?${new URLSearchParams({ league, type: "Currency" })}`, { headers, next: { revalidate: 300 } })
         .then(async (response) => response.ok ? await response.json() as ExchangeReply : null)
         .catch(() => null),
     ]);
@@ -66,9 +66,10 @@ export async function GET(request: Request) {
       source: "poe.ninja PoE2 economy estimates",
       league,
       snapshotAt: new Date().toISOString(),
+      partial: categoryReplies.some(rows => rows.length === 0),
       referenceCurrency: primary?.name ?? (primaryId || "league reference currency"),
       currencies, items: items.sort((a,b)=>b.count-a.count),
-    }, { headers: { "Cache-Control": "public, s-maxage=900, stale-while-revalidate=1800" } });
+    }, { headers: { "Cache-Control": "public, s-maxage=300, stale-while-revalidate=600" } });
   } catch (error) {
     const message = error instanceof Error ? error.message : "Unknown upstream error";
     return Response.json({ error: `Could not load PoE2 unique estimates: ${message}` }, { status: 502 });
