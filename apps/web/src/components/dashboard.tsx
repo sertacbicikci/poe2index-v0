@@ -43,15 +43,27 @@ export function UniqueTable({initial="",mode="catalog"}:{initial?:string;mode?:s
 
 function Rates(){
  const {feed}=usePrices(),[days,set]=useState("7D");
- const [hourly,setHourly]=useState<{league:string;period:string;points:{hour:number;mirror:number|null;exalted:number|null}[]}>(),[hourError,setHourError]=useState(false);
+ type History={league:string;points:{hour:number;mirror:number|null;exalted:number|null}[]};
+ const [history,setHistory]=useState<Record<string,History>>({}),[errors,setErrors]=useState<Record<string,boolean>>({});
  const league=feed?.league;
  useEffect(()=>{
  if(!league)return;
  const ctrl=new AbortController();
- const load=()=>{setHourError(false);fetch("/api/economy/hourly?league="+encodeURIComponent(league)+"&period="+days,{signal:ctrl.signal}).then(async r=>{if(!r.ok)throw Error();const data=await r.json();if(!ctrl.signal.aborted)setHourly({...data,period:days})}).catch(()=>{if(!ctrl.signal.aborted)setHourError(true)})};
- load();const timer=setInterval(load,300000);return()=>{ctrl.abort();clearInterval(timer)};
- },[days,league]);
- const points=hourly?.league===league&&hourly?.period===days?hourly?.points:undefined;
+ const load=async(period:string)=>{
+ const key=league+":"+period;
+ try{
+ const r=await fetch("/api/economy/hourly?league="+encodeURIComponent(league)+"&period="+period,{signal:ctrl.signal});
+ if(!r.ok)throw Error();
+ const data=await r.json() as History;
+ if(!ctrl.signal.aborted){setHistory(prev=>({...prev,[key]:data}));setErrors(prev=>({...prev,[key]:false}));}
+ }catch{if(!ctrl.signal.aborted)setErrors(prev=>({...prev,[key]:true}));}
+ };
+ const refresh=async()=>{await load("7D");if(ctrl.signal.aborted)return;await load("24H");if(!ctrl.signal.aborted)await load("3D");};
+ void refresh();const timer=setInterval(refresh,300000);return()=>{ctrl.abort();clearInterval(timer)};
+ },[league]);
+ const key=league+":"+days;
+ const points=history[key]?.points;
+ const hourError=errors[key]??false;
  const prices=["mirror","exalted"].map(key=>(points??[]).map(p=>(key==="mirror"?p.mirror:p.exalted)??NaN));
  const normalized=prices.map(arr=>arr.map(n=>pct(n,arr[0]!)));
  return <Card title="Currency trends" icon={<Activity/>} actions={<SegmentedControl label="Period" value={days} onChange={set} options={["24H","3D","7D"].map(value=>({value,label:value}))}/>}>
