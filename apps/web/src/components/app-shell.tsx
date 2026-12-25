@@ -89,8 +89,8 @@ function SiteHeader() {
 
   return <header className="masthead" onKeyDown={event => { if (event.key === "Escape") setMenu(false); }}>
     <div className="wrap mast-inner">
-      <Link href="/" className="wordmark" aria-label="PoE2 Companion Hub home" onClick={() => setMenu(false)}>
-        <img src="/images/sigil.svg" width="42" height="46" alt=""/><span>Exile<span>Hub</span></span>
+      <Link href="/" className="wordmark" aria-label="PoE2Index home" onClick={() => setMenu(false)}>
+        <img src="/images/sigil.svg" width="42" height="46" alt=""/><span>PoE2<span>Index</span></span>
       </Link>
       <nav aria-label="Main" id="primary-nav" className={menu ? "primary-nav expanded" : "primary-nav"}>
         {nav.map(item => {
@@ -125,7 +125,7 @@ export function AppShell({ children }: { children: ReactNode }) {
       <main className="page-body">{children}</main></Prices>
       <footer className="site-footer"><div className="wrap">
         <img src="/images/sigil.svg" alt="" width="25" height="28"/>
-        <span>PoE2 Companion Hub · Independent fan project. Not affiliated with Grinding Gear Games.</span>
+        <span>PoE2Index · Independent fan project. Not affiliated with Grinding Gear Games.</span>
         <a href="#page-top">Back to top <ArrowUp size={14}/></a>
       </div></footer>
     </div>
