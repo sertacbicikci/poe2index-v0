@@ -64,15 +64,18 @@ function QuickExchange(){
  const orb=trackedOrbs.find(o=>o.id===id);
  return <label className="variable-currency">{orb&&<img width={28} height={28} src={currencyIcon(orb.metadataId)} alt=""/>}<select aria-label={label} value={id} onChange={e=>change(e.target.value)}>{!choices.some(o=>o.id===id)&&<option value={id}>{orb?.name??id} (unavailable)</option>}{choices.map(o=><option key={o.id} value={o.id}>{o.name}</option>)}</select></label>;
  };
- return <Card title="Quick Currency Exchange" icon={<ArrowRightLeft/>}>
+ return <Card title="Quick Exchange" icon={<ArrowRightLeft/>}>
  <div className="swap-fields">
- <div><span>You have</span><div className="swap-input"><input aria-label="Amount to convert" type="number" min="0" step="any" value={amount} onChange={e=>setAmount(e.target.value)}/>{field(from,setFrom,"From currency")}</div></div>
+ <div><span style={{fontSize:12,fontWeight:600}}>You pay</span><div className="swap-input"><input aria-label="Amount to convert" type="number" min="0" step="any" value={amount} onChange={e=>setAmount(e.target.value)}/>{field(from,setFrom,"From currency")}</div></div>
  <button type="button" className="swap-button" aria-label="Swap currencies" onClick={()=>{setFrom(to);setTo(from)}}><ArrowRightLeft size={19}/></button>
- <div><span>Estimated return</span><div className="swap-input"><output aria-live="polite">{valid?"≈ "+fmt(n*a/b):"—"}</output>{field(to,setTo,"To currency")}</div></div>
+ <div><span style={{fontSize:12,fontWeight:600}}>You receive (est.)</span><div className="swap-input"><output aria-live="polite">{valid?"≈ "+fmt(n*a/b):"—"}</output>{field(to,setTo,"To currency")}</div></div>
  </div>
- <div className="categories">{["divine","exalted","chaos","mirror"].filter(id=>choices.some(o=>o.id===id)).map(id=><button type="button" key={id} aria-pressed={to===id} onClick={()=>setTo(id)}>{trackedOrbs.find(o=>o.id===id)?.name}</button>)}</div>
- <p className="note">{valid?"1 "+(trackedOrbs.find(o=>o.id===from)?.name??from)+" ≈ "+fmt(a/b)+" "+(trackedOrbs.find(o=>o.id===to)?.name??to):"Rate or amount unavailable."} · poe.ninja estimates · {feed?.league}{error?" · Stale: refresh failed":busy?" · Checking rates…":feed?" · Checked "+new Date(feed.snapshotAt).toLocaleTimeString("en-GB",{hour:"2-digit",minute:"2-digit"}):""}. Actual trade rates may differ.</p>
- <Link className="more" href="/market">Full GGG Currency Exchange <ArrowRight size={14}/></Link>
+ <div style={{display:"flex",flexWrap:"wrap",alignItems:"center",gap:8,marginTop:16,marginBottom:12}}><small style={{marginRight:4}}>Quick select:</small>{["divine","exalted","chaos","mirror"].filter(id=>choices.some(o=>o.id===id)).map(id=><button type="button" style={{fontSize:12,padding:"6px 10px",borderRadius:8,border:"1px solid "+(to===id?"#b99555":"#303138"),background:to===id?"#30291e":"transparent",color:to===id?"#eac07a":"inherit"}} key={id} aria-pressed={to===id} onClick={()=>setTo(id)}>{trackedOrbs.find(o=>o.id===id)?.name}</button>)}</div>
+ <div style={{display:"flex",flexWrap:"wrap",justifyContent:"space-between",alignItems:"center",gap:8,marginTop:12}}>
+ <small style={{color:"var(--gold, #eac07a)"}}>{valid?"1 "+(trackedOrbs.find(o=>o.id===from)?.name??from)+" ≈ "+fmt(a/b)+" "+(trackedOrbs.find(o=>o.id===to)?.name??to):"Rate or amount unavailable"}</small>
+ <small title="Estimated market prices; actual trade rates may differ.">{error?"Stale rates":busy?"Updating…":"poe.ninja estimates"}{feed?" · "+new Date(feed.snapshotAt).toLocaleTimeString("en-GB",{hour:"2-digit",minute:"2-digit"}):""}</small>
+ </div>
+ <Link className="more" href="/market">View full exchange <ArrowRight size={14}/></Link>
  </Card>;
 }
 
