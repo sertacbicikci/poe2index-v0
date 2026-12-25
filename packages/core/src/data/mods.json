@@ -1,0 +1,190 @@
+[
+  {
+    "id": "bow-phys",
+    "itemClass": "Bows",
+    "name": "Adds Physical Damage",
+    "side": "prefix",
+    "tags": [
+      "damage",
+      "physical"
+    ],
+    "minItemLevel": 65,
+    "tierMin": 35,
+    "tierMax": 55,
+    "weight": 900
+  },
+  {
+    "id": "bow-skill",
+    "itemClass": "Bows",
+    "name": "+2 to Projectile Skills",
+    "side": "prefix",
+    "tags": [
+      "damage",
+      "skill"
+    ],
+    "minItemLevel": 78,
+    "tierMin": 2,
+    "tierMax": 2,
+    "weight": 260
+  },
+  {
+    "id": "bow-speed",
+    "itemClass": "Bows",
+    "name": "Attack Speed",
+    "side": "suffix",
+    "tags": [
+      "speed"
+    ],
+    "minItemLevel": 60,
+    "tierMin": 10,
+    "tierMax": 14,
+    "weight": 780
+  },
+  {
+    "id": "bow-crit",
+    "itemClass": "Bows",
+    "name": "Critical Damage Bonus",
+    "side": "suffix",
+    "tags": [
+      "critical",
+      "damage"
+    ],
+    "minItemLevel": 72,
+    "tierMin": 25,
+    "tierMax": 35,
+    "weight": 610
+  },
+  {
+    "id": "boots-life",
+    "itemClass": "Boots",
+    "name": "Maximum Life",
+    "side": "prefix",
+    "tags": [
+      "life",
+      "defence"
+    ],
+    "minItemLevel": 70,
+    "tierMin": 75,
+    "tierMax": 110,
+    "weight": 1000
+  },
+  {
+    "id": "boots-move",
+    "itemClass": "Boots",
+    "name": "Movement Speed",
+    "side": "suffix",
+    "tags": [
+      "speed"
+    ],
+    "minItemLevel": 65,
+    "tierMin": 25,
+    "tierMax": 35,
+    "weight": 900
+  },
+  {
+    "id": "boots-res",
+    "itemClass": "Boots",
+    "name": "Elemental Resistance",
+    "side": "suffix",
+    "tags": [
+      "resistance"
+    ],
+    "minItemLevel": 1,
+    "tierMin": 25,
+    "tierMax": 40,
+    "weight": 1200
+  },
+  {
+    "id": "ring-life",
+    "itemClass": "Rings",
+    "name": "Maximum Life",
+    "side": "prefix",
+    "tags": [
+      "life"
+    ],
+    "minItemLevel": 65,
+    "tierMin": 70,
+    "tierMax": 105,
+    "weight": 850
+  },
+  {
+    "id": "ring-chaos",
+    "itemClass": "Rings",
+    "name": "Chaos Resistance",
+    "side": "suffix",
+    "tags": [
+      "resistance",
+      "chaos"
+    ],
+    "minItemLevel": 60,
+    "tierMin": 20,
+    "tierMax": 35,
+    "weight": 700
+  },
+  {
+    "id": "ring-elemental",
+    "itemClass": "Rings",
+    "name": "Elemental Resistance",
+    "side": "suffix",
+    "tags": [
+      "resistance"
+    ],
+    "minItemLevel": 1,
+    "tierMin": 20,
+    "tierMax": 35,
+    "weight": 1100
+  },
+  {
+    "id": "armour-life",
+    "itemClass": "Body Armours",
+    "name": "Maximum Life",
+    "side": "prefix",
+    "tags": [
+      "life",
+      "defence"
+    ],
+    "minItemLevel": 70,
+    "tierMin": 90,
+    "tierMax": 130,
+    "weight": 1000
+  },
+  {
+    "id": "armour-rating",
+    "itemClass": "Body Armours",
+    "name": "Armour or Evasion Rating",
+    "side": "prefix",
+    "tags": [
+      "defence"
+    ],
+    "minItemLevel": 60,
+    "tierMin": 90,
+    "tierMax": 150,
+    "weight": 900
+  },
+  {
+    "id": "armour-res",
+    "itemClass": "Body Armours",
+    "name": "Elemental Resistance",
+    "side": "suffix",
+    "tags": [
+      "resistance"
+    ],
+    "minItemLevel": 1,
+    "tierMin": 25,
+    "tierMax": 40,
+    "weight": 1200
+  },
+  {
+    "id": "armour-attribute",
+    "itemClass": "Body Armours",
+    "name": "Attributes",
+    "side": "suffix",
+    "tags": [
+      "attribute"
+    ],
+    "minItemLevel": 1,
+    "tierMin": 25,
+    "tierMax": 45,
+    "weight": 700
+  }
+]

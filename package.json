@@ -1,0 +1,13 @@
+{
+  "name": "poe2-companion-hub",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": ["apps/*", "packages/*"],
+  "scripts": {
+    "dev": "npm run dev --workspace @poe2/web",
+    "build": "npm run build --workspace @poe2/web",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "test": "npm test --workspace @poe2/core"
+  },
+  "engines": { "node": ">=20" }
+}

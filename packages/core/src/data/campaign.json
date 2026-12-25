@@ -1,0 +1,65 @@
+{
+  "version": "poe2-1.0.0",
+  "acts": [
+    {
+      "act": 1,
+      "permanent": [
+        "+10% Cold Resistance (Beira)",
+        "+2 Weapon Set Passive Points (Crowbell)",
+        "+30 Spirit (King in the Mists)",
+        "+2 Weapon Set Passive Points (Una's Lute)",
+        "+20 maximum Life (Candlemass)"
+      ]
+    },
+    {
+      "act": 2,
+      "permanent": [
+        "+2 Weapon Set Passive Points (Kabala)",
+        "+2 Weapon Set Passive Points (Final Letter)",
+        "+10% Lightning Resistance (Sisters of Garukhan)",
+        "+1 Charm Slot and choose a Charm bonus (Relic altar)",
+        "Unlock an Ascendancy and gain 2 Ascendancy Points"
+      ]
+    },
+    {
+      "act": 3,
+      "permanent": [
+        "+2 Weapon Set Passive Points (Silverfist)",
+        "Choose a permanent defensive or resource bonus (Venom Draught)",
+        "+30 Spirit (Ignagduk)",
+        "+10% Fire Resistance (Blackjaw)",
+        "+2 Weapon Set Passive Points (Sacrificial Heart)",
+        "Gain 2 Ascendancy Points"
+      ]
+    },
+    {
+      "act": 4,
+      "permanent": [
+        "+2 Weapon Set Passive Points (Omniphobia)",
+        "+2 Weapon Set Passive Points (Yama the White)",
+        "+5% maximum Mana (Eye of Hinekora)",
+        "Choose one attribute or resistance bonus from each of three tattoos",
+        "Choose a permanent life or mana flask recovery bonus",
+        "Choose a permanent defensive Lesson"
+      ]
+    },
+    {
+      "act": 5,
+      "permanent": [
+        "+5% increased maximum Life (Mysterious Vial)",
+        "+2 Weapon Set Passive Points (Thrax)",
+        "+40 Spirit (Gemcrust Skull)",
+        "+2 Weapon Set Passive Points (Armando)"
+      ]
+    },
+    {
+      "act": 6,
+      "permanent": [
+        "+2 Weapon Set Passive Points (Oriana)",
+        "+2 Weapon Set Passive Points (Doryani)",
+        "Gain 2 Ascendancy Points (three-floor Sekhemas or qualifying 10-round Chaos trial)",
+        "Gain 2 Ascendancy Points (four-floor Sekhemas or Trialmaster)"
+      ]
+    }
+  ]
+}
