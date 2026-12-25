@@ -93,7 +93,7 @@ export function MarketDashboard({view}:{view:string}){
  const {feed,busy,error,refresh}=usePrices(),home=view==="overview",mirror=view==="mirror";
  return <div className="wrap desk">
  <div className="row headline"><h1>{home?"Economy":mirror?"Road to Mirror":"Market Movers"}</h1>
- <div className="row statusline" data-error={error}><span>{error?"Unavailable":busy?"Updating":"Updated"}</span>{feed&&<time>{new Date(feed.snapshotAt).toLocaleTimeString("en-GB",{hour:"2-digit",minute:"2-digit"})}</time>}<button aria-label="Refresh prices" disabled={busy} onClick={refresh}><RefreshCw size={16}/></button></div></div>
+ <div className="row statusline" data-error={error}><span>{error?(feed?"Stale · refresh failed":"Unavailable"):busy?"Updating":feed?.partial?"Partial feed":"Connected"}</span>{feed&&<time title="Last successful response, not upstream market timestamp">Checked {new Date(feed.snapshotAt).toLocaleTimeString("en-GB",{hour:"2-digit",minute:"2-digit"})}</time>}<button aria-label="Refresh prices" disabled={busy} onClick={refresh}><RefreshCw size={16}/></button></div></div>
  {home&&<div className="leaguebar"><Coins/><div><b>{feed?.league??"Path of Exile 2"}</b><small>Estimated league end · Mar 11 – Apr 11, 2027</small></div><Link href="/market?view=uniques">Unique prices <ArrowRight size={15}/></Link></div>}
  {error&&<p>Price feed unavailable. {feed?"Showing previous snapshot.":""} <button onClick={refresh}>Retry</button></p>}
  {!feed&&!error&&<p>Loading league prices…</p>}
