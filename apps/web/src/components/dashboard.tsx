@@ -57,7 +57,7 @@ function Rates(){
  const normalized=prices.map(arr=>arr.map(n=>pct(n,(days==="24H"?arr[0]:arr.find(Number.isFinite))!)));
  return <Card title="Currency trends" icon={<Activity/>} actions={<SegmentedControl label="Period" value={days} onChange={set} options={["24H","3D","7D"].map(value=>({value,label:value}))}/>}>
  <div className="pair">{prices.map((s,i)=><div key={i}><small><i/>{i?"Exalted per Divine":"Divines per Mirror"}</small><strong>{fmt(s.at(-1)!)}</strong> <Badge n={normalized[i]!.at(-1)!}/></div>)}</div>
- {days==="24H"&&!points?<p className="note">{hourError?"Hourly history unavailable. Select 24H again to retry.":"Loading hourly GGG history…"}</p>:<Plot values={normalized[0]!} second={normalized[1]!} unit="%" labels={days==="24H"?points?.map(p=>new Date(p.hour*1000).toLocaleTimeString("en-GB",{hour:"2-digit",minute:"2-digit",timeZone:"UTC"})+" UTC"):undefined}/>}
+ {days==="24H"&&!points?<p className="note">{hourError?"Hourly history unavailable. Select 24H again to retry.":"Loading hourly GGG history…"}</p>:<Plot values={normalized[0]!} second={normalized[1]!} unit="%" {...(days==="24H"&&points?{labels:points.map(p=>new Date(p.hour*1000).toLocaleTimeString("en-GB",{hour:"2-digit",minute:"2-digit",timeZone:"UTC"})+" UTC")}:{})}/>}
  {days==="24H"&&points&&<p className="note">GGG hourly trades · {points.filter(p=>p.mirror!==null||p.exalted!==null).length}/{points.length} snapshots · Missing hours are not estimated.{hourError?" Refresh failed.":""}</p>}
  <Link className="more" href="/market">Currency exchange <ArrowRight size={14}/></Link>
  </Card>
