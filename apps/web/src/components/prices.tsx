@@ -6,7 +6,7 @@ import Link from "next/link";
 
 export type Rate={id:string;price:number;series:(number|null)[]};
 export type Item=Omit<Rate,"id">&{id:number;name:string;slot:string;base:string;mods:string[];type:string;variant:string;icon:string;count:number};
-type Feed={items:Item[];currencies:Rate[];league:string;snapshotAt:string};
+type Feed={items:Item[];currencies:Rate[];league:string;snapshotAt:string;partial?:boolean};
 type Store={feed?:Feed|undefined;league:string;setLeague:(s:string)=>void;busy:boolean;error:boolean;refresh:()=>void;open:(i:Item)=>void};
 const Context=createContext<Store>(null!);
 export const usePrices=()=>useContext(Context);
@@ -24,7 +24,7 @@ export function Prices({children}:{children:ReactNode}){
     if(!r.ok)throw Error(); const f=await r.json() as Feed;
     if(!controller.signal.aborted)setFeed(f);
    }).catch(()=>{if(!controller.signal.aborted)fail(true)}).finally(()=>{if(!controller.signal.aborted)loading(false)});
-   const interval=setInterval(()=>tick(i=>i+1),900000);
+   const interval=setInterval(()=>tick(i=>i+1),300000);
    return ()=>{controller.abort();clearInterval(interval)};
  },[league,seq]);
  const active=league&&league!==feed?.league?undefined:feed;
