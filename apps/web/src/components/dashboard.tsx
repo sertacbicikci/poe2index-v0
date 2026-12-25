@@ -16,20 +16,23 @@ function stats(item:Item){
 }
 function Badge({n}:{n:number}){return Number.isFinite(n)?<ChangeBadge change={n} locale="en-US"/>:<span>—</span>}
 export function UniqueTable({initial="",mode="catalog"}:{initial?:string;mode?:string}){
- const {feed,open,error,refresh}=usePrices(),[q,set]=useState(initial),[tab,change]=useState("All"),[limit,more]=useState(25);
+ const {feed,open,error,refresh}=usePrices(),[q,set]=useState(initial),[tab,change]=useState("All"),[limit,more]=useState(25),[category,setCategory]=useState("All"),[period,setPeriod]=useState("24H");
  const catalog=mode==="catalog",compact=mode==="small",idx=filters.indexOf(tab);
  if(!feed)return <p>{error?<button onClick={refresh}>Prices unavailable · Retry</button>:"Loading prices…"}</p>;
  const matching=feed.items.filter(i=>[i.name,i.variant,i.slot,i.base].join(" ").toLowerCase().includes(q.trim().toLowerCase()));
- const pool=catalog?matching:Array.from(new Map(feed.items.filter(i=>!i.variant).reverse().map(i=>[i.name,i])).values()).sort((a,b)=>b.count-a.count).slice(0,40);
- const rows=pool.map(stats).filter(r=>catalog||Number.isFinite(r.day)&&[true,r.day>0,r.day<0,r.day>0&&r.prior>0,Math.abs(r.day)>=10&&Math.abs(r.day)>2*r.noise,r.day<=-20,r.discount<0][idx]);
+ const categories=Array.from(new Set(feed.items.map(i=>i.type))).sort();
+ const pool=catalog?matching:Array.from(new Map(matching.filter(i=>!i.variant&&i.count>=5&&(category==="All"||i.type===category)).reverse().map(i=>[i.name,i])).values()).sort((a,b)=>b.count-a.count);
+ const selectedPeriod=idx>=3?"24H":period;
+ const rows=pool.map(item=>{const r=stats(item);return !catalog&&selectedPeriod!=="24H"?{...r,day:pct(item.price,r.s.at(-(selectedPeriod==="3D"?4:8))!)}:r}).filter(r=>catalog||Number.isFinite(r.day)&&[true,r.day>0,r.day<0,r.day>0&&r.prior>0,Math.abs(r.day)>=10&&Math.abs(r.day)>2*r.noise,r.day<=-20,r.discount<0][idx]);
  if(!catalog)rows.sort((a,b)=>idx===6?a.discount-b.discount:idx===2||idx===5?a.day-b.day:idx===0||idx===4?Math.abs(b.day)-Math.abs(a.day):b.day-a.day);
  const select=(v:string)=>{change(v);more(25)};
  return <Card className="marketlist" title={catalog?"Unique prices":compact?"Market Movers":"Unique price movements"} icon={<Flame/>} actions={catalog?
  <label className="search-field"><Search size={16}/><input aria-label="Find a Unique" value={q} placeholder="Name, slot or base…" onChange={e=>{set(e.target.value);more(25)}}/></label>:
  compact?<SegmentedControl label="Direction" value={tab} options={filters.slice(0,3).map(value=>({value,label:value.replace("Top ","")}))} onChange={select}/>:undefined}>
  {!catalog&&!compact&&<div className="categories">{filters.map(f=><button key={f} aria-pressed={tab===f} onClick={()=>select(f)}>{f}</button>)}</div>}
- <p className="note">{catalog?matching.length+" items · Select an item for 14-day history.":"Top "+pool.length+" Uniques by listing count · "+notes[idx]}</p>
- <div className="ticker labels"><span>Item</span><span>Slot</span><span>Price</span><span>{idx===6?"vs avg":"Daily"}</span><span>Trend (7D)</span></div>
+ {!catalog&&!compact&&<div className="row" style={{flexWrap:"wrap",gap:12}}><label>Category <select value={category} onChange={e=>{setCategory(e.target.value);more(25)}}><option>All</option>{categories.map(c=><option key={c} value={c}>{c.replace("Unique","Unique ")}</option>)}</select></label><label>Period <select value={selectedPeriod} disabled={idx>=3} onChange={e=>{setPeriod(e.target.value);more(25)}}>{["24H","3D","7D"].map(p=><option key={p}>{p}</option>)}</select></label><label className="search-field"><Search size={16}/><input aria-label="Find mover" value={q} placeholder="Find item…" onChange={e=>{set(e.target.value);more(25)}}/></label></div>}
+ <p className="note">{catalog?matching.length+" items · Select an item for 14-day history.":pool.length+" Uniques with at least 5 listings · "+rows.length+" matches · "+(selectedPeriod==="24H"?notes[idx]:"Ranked by "+selectedPeriod+" price movement.")}</p>
+ <div className="ticker labels"><span>Item</span><span>Slot</span><span>Price</span><span>{idx===6?"vs avg":catalog?"Daily":selectedPeriod}</span><span>Trend (7D)</span></div>
  {rows.slice(0,compact?6:limit).map(({item,s,day,discount})=>{
  const guides=related(item);
  return <button key={item.type+item.id} className="ticker" onClick={()=>open(item)}>
