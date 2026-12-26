@@ -1,0 +1,293 @@
+.forum {
+  padding: 32px 0 60px;
+  font-size: 14px;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+.forum
+  :is(
+    h1,
+    h2,
+    .fGold,
+    .fBar,
+    .fChip,
+    .fMeta,
+    .fTools,
+    nav,
+    article,
+    .fCount,
+    .fTools form
+  ) {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.forum h1 {
+  font-size: 28px;
+  font-weight: 680;
+  letter-spacing: -0.04em;
+  line-height: 1.24;
+}
+.forum h2 {
+  font-size: 15px;
+  font-weight: 630;
+  letter-spacing: -0.02em;
+}
+.forum h2 svg {
+  width: 17px;
+}
+.forum :is(h1, h2) svg,
+.forum a:hover,
+.forum nav [aria-current],
+.forum .fChip[aria-pressed="true"],
+.forum dt {
+  color: var(--gold);
+}
+.forum .fBar,
+.forum .fTools,
+.forum article {
+  justify-content: space-between;
+}
+.forum .fBar {
+  margin-bottom: 22px;
+}
+.forum .fGold {
+  width: fit-content;
+  border-radius: 9px;
+  background: var(--gold);
+  color: #201809 !important;
+  padding: 10px 16px;
+  font-weight: 680;
+  gap: 6px;
+}
+.forum .fGold:hover {
+  background: #ffd384;
+}
+.forum button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+.forum nav,
+.forum .fMeta,
+.forum .fTools {
+  flex-wrap: wrap;
+}
+.forum .fChip {
+  padding: 7px 14px;
+  border: 1px solid var(--line);
+  background: var(--card);
+  border-radius: 30px;
+  color: var(--sub);
+  font-weight: 540;
+  font-size: 13px;
+  gap: 5px;
+}
+.forum .fChip:is([aria-current], [aria-pressed="true"], :hover) {
+  background: #ffc45c10;
+  border-color: #ffc45c55;
+  color: var(--gold);
+}
+.forum .fNotice {
+  font-size: 13px;
+  color: var(--sub);
+  margin-top: 16px;
+}
+.forum .fGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 300px;
+  gap: 20px;
+  margin-top: 22px;
+  align-items: start;
+}
+.forum .fTools {
+  padding: 16px 20px;
+  color: var(--sub);
+  font-size: 13px;
+}
+.forum .fTools form {
+  max-width: 100%;
+  position: relative;
+}
+.forum .fTools button {
+  position: absolute;
+  right: 12px;
+}
+.forum .fTools input {
+  padding-right: 38px;
+}
+.forum .fTools nav {
+  gap: 16px;
+}
+.forum article {
+  border-top: 1px solid var(--line);
+  padding: 20px 22px;
+}
+.forum .fMain > a {
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: -0.022em;
+  display: block;
+  margin-top: 7px;
+}
+.forum .fMeta,
+.forum .fCount,
+.forum small {
+  font-size: 12px;
+  color: var(--sub);
+}
+.forum .fCount {
+  gap: 6px;
+  font-variant-numeric: tabular-nums;
+}
+.forum .fCount svg + svg,
+.forum .fCount svg:last-child {
+  margin-left: 8px;
+}
+.forum small {
+  display: block;
+  margin-top: 6px;
+}
+.forum .fMeta b {
+  background: #ffc45c13;
+  color: var(--gold);
+  border-radius: 5px;
+  font-weight: 570;
+  padding: 2px 7px;
+}
+.forum strong {
+  color: var(--up);
+}
+.forum aside {
+  display: grid;
+  gap: 15px;
+}
+.forum aside section,
+.forum.fTopic section,
+.forum dialog {
+  padding: 21px;
+}
+.forum aside a,
+.forum aside p,
+.forum .fEmpty p {
+  display: block;
+  font-size: 13px;
+  line-height: 1.65;
+  margin-top: 12px;
+  color: var(--sub);
+}
+.forum aside a:hover,
+.forum .fEmpty a,
+.forum.fTopic a {
+  color: var(--gold);
+}
+.forum .fEmpty {
+  padding: 40px 20px;
+  text-align: center;
+  border-top: 1px solid var(--line);
+}
+.forum .fEmpty h2 {
+  justify-content: center;
+}
+.forum .fEmpty p {
+  margin: 8px 0;
+}
+.forum :is(input, select, textarea) {
+  display: block;
+  width: 100%;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 9px 12px;
+  color: var(--fg);
+  font-size: 14px;
+}
+.forum :focus-visible {
+  outline: 2px solid var(--gold);
+}
+.forum fieldset {
+  min-width: 0;
+  border: 0;
+  padding: 0;
+  margin: 0;
+}
+.forum label {
+  display: grid;
+  gap: 5px;
+  margin: 12px 0;
+  color: var(--sub);
+  font-size: 13px;
+}
+.forum [role="alert"] {
+  color: var(--down);
+  margin-top: 10px;
+}
+.forum.fTopic {
+  max-width: 840px;
+  display: grid;
+  gap: 16px;
+}
+.forum.fTopic h1 {
+  display: block;
+  margin-top: 14px;
+}
+.forum.fTopic p,
+.forum dd {
+  white-space: pre-wrap;
+}
+.forum.fTopic p {
+  font-size: 15px;
+  color: #ccd2db;
+  line-height: 1.75;
+  margin: 18px 0;
+}
+.forum dl {
+  background: var(--bg);
+  margin-top: 16px;
+  padding: 14px;
+  border-radius: 10px;
+  display: grid;
+  gap: 10px;
+}
+.forum dt {
+  font-size: 12px;
+}
+@media (max-width: 900px) {
+  .forum .fGrid {
+    grid-template-columns: 100%;
+  }
+  .forum aside {
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  }
+}
+@media (max-width: 600px) {
+  .forum {
+    padding-top: 22px;
+  }
+  .forum h1 {
+    font-size: 23px;
+  }
+  .forum .fChip {
+    padding: 6px 10px;
+  }
+  .forum nav {
+    gap: 6px;
+  }
+  .forum article {
+    align-items: start;
+    flex-direction: column;
+    padding: 16px;
+  }
+  .forum .fTools {
+    padding: 14px;
+  }
+  .forum .fTools form {
+    width: 100%;
+  }
+  .forum .fTools nav {
+    font-size: 12px;
+    gap: 12px;
+  }
+  .forum :is(input, select, textarea) {
+    font-size: 16px;
+  }
+}

@@ -163,3 +163,18 @@ dialog:not(.hub-search){width:min(580px,94%);margin:auto}
 .statusline span:first-child{color:var(--sub)}
 .statusline[data-error=true] span:before{background:var(--down)}
 @media(max-width:650px){.headline h1{font-size:23px}.marketlist .tableTitle h2{font-size:18px}}
+
+/* Allow room for the Forum tab without wrapping the navigation. */
+@media(min-width:901px) and (max-width:1350px){
+ .mast-inner{gap:16px}
+ .primary-nav{gap:14px}
+ .header-actions>button:first-child{width:34px;padding:0;justify-content:center;background:none;border:none}
+ .header-actions kbd,.header-actions>button:first-child span,.header-rule{display:none}
+}
+@media(max-width:1120px){.primary-nav svg{display:none}}
+@media(max-width:1040px) and (min-width:901px){.header-actions .member-link span{display:none}}
+@media(max-width:500px){
+ .primary-nav{overflow-x:auto;scrollbar-width:thin}
+ .primary-nav a{font-size:clamp(11px,3.05vw,14px)}
+}
+@media(min-width:901px){.primary-nav a{white-space:nowrap}}

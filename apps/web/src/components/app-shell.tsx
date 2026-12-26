@@ -6,12 +6,12 @@ import { useEffect, useRef, useState, type ReactNode } from "react";
 import { ArrowRight, ArrowUp, Bell, Bookmark, ChevronRight, Menu, Search, UserRound, X } from "lucide-react";
 import { builds, trackedOrbs } from "@poe2/core";
 import { Prices, usePrices } from "./prices";
-import { Activity, Swords, Flame, Gem } from "lucide-react";
+import { Activity, Swords, Flame, Gem, MessagesSquare } from "lucide-react";
 import { SavedBuildsProvider, useSavedBuilds } from "./saved-builds";
 
 const nav = [
   {href:"/", label:"Economy", Icon:Activity}, {href:"/builds",label:"Builds",Icon:Swords},
-  {href:"/movers",label:"Market Movers",Icon:Flame}, {href:"/mirror",label:"Road to Mirror",Icon:Gem}
+  {href:"/movers",label:"Market Movers",Icon:Flame}, {href:"/mirror",label:"Road to Mirror",Icon:Gem}, {href:"/forum",label:"Forum",Icon:MessagesSquare}
 ];
 const destinations = [
   ...nav,

@@ -1,4 +1,6 @@
 import "server-only";
+import {remote,writable,loadRemote,saveRemote} from "./redis";
+import type { Thread } from "./forum";
 import { createHmac, randomBytes, randomUUID, scrypt as scryptCallback, timingSafeEqual } from "node:crypto";
 import { mkdir, readFile, rename, writeFile } from "node:fs/promises";
 import path from "node:path";
@@ -52,6 +54,7 @@ export interface MemberNotification {
   readAt?: string;
 }
 interface CommunityDatabase {
+  threads?: Thread[];
   users: CommunityUser[];
   posts: CommunityPost[];
   priceAlerts: MemberPriceAlert[];
@@ -63,9 +66,10 @@ const attempts = new Map<string, number[]>();
 
 async function readDatabase(): Promise<CommunityDatabase> {
   try {
+    if (remote) return JSON.parse((await loadRemote()) ?? '{"users":[],"posts":[],"priceAlerts":[],"notifications":[]}');
     const contents = await readFile(databasePath, "utf8");
     const parsed = JSON.parse(contents) as Partial<CommunityDatabase>;
-    return { users: parsed.users ?? [], posts: parsed.posts ?? [], priceAlerts: parsed.priceAlerts ?? [], notifications: parsed.notifications ?? [] };
+    return { ...(parsed.threads ? { threads: parsed.threads } : {}), users: parsed.users ?? [], posts: parsed.posts ?? [], priceAlerts: parsed.priceAlerts ?? [], notifications: parsed.notifications ?? [] };
   } catch (error) {
     if ((error as NodeJS.ErrnoException).code !== "ENOENT") throw error;
     return { users: [], posts: [], priceAlerts: [], notifications: [] };
@@ -77,6 +81,16 @@ export async function getDatabase(): Promise<CommunityDatabase> { return readDat
 export async function updateDatabase<T>(update: (database: CommunityDatabase) => T | Promise<T>): Promise<T> {
   let result!: T;
   const operation = mutationQueue.then(async () => {
+    if (!writable) throw Error("Configure persistent storage before enabling community writes.");
+    if (remote) {
+      for (let i=0;i<5;i++) {
+        const before = await loadRemote();
+        const database: CommunityDatabase = before ? JSON.parse(before) : {users:[],posts:[],priceAlerts:[],notifications:[]};
+        result = await update(database);
+        if (await saveRemote(before, JSON.stringify(database))) return;
+      }
+      throw Error("Concurrent changes, retry.");
+    }
     const database = await readDatabase();
     result = await update(database);
     await mkdir(path.dirname(databasePath), { recursive: true });
@@ -105,7 +119,7 @@ export async function verifyPassword(password: string, user: CommunityUser) {
 }
 
 function authSecret() { return process.env.COMMUNITY_AUTH_SECRET ?? ""; }
-export function hasSessionSecret() { return authSecret().length >= 32; }
+export function hasSessionSecret() { return writable && authSecret().length >= 32; }
 
 export function createSession(userId: string) {
   const secret = authSecret();
