@@ -1,0 +1,89 @@
+.site-footer .analytics-settings {
+  color: var(--sub);
+  font-size: 12px;
+  flex-shrink: 0;
+  padding: 6px 0;
+}
+.site-footer .analytics-settings:hover {
+  color: var(--gold);
+}
+.analytics-banner {
+  position: fixed;
+  bottom: 16px;
+  left: 16px;
+  right: 16px;
+  z-index: 100;
+  max-width: 940px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 18px 20px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--card);
+  color: var(--fg);
+  box-shadow: 0 8px 32px #0009;
+}
+.analytics-copy {
+  flex: 1;
+  min-width: 0;
+}
+.analytics-copy h2 {
+  font-weight: 650;
+  font-size: 15px;
+}
+.analytics-copy p,
+.analytics-copy small {
+  font-size: 12px;
+  line-height: 1.6;
+  color: var(--sub);
+  margin: 5px 0;
+}
+.site-footer .analytics-copy a {
+  display: inline-block;
+  margin: 0;
+  color: var(--gold);
+  font-size: 12px;
+}
+.analytics-copy small {
+  display: block;
+}
+.analytics-actions {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  gap: 8px;
+}
+.analytics-actions button {
+  border: 1px solid var(--line);
+  padding: 9px 15px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--fg);
+}
+.analytics-actions button:last-child {
+  background: var(--gold);
+  color: #201809;
+  border-color: var(--gold);
+}
+.analytics-banner button:focus-visible,
+.analytics-settings:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+}
+@media (max-width: 680px) {
+  .analytics-banner {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 14px;
+    bottom: 10px;
+    left: 10px;
+    right: 10px;
+    padding: 16px;
+  }
+  .analytics-actions button {
+    flex: 1;
+  }
+}
