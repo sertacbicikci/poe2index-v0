@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 
 // Set this public tracking ID via the environment or the site's configuration
 // once the owner has created the Google Analytics web data stream.
-const configuredMeasurementId = "";
+const configuredMeasurementId = "G-VQ0D71HF27";
 const measurementId =
   process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID?.trim() || configuredMeasurementId;
 const enabled =
