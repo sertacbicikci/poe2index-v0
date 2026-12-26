@@ -1,7 +1,6 @@
 "use client";
 import { useRef, useState, type ReactNode } from "react";
 import { useRouter } from "next/navigation";
-import Link from "next/link";
 import { Plus, X, ArrowBigUp, CheckCheck } from "lucide-react";
 import { categories, names, fields, type Category } from "@/lib/forum";
 import { usePrices, div } from "@/components/prices";
@@ -88,18 +87,15 @@ export function NewThread({
             <X size={18} />
           </button>
         </div>
-        {!member && ready ? (
-          <Link className="fGold" href="/community#member-access">
-            Sign in to post
-          </Link>
-        ) : (
+        {(
           <>
             {!ready && (
               <p className="fNotice">
-                Read-only preview · Posting opens when membership is available.
+                Read-only preview · Posting opens when storage is available.
               </p>
             )}
             <Submit action="thread">
+              {!member && <Nickname />}
               <label>
                 Category
                 <select
@@ -173,7 +169,7 @@ export function NewThread({
                 />
               </label>
               {cat === "Services" && <p>Listings close after 24 hours.</p>}
-              <button className="fGold" disabled={!ready || !member}>
+              <button className="fGold" disabled={!ready}>
                 Publish thread
               </button>
             </Submit>
@@ -183,9 +179,11 @@ export function NewThread({
     </>
   );
 }
-export function Reply({ id }: { id: string }) {
+function Nickname() { return <label>Nickname<input name="nickname" required minLength={2} maxLength={24} placeholder="Your nickname" /><small>Post as a guest. No account required.</small></label>; }
+export function Reply({ id, member }: { id: string; member: boolean }) {
   return (
     <Submit action="reply" id={id}>
+      {!member && <Nickname />}
       <label>
         Join the discussion
         <textarea

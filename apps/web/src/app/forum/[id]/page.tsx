@@ -100,14 +100,10 @@ export default async function Topic({ params }: Props) {
         <p>This listing is closed.</p>
       ) : !ready ? (
         <p>Read-only preview · Replies are currently unavailable.</p>
-      ) : user ? (
-        <section className="panel">
-          <Reply id={t.id} />
-        </section>
       ) : (
-        <Link className="fGold" href="/community#member-access">
-          Sign in to reply or vote
-        </Link>
+        <section className="panel">
+          <Reply id={t.id} member={!!user} />
+        </section>
       )}
     </div>
   );

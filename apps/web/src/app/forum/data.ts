@@ -2,8 +2,8 @@ import { headers } from "next/headers";
 import {
   getDatabase,
   getSessionUser,
-  hasSessionSecret,
 } from "@/lib/community-store";
+import { writable } from "@/lib/redis";
 import { starters } from "@/lib/forum";
 
 export async function forumData() {
@@ -18,7 +18,7 @@ export async function forumData() {
     return {
       threads: db.threads ?? starters(),
       user: user?.id,
-      ready: hasSessionSecret(),
+      ready: writable,
       offline: false,
     };
   } catch {

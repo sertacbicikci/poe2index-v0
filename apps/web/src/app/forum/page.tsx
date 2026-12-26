@@ -101,7 +101,7 @@ export default async function Forum({
         <p className="fNotice">
           {offline
             ? "Community storage is temporarily unavailable. Showing guides only."
-            : "Read-only preview · You can browse guides and preview thread templates. Posting opens when membership is available."}
+            : "Read-only preview · You can browse guides and preview thread templates. Posting opens when storage is available."}
         </p>
       )}
       <div className="fGrid">
