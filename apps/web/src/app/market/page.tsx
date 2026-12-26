@@ -9,3 +9,12 @@ export default async function Page({ searchParams }: { searchParams: Promise<Par
   const search = typeof params.search === "string" ? params.search : "";
   return <MarketPage view={view} initialTarget={target} initialQuery={search}/>;
 }
+
+import { seo } from "@/lib/seo";
+export async function generateMetadata({searchParams}: {searchParams: Promise<Params>}) {
+  const {view} = await searchParams;
+  if (view === "uniques") return seo("/market?view=uniques", "PoE 2 Unique Item Prices & Price History", "Look up Path of Exile 2 unique weapons, armour and accessories. Compare estimated Divine Orb prices and review recent trends.");
+  if (view === "farming") return seo("/market?view=farming", "PoE 2 Atlas Farming Strategies", "Explore Path of Exile 2 Atlas farming routes and compare strategies for earning currency in endgame maps.");
+  if (view === "alerts") return seo("/market?view=alerts", "PoE 2 Price Alerts", "Manage your Path of Exile 2 currency price alerts.", false);
+  return seo("/market", "PoE 2 Currency Exchange – Divine to Exalted Orb", "Convert Divine Orbs, Exalted Orbs and other Path of Exile 2 currencies. Compare league exchange rates and check recent price movements.");
+}

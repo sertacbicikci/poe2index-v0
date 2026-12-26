@@ -181,7 +181,7 @@ export function MarketPage({ view, initialTarget, initialQuery }: { view: string
   const active = tabs.find(t => t.id === view)?.id ?? "";
   return <div className="wrap inner-page">
     <header className="page-intro">
-      <div><div className="kicker">Path of Exile 2</div><h1>Economy</h1>
+      <div><div className="kicker">Path of Exile 2</div><h1>{tabs.find(t => t.id === active)?.label ?? "Currency exchange"}</h1>
         <p>Compare in-game rates, check a drop, or track a currency.</p>
       </div>
       {data && active !== "farming" && <select aria-label="League" disabled={market.status === "loading"} value={data.league}

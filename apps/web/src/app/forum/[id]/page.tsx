@@ -1,3 +1,4 @@
+import { seo } from "@/lib/seo";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { cache } from "react";
@@ -15,10 +16,7 @@ const load = cache(async (id: string) => {
 });
 export async function generateMetadata({ params }: Props) {
   const { t } = await load((await params).id);
-  return {
-    title: t.title + " · PoE2Index Forum",
-    description: t.body.slice(0, 155),
-  };
+  return seo("/forum/" + t.id, t.title, t.body.replace(/\s+/g, " ").slice(0, 155), !closed(t, Date.now()));
 }
 export default async function Topic({ params }: Props) {
   const { t, user, ready } = await load((await params).id);

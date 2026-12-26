@@ -1,3 +1,4 @@
+import { seo } from "@/lib/seo";
 import Link from "next/link";
 import {
   Activity,
@@ -19,11 +20,7 @@ import {
 import { NewThread, Quote } from "./controls";
 import { forumData } from "./data";
 import "./forum.css";
-export const metadata = {
-  title: "Forum · PoE2Index",
-  description:
-    "Discuss Path of Exile 2 markets, builds, crafting and farming strategies.",
-};
+export const metadata = seo("/forum", "PoE 2 Forum – Economy, Builds & Crafting", "Discuss Path of Exile 2 market trends, get build and crafting advice, compare farming results and find a party.");
 export default async function Forum({
   searchParams,
 }: {
