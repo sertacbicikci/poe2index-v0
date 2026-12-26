@@ -1,4 +1,5 @@
 "use client";
+import { slug } from "@/lib/slug";
 import {createContext,useContext,useEffect,useState,type ReactNode} from "react";
 import {builds,type BuildDefinition} from "@poe2/core";
 import {Modal} from "./reference";
@@ -69,6 +70,7 @@ function ItemDialog({item,league,close}:{item:Item;league:string;close:()=>void}
  <details><summary>{history.length} of 14 days available · Daily prices</summary>
  {values.map((v,i)=><div className="row" key={i}><span>{labels[i]}</span><span>{Number.isFinite(v)?div(v):"No record"}</span></div>)}</details></>:"Price history unavailable."}
  {!!links.length&&<><p>Related build baskets</p>{links.map(b=><Link key={b.id} className="block" onClick={close} href={"/builds/"+b.id}>{b.name} ↗</Link>)}</>}
+ <Link className="block gold" href={"/unique/"+slug(item.name)} onClick={close}>Full price history & variants →</Link>
  <p>poe.ninja · Listing estimates, in Divine Orbs</p></Modal>
 }
 
