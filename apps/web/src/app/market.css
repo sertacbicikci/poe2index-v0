@@ -178,3 +178,16 @@ dialog:not(.hub-search){width:min(580px,94%);margin:auto}
  .primary-nav a{font-size:clamp(11px,3.05vw,14px)}
 }
 @media(min-width:901px){.primary-nav a{white-space:nowrap}}
+
+.spikeRow{display:grid;grid-template-columns:minmax(0,1fr) 58px;align-items:stretch}
+.spikeRow .ticker{padding-right:8px}
+.spikeButton,.spikeLabel{border-top:1px solid var(--line);display:flex;align-items:center;justify-content:center;gap:4px;color:var(--sub);font-size:12px}
+.spikeButton:hover,.spikeButton:focus-visible,.spikeVotes button[aria-pressed=true]{background:#ffc45c12;color:var(--gold)}
+.spikePanel{overflow-wrap:anywhere;font-size:13px}
+.spikePanel h3{font-size:15px;font-weight:600;margin:16px 0 10px}
+.spikePanel .row{gap:10px;flex-wrap:wrap}
+.spikeVotes{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.spikeVotes button,.spikePanel input,.spikePanel select{border:1px solid var(--line);background:var(--bg);padding:10px;border-radius:9px;width:100%;margin-bottom:8px}
+.spikePanel form{margin-top:16px;color:var(--sub)}
+.spikeVotes button:disabled{cursor:default}
+@media(max-width:650px){.spikeRow{grid-template-columns:minmax(0,1fr) 42px}.spikeRow .ticker{grid-template-columns:minmax(0,1fr) 64px 73px;padding-inline:8px 3px}.spikeLabel,.spikeButton{font-size:11px}}

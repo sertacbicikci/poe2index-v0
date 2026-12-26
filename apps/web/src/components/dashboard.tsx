@@ -1,4 +1,5 @@
 "use client";
+import {useSpikes} from "./spikes";
 import Link from "next/link";
 import {useEffect,useState} from "react";
 import {Activity,ArrowRight,ArrowRightLeft,Flame,Gem,RefreshCw,Search,Coins} from "lucide-react";
@@ -18,6 +19,7 @@ function Badge({n}:{n:number}){return Number.isFinite(n)?<ChangeBadge change={n}
 export function UniqueTable({initial="",mode="catalog"}:{initial?:string;mode?:string}){
  const {feed,open,error,refresh}=usePrices(),[q,set]=useState(initial),[tab,change]=useState("All"),[limit,more]=useState(25),[category,setCategory]=useState("All"),[period,setPeriod]=useState("24H");
  const catalog=mode==="catalog",compact=mode==="small",idx=filters.indexOf(tab);
+ const spikes=useSpikes(catalog?"":feed?.league??"");
  if(!feed)return <p>{error?<button onClick={refresh}>Prices unavailable · Retry</button>:"Loading prices…"}</p>;
  const matching=feed.items.filter(i=>[i.name,i.variant,i.slot,i.base].join(" ").toLowerCase().includes(q.trim().toLowerCase()));
  const categories=Array.from(new Set(feed.items.map(i=>i.type))).sort();
@@ -32,13 +34,14 @@ export function UniqueTable({initial="",mode="catalog"}:{initial?:string;mode?:s
  {!catalog&&!compact&&<div className="categories">{filters.map(f=><button key={f} aria-pressed={tab===f} onClick={()=>select(f)}>{f}</button>)}</div>}
  {!catalog&&!compact&&<div className="row" style={{flexWrap:"wrap",gap:12}}><label>Category <select value={category} onChange={e=>{setCategory(e.target.value);more(25)}}><option>All</option>{categories.map(c=><option key={c} value={c}>{c.replace("Unique","Unique ")}</option>)}</select></label><label>Period <select value={selectedPeriod} disabled={idx>=3} onChange={e=>{setPeriod(e.target.value);more(25)}}>{["24H","3D","7D"].map(p=><option key={p}>{p}</option>)}</select></label><label className="search-field"><Search size={16}/><input aria-label="Find mover" value={q} placeholder="Find item…" onChange={e=>{set(e.target.value);more(25)}}/></label></div>}
  <p className="note">{catalog?matching.length+" items · Select an item for 14-day history.":pool.length+" Uniques with at least 5 listings · "+rows.length+" matches · "+(selectedPeriod==="24H"?notes[idx]:"Ranked by "+selectedPeriod+" price movement.")}</p>
- <div className="ticker labels"><span>Item</span><span>Slot</span><span>Price</span><span>{idx===6?"vs avg":catalog?"Daily":selectedPeriod}</span><span>Trend (7D)</span></div>
+ <div className={catalog?"":"spikeRow"}><div className="ticker labels"><span>Item</span><span>Slot</span><span>Price</span><span>{idx===6?"vs avg":catalog?"Daily":selectedPeriod}</span><span>Trend (7D)</span></div>{!catalog&&<span className="spikeLabel">Notes</span>}</div>
  {rows.slice(0,compact?6:limit).map(({item,s,day,discount})=>{
  const guides=related(item);
- return <button key={item.type+item.id} className="ticker" onClick={()=>open(item)}>
+ return <div key={item.type+item.id} className={catalog?"":"spikeRow"}><button className="ticker" onClick={()=>open(item)}>
  <span className="itemtitle"><ItemIcon item={item}/><span>{item.name}<small>{item.variant||item.base}{guides.length?" · "+guides.length+" build"+(guides.length>1?"s":""):""}</small></span></span>
  <span>{item.slot}</span><b>{div(item.price)}</b><Badge n={idx===6?discount:day}/><span style={{color:day>=0?"var(--up)":"var(--down)"}}><Plot values={s} mini/></span>
- </button>})}
+ </button>{!catalog&&spikes.button(item)}</div>})}
+ {spikes.panel}
  {!rows.length&&<p className="note">No matching items.</p>}
  {compact?<Link className="more" href="/movers">View all movers <ArrowRight size={14}/></Link>:limit<rows.length&&<button className="more" onClick={()=>more(limit+25)}>Show more</button>}
  </Card>

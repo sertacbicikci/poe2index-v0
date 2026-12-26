@@ -55,6 +55,7 @@ export interface MemberNotification {
 }
 interface CommunityDatabase {
   threads?: Thread[];
+  signals?: import("./spikes").Signal[];
   users: CommunityUser[];
   posts: CommunityPost[];
   priceAlerts: MemberPriceAlert[];
@@ -69,7 +70,7 @@ async function readDatabase(): Promise<CommunityDatabase> {
     if (remote) return JSON.parse((await loadRemote()) ?? '{"users":[],"posts":[],"priceAlerts":[],"notifications":[]}');
     const contents = await readFile(databasePath, "utf8");
     const parsed = JSON.parse(contents) as Partial<CommunityDatabase>;
-    return { ...(parsed.threads ? { threads: parsed.threads } : {}), users: parsed.users ?? [], posts: parsed.posts ?? [], priceAlerts: parsed.priceAlerts ?? [], notifications: parsed.notifications ?? [] };
+    return { signals: parsed.signals ?? [], ...(parsed.threads ? { threads: parsed.threads } : {}), users: parsed.users ?? [], posts: parsed.posts ?? [], priceAlerts: parsed.priceAlerts ?? [], notifications: parsed.notifications ?? [] };
   } catch (error) {
     if ((error as NodeJS.ErrnoException).code !== "ENOENT") throw error;
     return { users: [], posts: [], priceAlerts: [], notifications: [] };
