@@ -11,7 +11,7 @@ npm ci
 npm run start
 ```
 
-Use an Expo Go version compatible with SDK 54, or use a development build. Scan the QR code on the same network; alternatively run `npx expo start --tunnel`. Simulator commands: `npm run ios` / `npm run android`.
+Use an Expo Go version compatible with SDK 58, or use a development build. Scan the QR code on the same network; alternatively run `npx expo start --tunnel`. Simulator commands: `npm run ios` / `npm run android`.
 
 ## Checks
 
