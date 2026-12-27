@@ -4,7 +4,7 @@ import {SafeAreaProvider,SafeAreaView} from 'react-native-safe-area-context';
 import {StatusBar} from 'expo-status-bar';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import Svg,{Path,Line,Circle} from 'react-native-svg';
-import {SITE,get,fmt,rate,convert,change,itemKey,slug,mirrorProgress,positive,type Exchange,type Feed,type Item,type Quote,type Point,type History} from './src/model';
+import {SITE,get,fmt,rate,convert,change,itemKey,slug,mirrorProgress,positive,trendPercent,type Exchange,type Feed,type Item,type Quote,type Point,type History} from './src/model';
 
 const T={bg:'#0b0d10',panel:'#14171c',line:'#282931',gold:'#eac07a',text:'#f1ece4',muted:'#9c9da8',green:'#76d8a4',red:'#ee8988'};
 type Tab='Economy'|'Movers'|'Exchange'|'Saved'|'Forum';
@@ -19,11 +19,30 @@ function Chip({label,selected,onPress}:{label:string;selected?:boolean;onPress:(
 function Action({label,onPress}:{label:string;onPress:()=>void}){return <Pressable accessibilityRole="button" onPress={onPress} style={s.action}><Text style={s.actionText}>{label}</Text></Pressable>}
 function Search({value,onChange,placeholder='Search items…'}:{value:string;onChange:(v:string)=>void;placeholder?:string}){return <TextInput accessibilityLabel={placeholder} value={value} onChangeText={onChange} placeholder={placeholder} placeholderTextColor={T.muted} style={s.input} autoCorrect={false}/>}
 function Art({uri}:{uri?:string}){const [bad,setBad]=useState(false);useEffect(()=>setBad(false),[uri]);return <View style={s.art}>{uri&&!bad&&/^https:\/\//i.test(uri)?<Image source={{uri}} style={{width:43,height:43}} resizeMode="contain" onError={()=>setBad(true)}/>:<Text style={s.gold}>◇</Text>}</View>}
-function Chart({values,color=T.gold,height=82}:{values:(number|null)[];color?:string;height?:number}){
+function directionColor(delta:number|null) {
+ return delta===null||delta===0?T.muted:delta>0?T.green:T.red;
+}
+function Chart({values,color=T.gold,height=82,directional=false}:{values:(number|null)[];color?:string;height?:number;directional?:boolean}){
  const valid=values.filter((n):n is number=>typeof n==='number'&&Number.isFinite(n));if(!valid.length)return <Label>No recorded prices.</Label>;
- const low=Math.min(...valid),high=Math.max(...valid),range=high-low||1;const x=(i:number)=>8+i*284/Math.max(1,values.length-1);const y=(n:number)=>high===low?50:90-(n-low)/range*80;let path='',connected=false;
+ const low=Math.min(...valid),high=Math.max(...valid),range=high-low||1;
+ const x=(i:number)=>8+i*284/Math.max(1,values.length-1), y=(n:number)=>high===low?50:90-(n-low)/range*80;
+ const value=(i:number)=>{const n=values[i];return typeof n==='number'&&Number.isFinite(n)?n:null;};
+ const shade=(i:number)=>{if(!directional)return color;const a=value(i),b=value(i-1);return a===null||b===null?T.muted:directionColor(a-b);};
+ let path='',connected=false;
  values.forEach((v,i)=>{if(v===null||!Number.isFinite(v)){connected=false;return}path+=(connected?' L':' M')+x(i)+' '+y(v);connected=true;});
- return <View><View style={s.row}><Label>{fmt(high)}</Label><Label>{fmt(low)}</Label></View><Svg width="100%" height={height} viewBox="0 0 300 100" preserveAspectRatio="none">{[10,50,90].map(n=><Line key={n} x1={0} y1={n} x2={300} y2={n} stroke={T.line}/>)}<Path d={path} fill="none" stroke={color} strokeWidth={2.4} strokeLinejoin="round"/>{values.map((v,i)=>v===null||!Number.isFinite(v)?null:<Circle key={i} cx={x(i)} cy={y(v)} r={2.2} fill={color}/>)}</Svg></View>
+ return <View><View style={s.row}><Label>{fmt(high)}</Label><Label>{fmt(low)}</Label></View>
+ <Svg width="100%" height={height} viewBox="0 0 300 100" preserveAspectRatio="none">
+ {[10,50,90].map(n=><Line key={n} x1={0} y1={n} x2={300} y2={n} stroke={T.line}/>)}
+ {directional?values.map((v,i)=>{const a=value(i-1),b=value(i);return a===null||b===null?null:<Line key={'segment'+i} x1={x(i-1)} y1={y(a)} x2={x(i)} y2={y(b)} stroke={shade(i)} strokeWidth={2.7} strokeLinecap="round"/>}):<Path d={path} fill="none" stroke={color} strokeWidth={2.4} strokeLinejoin="round"/>}
+ {values.map((v,i)=>v===null||!Number.isFinite(v)?null:<Circle key={'point'+i} cx={x(i)} cy={y(v)} r={2.2} fill={shade(i)}/>)}
+ </Svg></View>
+}
+function PairLabel({left,right,leftLabel,rightLabel,quotes=[]}:{left:string;right:string;leftLabel:string;rightLabel:string;quotes?:Quote[]}){
+ return <View style={s.pairLabel}>
+ <View style={s.pairUnit}><Orb id={left} quote={quotes.find(q=>q.id===left)} size={20}/><Text style={s.pairText} numberOfLines={1} adjustsFontSizeToFit>{leftLabel}</Text></View>
+ <Text style={s.pairSlash}>/</Text>
+ <View style={s.pairUnit}><Orb id={right} quote={quotes.find(q=>q.id===right)} size={20}/><Text style={s.pairText} numberOfLines={1} adjustsFontSizeToFit>{rightLabel}</Text></View>
+ </View>;
 }
 function useFeed(league:string,rev:number){
  const [exchange,setExchange]=useState<Exchange>();const [feed,setFeed]=useState<Feed>();const [busy,setBusy]=useState(true);const [error,setError]=useState('');
@@ -38,11 +57,21 @@ function useFeed(league:string,rev:number){
  const items=feed&&(!league||feed.league===league)&&(!ex||ex.league===feed.league)?feed:undefined;
  return {exchange:ex,feed:items,busy,error};
 }
-function Trends({league,revision}:{league:string;revision:number}){
+function Trends({league,revision,quotes}:{league:string;revision:number;quotes:Quote[]}){
  const [period,setPeriod]=useState('7D'),[metric,setMetric]=useState<'exalted'|'mirror'>('exalted'),[state,setState]=useState<{key:string;points:Point[];error:boolean}>();const key=league+'/'+period+'/'+revision;
  useEffect(()=>{if(!league)return;let live=true;const ctrl=new AbortController();const timeout=setTimeout(()=>ctrl.abort(),55000);get<{points:Point[];league:string}>('/api/economy/hourly?'+new URLSearchParams({league,period}),ctrl.signal).then(v=>{if(!Array.isArray(v.points)||v.league!==league)throw Error();if(live)setState({key,points:v.points,error:false});}).catch(()=>{if(live)setState({key,points:[],error:true})}).finally(()=>clearTimeout(timeout));return()=>{live=false;clearTimeout(timeout);ctrl.abort();};},[league,period,revision,key]);
  const values=state?.key===key?state.points.map(p=>p[metric]):[];
- return <Card><View style={[s.wrap,{alignItems:"center",justifyContent:"space-between"}]}><H>Currency trends</H><View style={s.wrap}>{['24H','3D','7D'].map(p=><Chip key={p} label={p} selected={p===period} onPress={()=>setPeriod(p)}/>)}</View></View><View style={s.wrap}><Chip label="Exalts / Divine" selected={metric==='exalted'} onPress={()=>setMetric('exalted')}/><Chip label="Divines / Mirror" selected={metric==='mirror'} onPress={()=>setMetric('mirror')}/></View>{!league?<Label>Waiting for league data.</Label>:state?.key!==key?<ActivityIndicator color={T.gold}/>:state.error?<Label>History unavailable. Pull down to retry.</Label>:<Chart values={values}/>}<Label>GGG exchange snapshots • Missing points are not estimated.</Label></Card>
+ const delta=trendPercent(values);
+ return <Card><View style={[s.wrap,{alignItems:"center",justifyContent:"space-between"}]}><H>Currency trends</H><View style={s.wrap}>{['24H','3D','7D'].map(p=><Chip key={p} label={p} selected={p===period} onPress={()=>setPeriod(p)}/>)}</View></View>
+ <View style={s.metricChoices}>{(['exalted','mirror'] as const).map(id=><Pressable key={id} accessibilityRole="button" accessibilityState={{selected:metric===id}} accessibilityLabel={id==='exalted'?'Exalts per Divine':'Divines per Mirror'} style={[s.metricChoice,metric===id&&s.activeChip]} onPress={()=>setMetric(id)}>
+ <PairLabel left={id==='exalted'?'exalted':'divine'} right={id==='exalted'?'divine':'mirror'} leftLabel={id==='exalted'?'Exalts':'Divines'} rightLabel={id==='exalted'?'Divine':'Mirror'} quotes={quotes}/>
+ </Pressable>)}</View>
+ {!league?<Label>Waiting for league data.</Label>:state?.key!==key?<ActivityIndicator color={T.gold}/>:state.error?<Label>History unavailable. Pull down to retry.</Label>:<>
+ <View style={s.row}><Text style={s.big}>{fmt(values.at(-1))}</Text>
+ <View style={[s.trendBadge,{backgroundColor:delta!==null&&delta>0?'#153127':delta!==null&&delta<0?'#381f24':'#22252a'}]}><Text style={{fontSize:13,fontWeight:'700',color:directionColor(delta)}}>{delta===null?'—':(delta>0?'▲ +':delta<0?'▼ ':'')+fmt(delta)+'%'}</Text><Label>{period}</Label></View></View>
+ <Chart values={values} directional/>
+ </>}
+ <Label>GGG exchange snapshots • Missing points are not estimated.</Label></Card>
 }
 function ItemRow({item,onOpen,saved,onSave,days=1}:{item:Item;onOpen:()=>void;saved:boolean;onSave:()=>void;days?:number}){const delta=change(item,days);return <View style={s.itemRow}><Pressable accessibilityRole="button" onPress={onOpen} style={s.itemMain}><Art uri={item.icon}/><View style={{flex:1}}><Text style={s.itemName} numberOfLines={2}>{item.name}</Text><Label>{item.variant||item.base||item.slot||'Unique'}</Label></View><View style={{alignItems:'flex-end'}}><Text style={s.price}>{fmt(item.price)} Div</Text><Text style={{color:delta===null?T.muted:delta>=0?T.green:T.red,fontSize:12}}>{delta===null?'—':(delta>=0?'+':'')+fmt(delta)+'%'}</Text></View></Pressable><Pressable onPress={onSave} accessibilityRole="button" accessibilityLabel={saved?'Remove from watchlist':'Add to watchlist'} style={s.star}><Text style={{color:saved?T.gold:T.muted,fontSize:24}}>{saved?'★':'☆'}</Text></Pressable></View>}
 function Detail({item,league,onClose,saved,onSave,website}:{item:Item;league:string;website:(path:string)=>void;onClose:()=>void;saved:boolean;onSave:()=>void}){
@@ -80,15 +109,16 @@ function Main(){
 <Text style={{fontSize:24,color:T.text,fontWeight:'700',textShadowColor:'#000',textShadowRadius:5}}>Economy</Text>
 <View style={s.stats}>{(['exalted','mirror'] as const).map(id=>{
  const q=quotes.find(x=>x.id===id);
- return <View style={s.stat} key={id}><Label>{id==='mirror'?'Divines / Mirror':'Exalts / Divine'}</Label>
- <View style={{flexDirection:'row',alignItems:'center',gap:5}}><Orb quote={q} id={id} size={32}/><Text adjustsFontSizeToFit numberOfLines={1} style={[s.big,{flex:1}]}>{fmt(id==='mirror'?mirrorPrice:rate(q))}</Text></View></View>
+ return <View style={s.stat} key={id}>
+ <PairLabel left={id==='mirror'?'divine':'exalted'} right={id==='mirror'?'mirror':'divine'} leftLabel={id==='mirror'?'Divines':'Exalts'} rightLabel={id==='mirror'?'Mirror':'Divine'} quotes={quotes}/>
+ <Text adjustsFontSizeToFit numberOfLines={1} style={s.big}>{fmt(id==='mirror'?mirrorPrice:rate(q))}</Text></View>
 })}</View></View></ImageBackground>
 <View style={{flexDirection:'row',justifyContent:'space-evenly',alignItems:'center',backgroundColor:T.panel,borderRadius:10,paddingVertical:6}}>
  {['divine','exalted','chaos','regal','vaal'].map(id=>{
  const orb=quotes.find(q=>q.id===id);
  return <Pressable key={id} accessibilityRole="button" accessibilityLabel={orb?.name||id} style={{flex:1,alignItems:'center',gap:2}} onPress={()=>{switchTab('Exchange');setQuery(orb?.name||id)}}>
  <Orb id={id} quote={orb} size={31}/><Text style={{fontSize:11,color:T.muted,textTransform:'capitalize'}}>{id}</Text></Pressable>})}</View>
- <Trends league={currentLeague} revision={rev}/>
+ <Trends league={currentLeague} revision={rev} quotes={quotes}/>
 <Mirror price={mirrorPrice} saved={balance} setSaved={setBalance}/>
 <Converter quotes={quotes}/><View style={s.wrap}>{[['Builds','/builds'],['Price alerts','/market?view=alerts'],['Account','/community#member-access']].map(([name,path])=><Chip key={path} label={name!} onPress={()=>website(path!)}/>)}</View><H>Unique prices</H><Search value={query} onChange={setQuery}/></>}
  {tab==='Movers'&&<><H>Market Movers</H><Label>Daily snapshot price movement · minimum 5 listings. Missing periods are not estimated.</Label><View style={s.wrap}><Chip label="Top Gainers" selected={sort==='gainers'} onPress={()=>setSort('gainers')}/><Chip label="Market Crash" selected={sort==='crash'} onPress={()=>setSort('crash')}/><Chip label="Most Listed" selected={sort==='activity'} onPress={()=>setSort('activity')}/></View><View style={s.wrap}><Chip label="24H" selected={days===1} onPress={()=>setDays(1)}/><Chip label="3D" selected={days===3} onPress={()=>setDays(3)}/><Chip label="7D" selected={days===7} onPress={()=>setDays(7)}/></View><Search value={query} onChange={setQuery}/><Chip label="Why the Spike? · Community notes" onPress={()=>website('/movers')}/></>}
@@ -102,5 +132,13 @@ function Main(){
 }
 export default function App(){return <SafeAreaProvider><Main/></SafeAreaProvider>}
 const s=StyleSheet.create({
+ pairLabel:{flexDirection:'row',alignItems:'center',gap:3,minWidth:0},
+ pairUnit:{flexDirection:'row',alignItems:'center',gap:2,flexShrink:1,minWidth:0},
+ pairText:{fontSize:11,color:T.text,flexShrink:1,fontWeight:'600'},
+ pairSlash:{fontSize:11,color:T.muted},
+ metricChoices:{flexDirection:'row',gap:6},
+ metricChoice:{flex:1,minWidth:0,borderWidth:1,borderColor:T.line,borderRadius:9,padding:6,minHeight:38,justifyContent:'center',alignItems:'center'},
+ trendBadge:{borderRadius:8,paddingHorizontal:8,paddingVertical:3,flexDirection:'row',alignItems:'center',gap:6},
+ 
  safe:{flex:1,backgroundColor:T.bg},header:{paddingHorizontal:12,paddingVertical:6,borderBottomWidth:1,borderColor:T.line,flexDirection:'row',justifyContent:'space-between',alignItems:'center',gap:8},brand:{fontSize:21,fontWeight:'800',color:T.text},gold:{color:T.gold},content:{padding:12,gap:10,paddingBottom:24,width:"100%",maxWidth:680,alignSelf:"center"},card:{backgroundColor:T.panel,borderColor:T.line,borderWidth:1,borderRadius:13,padding:12,gap:8},heading:{color:T.text,fontWeight:'700',fontSize:17},muted:{color:T.muted,fontSize:12,lineHeight:18},big:{fontSize:21,fontWeight:'800',color:T.gold},price:{fontSize:14,fontWeight:'700',color:T.gold},row:{flexDirection:'row',alignItems:'center',justifyContent:'space-between',gap:9},wrap:{flexDirection:'row',flexWrap:'wrap',gap:8},chip:{minHeight:42,paddingHorizontal:9,paddingVertical:9,borderWidth:1,borderColor:T.line,borderRadius:9,alignItems:'center',justifyContent:'center',flexShrink:1},activeChip:{borderColor:T.gold,backgroundColor:'#30281d'},chipText:{color:T.text,fontSize:12,fontWeight:'600',textAlign:'center'},action:{backgroundColor:T.gold,borderRadius:9,minHeight:44,alignItems:'center',justifyContent:'center',padding:12},actionText:{color:T.bg,fontSize:14,fontWeight:'700',textAlign:'center'},input:{borderWidth:1,borderColor:T.line,backgroundColor:T.bg,color:T.text,paddingHorizontal:12,paddingVertical:11,borderRadius:8,fontSize:15,minHeight:44},status:{gap:3},warning:{color:T.red,fontSize:12},stats:{flexDirection:'row',gap:10},stat:{backgroundColor:'rgba(10,12,16,0.85)',borderColor:T.line,borderWidth:1,borderRadius:12,padding:9,flex:1,gap:4},art:{width:46,height:46,alignItems:'center',justifyContent:'center',backgroundColor:'#1b1d23',borderWidth:1,borderColor:T.line,borderRadius:8},itemRow:{flexDirection:'row',alignItems:'center',gap:8,borderBottomWidth:1,borderColor:T.line,paddingVertical:9,minHeight:61},itemMain:{flex:1,flexDirection:'row',alignItems:'center',gap:9},itemName:{color:T.text,fontSize:14,fontWeight:'600'},star:{padding:8,minWidth:40,alignItems:'center'},bottom:{flexDirection:'row',backgroundColor:T.panel,borderTopWidth:1,borderColor:T.line,paddingTop:6,paddingBottom:5},tab:{flex:1,alignItems:'center',gap:3,minHeight:48,justifyContent:'center'},track:{height:8,borderRadius:8,backgroundColor:T.line,overflow:'hidden'},fill:{height:8,backgroundColor:T.gold,borderRadius:8}
 });

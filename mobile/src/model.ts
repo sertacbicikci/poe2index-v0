@@ -21,6 +21,11 @@ export function change(item: Item, days=1) {
   const last=item.series.at(-1), previous=item.series.at(-1-days);
   return typeof last==='number'&&typeof previous==='number'&&Number.isFinite(last)&&Number.isFinite(previous)&&previous>-100 ? (100+last)/(100+previous)*100-100 : null;
 }
+// Match the website's percentage calculation for the selected snapshot period.
+export function trendPercent(values: (number|null)[]) {
+  const first=values[0], last=values.at(-1);
+  return positive(first)&&positive(last)?(last/first-1)*100:null;
+}
 export function itemKey(item:Item) {return item.type+':'+item.id;}
 export function slug(name:string) {return name.normalize('NFKD').toLowerCase().replace(/[’']/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');}
 export function mirrorProgress(saved:number,price:number|null) {
