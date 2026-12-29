@@ -25,11 +25,11 @@ async function lookup(props: Props, unique: boolean) {
   return { slug, c, items, pair, first, name, price, unit };
 }
 export async function meta(props: Props, unique: boolean) {
-  const { slug, c, first, name, price, unit } = await lookup(props, unique);
+  const { slug, c, first, name, pair, price, unit } = await lookup(props, unique);
   return seo(
     (unique ? "/unique/" : "/currency/") + slug,
     name + (unique ? " Price" : " Exchange Rate") + " – PoE 2",
-    `${name}${first ? " (" + first.base + ")" : ""} · ${fmt(price)} ${unit} in ${c.league}. ${unique ? "Compare listings, variants and daily price history." : "Convert amounts and compare recent exchange rates."}`,
+    `${first ? `${name}${first.base ? " (" + first.base + ")" : ""} is estimated at ${fmt(price)} Divine Orbs` : `1 ${pair!.from} = ${fmt(price)} ${unit}`} in ${c.league}. ${unique ? "Compare versions and available price history." : "Convert amounts and compare recent exchange rates."}`,
   );
 }
 async function history(item: Item, league: string) {
@@ -91,11 +91,12 @@ export async function Detail(props: Props, unique: boolean) {
           <h1>
             {name} {unique ? "price" : "exchange rate"}
           </h1>
+          <p>{first ? `${first.name}${first.base ? " (" + first.base + ")" : ""} is estimated at ${fmt(price)} Divine Orbs in ${c.league}.` : `1 ${pair!.from} equals an estimated ${fmt(price)} ${unit} in ${c.league}.`}</p>
         </div>
       </header>
       <section className="panel" style={{ padding: 22 }}>
         <div className="row" style={{ flexWrap: "wrap", gap: 12 }}>
-          {first?.icon && <img src={first.icon} width="48" alt="" />}
+          {first?.icon && <img src={first.icon} width="48" height="48" style={{ objectFit: "contain" }} alt="" />}
           <span>
             {first
               ? [first.base, first.variant, first.count + " listings"]
@@ -142,12 +143,23 @@ export async function Detail(props: Props, unique: boolean) {
         ) : (
           <p className="note">No earlier prices available.</p>
         )}
+        {unique && values.length === 15 && valid.length > 1 && (
+          <details style={{ marginTop: 16 }}>
+            <summary style={{ cursor: "pointer" }}>View daily prices (14 days)</summary>
+            <table style={{ width: "100%", textAlign: "left", marginTop: 12 }}>
+              <thead><tr><th scope="col">Day</th><th scope="col">Estimated price (Div)</th></tr></thead>
+              <tbody>{values.slice().reverse().map((value, daysAgo) => (
+                <tr key={daysAgo}><td>{daysAgo === 0 ? "Latest snapshot" : daysAgo + (daysAgo === 1 ? " day ago" : " days ago")}</td><td>{Number.isFinite(value) ? fmt(value) : "Unavailable"}</td></tr>
+              ))}</tbody>
+            </table>
+          </details>
+        )}
         <p className="note">
-          poe.ninja ·{" "}
+          <a href="https://poe.ninja/poe2/economy" target="_blank" rel="noreferrer">poe.ninja</a> ·{" "}
           {unique
             ? "Listing estimates for the most listed version."
             : "Estimated rates from Divine Orb quotes."}{" "}
-          Gaps indicate missing data.
+          Gaps indicate missing data. {c.partial && "Some market data is currently unavailable."}
         </p>
         {items && items.length > 1 && (
           <>
@@ -160,6 +172,11 @@ export async function Detail(props: Props, unique: boolean) {
           </>
         )}
       </section>
+      <nav aria-label="Economy tools" style={{ display: "flex", flexWrap: "wrap", gap: 16, marginTop: 20 }}>
+        <Link href="/market" className="gold" prefetch={false}>Currency exchange</Link>
+        <Link href="/market?view=uniques" className="gold" prefetch={false}>All unique item prices</Link>
+        <Link href="/movers" className="gold" prefetch={false}>Market movers</Link>
+      </nav>
       <h2 style={{ marginBlock: 20 }}>
         {unique ? "Related uniques" : "More exchange rates"}
       </h2>

@@ -26,7 +26,7 @@ export const catalog = cache(async () => {
   const groups = new Map<string, Item[]>();
   for (const i of feed.items) {
     const key = slug(i.name);
-    if (key) groups.set(key, [...(groups.get(key) ?? []), i]);
+    if (key && Number.isFinite(i.price) && i.price > 0) groups.set(key, [...(groups.get(key) ?? []), i]);
   }
   const labels: Record<string, string> = {
     exalted: "Exalted Orb",
@@ -43,7 +43,7 @@ export const catalog = cache(async () => {
     "fracturing-orb": "Fracturing Orb",
   };
   const pairs = feed.currencies
-    .filter((r) => r.price > 0 && Object.hasOwn(labels, r.id))
+    .filter((r) => Number.isFinite(r.price) && r.price > 0 && Object.hasOwn(labels, r.id))
     .map((r) => {
       const reverse = [
         "mirror",
@@ -60,6 +60,7 @@ export const catalog = cache(async () => {
         reverse,
         r,
       };
-    });
+    })
+    .filter((p) => Number.isFinite(p.rate) && p.rate > 0);
   return { ...feed, groups, pairs };
 });
