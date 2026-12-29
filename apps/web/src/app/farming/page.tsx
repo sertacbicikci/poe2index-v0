@@ -16,14 +16,13 @@ export default function FarmingPage() {
       "@context": "https://schema.org", "@type": "WebPage", name: "PoE 2 Farming Guide – What Should I Farm Today?",
       url: origin + "/farming", description: "Compare Path of Exile 2 endgame farming strategies by character readiness, available encounters and additional spending.",
       inLanguage: "en", isPartOf: { "@type": "WebSite", name: "PoE2Index", url: origin },
-      dateModified: "2026-12-29",
+      dateModified: "2026-12-30",
     }) }}/>
     <header className="farm-heading">
       <h1>What should I farm today?</h1>
-      <p>PoE 2 currency farming and Atlas strategies for your map tier, build and available resources.</p>
-      <span className="farm-version">Conquerors of Wraeclast · 1.0.1 · Reviewed Dec 29, 2026</span>
     </header>
     <FarmingAdvisor/>
+    <details className="farm-library"><summary>All farming guides ({strategies.length})</summary>
     <section className="farm-guide" aria-labelledby="farm-guide-title">
       <h2 id="farm-guide-title">PoE 2 endgame farming guide</h2>
       <p>New to maps? Sustain waystones and complete Atlas objectives before specialising. Once your build clears reliably, choose a mechanic you enjoy and compare its repeatable rewards with the time and supplies it consumes.</p>
@@ -40,6 +39,8 @@ export default function FarmingPage() {
         </details>)}
       </div>
     </section>
+    </details>
+    <details className="farm-library"><summary>FAQ & sources</summary>
     <section className="farm-guide farm-faq" aria-labelledby="farm-faq-title">
       <h2 id="farm-faq-title">PoE 2 farming questions</h2>
       <h3>What is the best currency farm for a new endgame character?</h3>
@@ -50,5 +51,7 @@ export default function FarmingPage() {
       <p>Track a batch of runs: currency received, other items actually sold, value of waystones and consumables used, and total time including travel and trading. Compare similar tiers and exclude one-off jackpots when assessing repeatability. Check current <Link href="/market">currency exchange rates</Link> and <Link href="/market?view=uniques">unique item prices</Link> before valuing drops.</p>
       <p className="farm-research">Recommendations are editorial guidance informed by patch-era guides and player discussions, including <a href="https://www.youtube.com/watch?v=w0Pw2ftZ3N0" target="_blank" rel="noopener noreferrer">anime princess</a> and <a href="https://www.youtube.com/watch?v=V5aldzG2DGE" target="_blank" rel="noopener noreferrer">Ronarray</a>. These are not PoE2Index's measured drop rates. Current prices and league mechanics may change.</p>
     </section>
+    </details>
+    <span className="farm-version">Conquerors of Wraeclast · 1.0.1 · Reviewed Dec 29, 2026</span>
   </div>;
 }
