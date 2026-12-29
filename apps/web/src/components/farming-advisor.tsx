@@ -44,8 +44,8 @@ export default function FarmingAdvisor() {
     const available = profile.available ?? mechanics.map(m => m.id);
     change("available", checked ? [...available, id] : available.filter(value => value !== id));
   };
-  const index = rows.indexOf(selected);
-  const cycle = (step: number) => setChosen(rows[(index + step + rows.length) % rows.length].id);
+  const index = selected ? rows.indexOf(selected) : 0;
+  const cycle = (step: number) => setChosen(rows[(index + step + rows.length) % rows.length]?.id ?? "");
   return <section aria-label="Farming advisor" className="farm-advisor">
     <div className="farm-picks">
       <fieldset><legend>Map tier</legend><div>
