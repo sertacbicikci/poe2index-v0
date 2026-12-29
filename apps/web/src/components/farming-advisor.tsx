@@ -2,45 +2,39 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import { ChevronRight, ArrowUpRight } from "lucide-react";
-import { recommend, type ClearSpeed, type FarmGoal, type FarmProfile, type Mechanic, type Spending, type Strategy } from "@/lib/farming";
+import { ChevronRight, ChevronLeft, ChevronDown, SlidersHorizontal, Compass } from "lucide-react";
+import { recommend, type ClearSpeed, type FarmGoal, type FarmProfile, type Mechanic, type Spending } from "@/lib/farming";
 
 const mechanics: { id: Mechanic; name: string }[] = [
   { id: "essence", name: "Essences" }, { id: "expedition", name: "Expedition" },
   { id: "abyss", name: "Abyss" }, { id: "breach", name: "Breach" },
   { id: "ritual", name: "Ritual" }, { id: "delirium", name: "Delirium" },
 ];
-const initial: FarmProfile = { tier: 5, spending: 0, clear: 0, goal: "progression", available: mechanics.map(m => m.id) };
+const initial: FarmProfile = { tier: 5, spending: 0, clear: 1, goal: "progression", available: mechanics.map(m => m.id) };
 
-function StrategyDetail({ strategy }: { strategy: Strategy }) {
-  return <div id="farming-plan" className="farm-detail">
-    <div className="farm-detail-head">
-      <h3>{strategy.name}</h3>
-      <span className={"farm-difficulty farm-" + strategy.difficulty.toLowerCase()}>{strategy.difficulty}</span>
-    </div>
-    <p className="farm-summary">{strategy.summary}</p>
-    <div className="farm-detail-grid">
-      <div><h4>How to farm</h4><ol>{strategy.steps.map(step => <li key={step}>{step}</li>)}</ol></div>
-      <div>
-        <h4>What to collect</h4>
-        <ul className="farm-loot">{strategy.loot.map(item => <li key={item}>{item}</li>)}</ul>
-        <h4>Requirements</h4><p>{strategy.requirements}</p>
-        <h4>Keep or sell?</h4><p>{strategy.keep}</p>
-      </div>
-    </div>
-    <div className="farm-note"><strong>Watch out:</strong> {strategy.warning}</div>
-    <div className="farm-links">
-      <Link href="/market">Check currency prices <ArrowUpRight size={14}/></Link>
-      <Link href="/market?view=uniques">Check unique prices <ArrowUpRight size={14}/></Link>
-      <a href={strategy.source.url} target="_blank" rel="noopener noreferrer">{strategy.source.label} <ArrowUpRight size={14}/></a>
-    </div>
-  </div>;
-}
+const tips: Record<string,string> = {
+  "atlas-progression": "Use a waystone you can clear reliably on a Powerful Map Boss node. Save higher tiers for bosses you can beat.",
+  "self-sustain": "Run easy maps from your stash. Keep enough waystones for the next few runs before selling any extras.",
+  essence: "Look for frozen monsters on your route. Release them if the modifiers look safe, then collect the Essences.",
+  "alch-and-go": "Use an Orb of Alchemy on a normal waystone. Check the new modifiers before opening the map.",
+  expedition: "Read the remnants before placing explosives. Avoid damage immunities that shut down your build.",
+  "grand-expedition": "Start with a logbook and route your explosives through reward chests. Skip risky chains.",
+  abyss: "Follow the fissure and clear each pack as it appears. Leave the encounter if the waves overwhelm you.",
+  breach: "Open a Breach in an open area and keep moving as you clear packs. Compare Wombgift prices before processing them.",
+  ritual: "Clear the altars and check the rewards before rerolling. Save enough Tribute for your best pick.",
+  delirium: "Choose a straight route and clear packs as you follow the fog. Leave slow pickups for the way back.",
+  "juiced-expedition": "Test a cheaper logbook first. Add remnant chains only if you can clear them consistently."
+};
 
 export default function FarmingAdvisor() {
   const [profile, setProfile] = useState<FarmProfile>(initial);
   const [chosen, setChosen] = useState("");
   const rows = recommend(profile);
+  // For early currency runs, prioritise the repeatable stash route over Atlas progression.
+  if (profile.goal === "currency" && rows[0]?.id === "atlas-progression") {
+    const index = rows.findIndex(s => s.id === "self-sustain");
+    if (index > 0) rows.unshift(...rows.splice(index, 1));
+  }
   const selected = rows.find(s => s.id === chosen) ?? rows[0];
   const change = <K extends keyof FarmProfile>(key: K, value: FarmProfile[K]) => {
     setProfile(p => ({ ...p, [key]: value }));
@@ -50,13 +44,20 @@ export default function FarmingAdvisor() {
     const available = profile.available ?? mechanics.map(m => m.id);
     change("available", checked ? [...available, id] : available.filter(value => value !== id));
   };
-  return <section aria-labelledby="farm-strategies-heading" className="farm-advisor">
-    <div className="farm-controls">
-      <label>Map tier
-        <select value={profile.tier} onChange={e => change("tier", Number(e.target.value))}>
-          <option value={5}>Tier 1–5</option><option value={10}>Tier 6–10</option><option value={14}>Tier 11–14</option><option value={15}>Tier 15+</option>
-        </select>
-      </label>
+  const index = rows.indexOf(selected);
+  const cycle = (step: number) => setChosen(rows[(index + step + rows.length) % rows.length].id);
+  return <section aria-label="Farming advisor" className="farm-advisor">
+    <div className="farm-picks">
+      <fieldset><legend>Map tier</legend><div>
+        {([5,10,14,15] as const).map((tier,i) => <button type="button" key={tier} aria-pressed={profile.tier === tier} onClick={() => change("tier",tier)}>{["T1–5","T6–10","T11–14","T15+"][i]}</button>)}
+      </div></fieldset>
+      <fieldset><legend>Goal</legend><div>
+        {(["progression","currency","variety"] as FarmGoal[]).map((goal,i) => <button type="button" key={goal} aria-pressed={profile.goal === goal} onClick={() => change("goal",goal)}>{["Push Atlas","Currency","Variety"][i]}</button>)}
+      </div></fieldset>
+    </div>
+    <details className="farm-extra">
+      <summary><SlidersHorizontal size={15}/>More options<ChevronDown size={14}/></summary>
+      <div className="farm-controls">
       <label>Additional spending
         <select value={profile.spending} onChange={e => change("spending", Number(e.target.value) as Spending)}>
           <option value={0}>No purchases</option><option value={1}>Basic supplies</option>
@@ -68,40 +69,40 @@ export default function FarmingAdvisor() {
           <option value={0}>Still struggling</option><option value={1}>Comfortable</option><option value={2}>Fast & powerful</option>
         </select>
       </label>
-      <label>Goal
-        <select value={profile.goal} onChange={e => change("goal", e.target.value as FarmGoal)}>
-          <option value="progression">Atlas progression</option><option value="currency">Currency farming</option><option value="variety">Variety</option>
-        </select>
-      </label>
-    </div>
-    <p className="farm-caption">No purchases uses items you already own and natural encounters. Tier ranges are suggested readiness, not unlock requirements.</p>
-    <details className="farm-mechanics">
-      <summary>Available encounters & owned supplies</summary>
+      </div>
+      <p>Available encounters</p>
       <div className="farm-mechanic-options">{mechanics.map(m => <label key={m.id}><input type="checkbox" checked={profile.available?.includes(m.id) ?? true} onChange={e => toggle(m.id, e.target.checked)}/>{m.name}</label>)}</div>
-      <p>Uncheck mechanics you cannot access or do not want to farm. Regular maps remain available.</p>
       <div className="farm-mechanic-options">
         <label><input type="checkbox" checked={profile.ownedAlchemy ?? false} onChange={e => change("ownedAlchemy", e.target.checked)}/>I own spare Alchemy Orbs</label>
         <label><input type="checkbox" checked={profile.ownedLogbooks ?? false} onChange={e => change("ownedLogbooks", e.target.checked)}/>I own Expedition Logbooks</label>
       </div>
+      <button type="button" onClick={() => {setProfile(initial); setChosen("");}}>Reset all filters</button>
     </details>
-    <div className="farm-list-heading">
-      <h2 id="farm-strategies-heading">Suitable strategies</h2>
-      <span role="status" aria-live="polite">{rows.length} strategies</span>
-    </div>
-    <div className="farm-list">
-      <div className="farm-table-scroll">
-        <table>
-          <thead><tr><th scope="col">Strategy</th><th scope="col">Setup</th><th scope="col">Difficulty</th></tr></thead>
-          <tbody>{rows.map((s, i) => <tr key={s.id} className={selected?.id === s.id ? "farm-row-selected" : ""}>
-            <th scope="row"><button type="button" aria-controls="farming-plan" aria-expanded={selected?.id === s.id} onClick={() => setChosen(s.id)}>
-              <span>{s.name}{i === 0 && <small className="farm-best">Recommended</small>}</span><ChevronRight size={16} className="farm-chevron"/>
-            </button></th>
-            <td>{s.setup}</td><td><span className={"farm-difficulty farm-" + s.difficulty.toLowerCase()}>{s.difficulty}</span></td>
-          </tr>)}</tbody>
-        </table>
+    {selected && <article className="farm-result">
+      <div className="farm-top">
+        <span><Compass size={18}/>{index === 0 ? "Recommended" : "Alternative"}</span>
+        {rows.length > 1 && <div>
+          <button type="button" aria-label="Previous strategy" onClick={() => cycle(-1)}><ChevronLeft size={17}/></button>
+          {index + 1} / {rows.length}
+          <button type="button" aria-label="Next strategy" onClick={() => cycle(1)}><ChevronRight size={17}/></button>
+        </div>}
       </div>
-      {selected ? <StrategyDetail strategy={selected}/> : <p className="farm-detail">No matching strategy. Try a lower map tier or include more encounters.</p>}
-    </div>
-    <p className="farm-caption">Recommendations prioritise readiness and your goal, not guaranteed profit. The tool does not estimate Divine Orbs per hour without measured runs.</p>
+      <div aria-live="polite" aria-atomic="true">
+        <h2>{selected.name}</h2>
+        <div className="farm-meta"><span className={"farm-" + selected.difficulty.toLowerCase()}>{selected.difficulty}</span> · {selected.setup}</div>
+        <p>{selected.id === "atlas-progression" && profile.tier > 5
+          ? profile.tier === 15 ? "Run T15 maps you can finish consistently. Use spare waystones to reach unfinished Atlas objectives and avoid modifiers that counter your build." : "Use lower tiers to reach a Powerful Map Boss, then run the highest tier you can reliably finish. Keep spare waystones for the next route."
+          : tips[selected.id] ?? selected.summary}</p>
+        <p className="farm-take"><strong>Collect</strong> {selected.loot.join(" · ")}</p>
+      </div>
+      <details key={selected.id} className="farm-steps">
+        <summary>Step-by-step guide <ChevronDown size={16}/></summary>
+        <p>{selected.requirements}</p>
+        <ol>{selected.steps.map(step => <li key={step}>{step}</li>)}</ol>
+        <p><strong>Keep or sell?</strong> {selected.keep}</p>
+        <p>{selected.warning}</p>
+        <div className="farm-links"><Link href="/market">Currency prices</Link><Link href="/market?view=uniques">Unique prices</Link><a href={selected.source.url} target="_blank" rel="noopener noreferrer">Source ↗</a></div>
+      </details>
+    </article>}
   </section>;
 }
