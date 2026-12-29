@@ -54,7 +54,7 @@ export function Plot({values,second,mini=false,labels,unit=""}:{values:number[];
  {focus!=null&&<small className="tip">{label(focus)} · {fmt(values[focus]!)}{unit}{second&&" / "+fmt(second[focus]!)+unit}</small>}</>}
  </div>
 }
-export function ItemIcon({item}:{item:Item}){return <img className="loot" loading="lazy" src={item.icon} alt=""/>}
+export function ItemIcon({item}:{item:Item}){return <img className="loot" width={36} height={36} loading="lazy" decoding="async" src={item.icon} alt=""/>}
 function ItemDialog({item,league,close}:{item:Item;league:string;close:()=>void}){
  const [history,store]=useState<{daysAgo:number;value:number;count:number}[]>();
  useEffect(()=>{const ctrl=new AbortController();

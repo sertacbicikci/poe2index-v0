@@ -30,5 +30,5 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       .filter((t) => !closed(t, Date.now()))
       .map((t) => "/forum/" + t.id),
   ];
-  return paths.map((path) => ({ url: origin + path }));
+  return Array.from(new Set(paths), (path) => ({ url: origin + path }));
 }

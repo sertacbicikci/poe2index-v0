@@ -26,7 +26,7 @@ const categories = ["UniqueWeapons", "UniqueArmours", "UniqueAccessories", "Uniq
 const baseUrl = "https://poe.ninja/poe2/api/economy";
 
 async function getCurrentLeague(): Promise<string | null> {
-  const response = await fetch(`${baseUrl}/leagues`, { headers: { Accept: "application/json", "User-Agent": "PoE2-Companion-Hub/0.1 (economy lookup)" }, next: { revalidate: 300 } });
+  const response = await fetch(`${baseUrl}/leagues`, { headers: { Accept: "application/json", "User-Agent": "PoE2-Companion-Hub/0.1 (economy lookup)" }, next: { revalidate: 300 }, signal: AbortSignal.timeout(5000) });
   if (!response.ok) return null;
   const leagues = await response.json() as LeagueReply[];
   return leagues.find((league) => !/standard|hardcore|ssf/i.test(league.id))?.id ?? null;
@@ -52,7 +52,7 @@ export async function GET(request: Request) {
           mods: line.explicitModifiers?.flatMap(m=>m.statIds??[])??[], series: line.sparkLine?.data??[], type
         }));
       })),
-      fetch(`${baseUrl}/exchange/current/overview?${new URLSearchParams({ league, type: "Currency" })}`, { headers, next: { revalidate: 300 } })
+      fetch(`${baseUrl}/exchange/current/overview?${new URLSearchParams({ league, type: "Currency" })}`, { headers, next: { revalidate: 300 }, signal: AbortSignal.timeout(12000) })
         .then(async (response) => response.ok ? await response.json() as ExchangeReply : null)
         .catch(() => null),
     ]);

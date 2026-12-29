@@ -1,5 +1,71 @@
-import Link from "next/link";
+import { Suspense } from "react";
+import { catalog } from "@/lib/catalog";
+import { seo } from "@/lib/seo";
 import { MarketPage } from "@/components/exchange";
+
+const uniqueCategories: Record<string, string> = {
+  UniqueWeapons: "Weapons",
+  UniqueArmours: "Armour",
+  UniqueAccessories: "Accessories",
+  UniqueFlasks: "Flasks",
+  UniqueCharms: "Charms",
+  UniqueJewels: "Jewels",
+  UniqueSanctumRelics: "Sanctum relics",
+  UniqueTablets: "Tablets",
+};
+const fmt = (n: number) => n.toLocaleString("en-US", { maximumSignificantDigits: 5 });
+
+// Render links from the same real catalog used by the detail routes and sitemap.
+// Native disclosures keep the directory compact without hiding the links from HTML.
+// A temporary market outage must not take the interactive market page down.
+async function PriceDirectory({ unique }: { unique: boolean }) {
+  const c = await catalog().catch(() => null);
+  if (!c) return null;
+  if (!unique && !c.pairs.length) return null;
+  if (unique && !c.groups.size) return null;
+  const categoryGroups = new Map<string, { key: string; name: string; price: number }[]>();
+  if (unique) {
+    for (const [key, rows] of c.groups) {
+      const item = rows[0];
+      if (!item) continue;
+      const category = uniqueCategories[item.type] ?? item.type;
+      const list = categoryGroups.get(category) ?? [];
+      list.push({ key, name: item.name, price: item.price });
+      categoryGroups.set(category, list);
+    }
+  }
+  return (
+    <div className="wrap" style={{ paddingBlock: 24 }}>
+      <section className="panel" aria-label={unique ? "Unique item price directory" : "Currency exchange rate directory"} style={{ padding: 20 }}>
+        <h2>{unique ? "Browse unique item prices" : "Currency exchange rates"}</h2>
+        <p className="note">{c.league} · {unique ? "Listing estimates in Divine Orbs by item type. Select an item for its price history." : "Select a currency pair for its rate history and converter."}{c.partial && " Some market data is currently unavailable."}</p>
+        {unique ? Array.from(categoryGroups).sort(([a], [b]) => a.localeCompare(b)).map(([category, rows]) => (
+          <details key={category} style={{ paddingBlock: 10, borderBottom: "1px solid rgba(255,255,255,.08)" }}>
+            <summary style={{ cursor: "pointer" }}>{category} · {rows.length}</summary>
+            <ul style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 220px), 1fr))", gap: "10px 20px", padding: "12px 0 0", listStyle: "none" }}>
+              {rows.sort((a, b) => a.name.localeCompare(b.name)).map(({ key, name, price }) => (
+                <li key={key} style={{ minWidth: 0, overflowWrap: "anywhere" }}>
+                  <a className="gold" href={"/unique/" + key}>{name}</a>
+                  <span className="note"> · {fmt(price)} Div</span>
+                </li>
+              ))}
+            </ul>
+          </details>
+        )) : (
+          <ul style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 250px), 1fr))", gap: "12px 20px", padding: 0, listStyle: "none" }}>
+            {c.pairs.map((p) => (
+              <li key={p.key}>
+                <a className="gold" href={"/currency/" + p.key}>{p.from} to {p.to}</a>
+                <div className="note">1 {p.from} = {fmt(p.rate)} {p.to}</div>
+              </li>
+            ))}
+          </ul>
+        )}
+        <p className="note">Source: poe.ninja · Estimates, not guaranteed trade prices.</p>
+      </section>
+    </div>
+  );
+}
 
 type Params = { view?: string; currency?: string; search?: string };
 
@@ -15,39 +81,15 @@ export default async function Page({
   return (
     <>
       <MarketPage view={view} initialTarget={target} initialQuery={search} />
-      {(view === "" || view === "uniques") && (
-        <div
-          className="wrap"
-          style={{
-            display: "flex",
-            flexWrap: "wrap",
-            gap: 18,
-            paddingBlock: 24,
-          }}
-        >
-          {(view === "uniques"
-            ? ["Headhunter", "Indigon", "Astramentis"]
-            : ["Divine to Exalted", "Mirror to Divine", "Divine to Chaos"]
-          ).map((n) => (
-            <Link
-              className="gold"
-              prefetch={false}
-              key={n}
-              href={
-                (view === "uniques" ? "/unique/" : "/currency/") +
-                n.toLowerCase().replaceAll(" ", "-")
-              }
-            >
-              {n} ↗
-            </Link>
-          ))}
-        </div>
+      {(view === "" || view === "uniques") && !search && !target && (
+        <Suspense fallback={null}>
+          <PriceDirectory unique={view === "uniques"} />
+        </Suspense>
       )}
     </>
   );
 }
 
-import { seo } from "@/lib/seo";
 export async function generateMetadata({
   searchParams,
 }: {
@@ -75,7 +117,7 @@ export async function generateMetadata({
     );
   return seo(
     "/market",
-    "PoE 2 Currency Exchange – Divine to Exalted Orb",
+    "PoE 2 Currency Exchange Rates & Converter",
     "Convert Divine Orbs, Exalted Orbs and other Path of Exile 2 currencies. Compare league exchange rates and check recent price movements.",
   );
 }

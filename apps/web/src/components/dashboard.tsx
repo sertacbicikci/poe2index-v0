@@ -49,33 +49,46 @@ export function UniqueTable({initial="",mode="catalog"}:{initial?:string;mode?:s
 
 function Rates(){
  const {feed}=usePrices(),[days,set]=useState("7D");
- type History={league:string;points:{hour:number;mirror:number|null;exalted:number|null}[]};
- const [history,setHistory]=useState<Record<string,History>>({}),[errors,setErrors]=useState<Record<string,boolean>>({});
+ type History={league:string;points:{hour:number;mirror:number|null;exalted:number|null}[];partial?:boolean;checkedAt?:string};
+ const [history,setHistory]=useState<Record<string,History>>({}),[errors,setErrors]=useState<Record<string,boolean>>({}),[retry,reload]=useState(0);
  const league=feed?.league;
  useEffect(()=>{
  if(!league)return;
+ const key=league+":"+days;
+ let disposed=false;
+ let pending:AbortController|undefined;
+ const load=async()=>{
+ if(disposed||pending)return;
  const ctrl=new AbortController();
- const load=async(period:string)=>{
- const key=league+":"+period;
+ pending=ctrl;
+ const timeout=window.setTimeout(()=>ctrl.abort(),12000);
  try{
- const r=await fetch("/api/economy/hourly?league="+encodeURIComponent(league)+"&period="+period,{signal:ctrl.signal});
+ const r=await fetch("/api/economy/hourly?league="+encodeURIComponent(league)+"&period="+days,{signal:ctrl.signal});
  if(!r.ok)throw Error();
  const data=await r.json() as History;
- if(!ctrl.signal.aborted){setHistory(prev=>({...prev,[key]:data}));setErrors(prev=>({...prev,[key]:false}));}
- }catch{if(!ctrl.signal.aborted)setErrors(prev=>({...prev,[key]:true}));}
+ if(data.league!==league||!data.points?.some(p=>Number.isFinite(p.mirror)||Number.isFinite(p.exalted)))throw Error();
+ if(!disposed){setHistory(prev=>({...prev,[key]:{...data,checkedAt:data.checkedAt??new Date().toISOString()}}));setErrors(prev=>({...prev,[key]:false}));}
+ }catch{if(!disposed)setErrors(prev=>({...prev,[key]:true}));}
+ finally{window.clearTimeout(timeout);pending=undefined;}
  };
- const refresh=async()=>{await load("7D");if(ctrl.signal.aborted)return;await load("24H");if(!ctrl.signal.aborted)await load("3D");};
- void refresh();const timer=setInterval(refresh,300000);return()=>{ctrl.abort();clearInterval(timer)};
- },[league]);
+ void load();
+ const timer=window.setInterval(load,300000);
+ return()=>{disposed=true;pending?.abort();window.clearInterval(timer);};
+ },[league,days,retry]);
  const key=league+":"+days;
- const points=history[key]?.points;
+ const snapshot=history[key],points=snapshot?.points;
  const hourError=errors[key]??false;
  const prices=["mirror","exalted"].map(key=>(points??[]).map(p=>(key==="mirror"?p.mirror:p.exalted)??NaN));
- const normalized=prices.map(arr=>arr.map(n=>pct(n,arr[0]!)));
+ // Use the first available real snapshot as the baseline when the earliest one is missing.
+ const normalized=prices.map(arr=>{const baseline=arr.find(Number.isFinite)??NaN;return arr.map(n=>pct(n,baseline));});
+ const chartReady=normalized.some(arr=>arr.some(Number.isFinite));
+ const checkTime=snapshot?.checkedAt?new Date(snapshot.checkedAt).toLocaleString("en-GB",{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit",timeZone:"UTC"}):"";
  return <Card title="Currency trends" icon={<Activity/>} actions={<SegmentedControl label="Period" value={days} onChange={set} options={["24H","3D","7D"].map(value=>({value,label:value}))}/>}>
  <div className="pair">{prices.map((s,i)=><div key={i}><small><i/>{i?"Exalted per Divine":"Divines per Mirror"}</small><strong>{fmt(s.at(-1)!)}</strong> <Badge n={normalized[i]!.at(-1)!}/></div>)}</div>
- {!points?<p className="note">{hourError?"Hourly history unavailable. Switch period to retry.":"Loading hourly GGG history…"}</p>:<Plot values={normalized[0]!} second={normalized[1]!} unit="%" {...(points?{labels:points.map(p=>days==="24H"?new Date(p.hour*1000).toLocaleTimeString("en-GB",{hour:"2-digit",minute:"2-digit",timeZone:"UTC"})+" UTC":new Date(p.hour*1000).toLocaleDateString("en-GB",{day:"numeric",month:"short",timeZone:"UTC"}))}:{})}/>}
- {points&&<p className="note">GGG hourly trades · {points.filter(p=>p.mirror!==null||p.exalted!==null).length}/{points.length} snapshots · Missing snapshots are not estimated.{hourError?" Refresh failed.":""}</p>}
+ <div className="history-chart">
+ {chartReady&&points?<Plot values={normalized[0]!} second={normalized[1]!} unit="%" labels={points.map(p=>days==="24H"?new Date(p.hour*1000).toLocaleTimeString("en-GB",{hour:"2-digit",minute:"2-digit",timeZone:"UTC"})+" UTC":new Date(p.hour*1000).toLocaleDateString("en-GB",{day:"numeric",month:"short",timeZone:"UTC"}))}/>:<div className="plot history-placeholder" role="status"><p className="note">{hourError?"Hourly history unavailable.":points?"No market quotes available.":"Loading hourly GGG history…"}</p></div>}
+ </div>
+ <p className="note history-note">{points?`GGG hourly trades · ${points.filter(p=>p.mirror!==null||p.exalted!==null).length}/${points.length} snapshots · Missing snapshots are not estimated.${snapshot?.partial?" Partial history; change is relative to the first available quote.":""}${checkTime?" Checked "+checkTime+" UTC.":""}`:"GGG hourly trades · Missing snapshots are not estimated."} {hourError&&points&&"Refresh failed; showing last checked history. "}{(hourError||snapshot?.partial)&&<button type="button" className="gold" onClick={()=>reload(n=>n+1)}>Retry</button>}</p>
  <Link className="more" href="/market">Currency exchange <ArrowRight size={14}/></Link>
  </Card>
 }
@@ -110,10 +123,10 @@ type Balances=Record<string,number>;
 type Log={date:string;wealth:number;mirror:number;amounts:Balances};
 const options=["divine","exalted","chaos","regal","vaal"];
 function Road({compact=false}:{compact?:boolean}){
- const {feed}=usePrices(),key="exile.road."+feed!.league;
+ const {feed}=usePrices(),key=feed?"exile.road."+feed.league:undefined;
  const [logs,save]=useState<Log[]>([]),[amounts,set]=useState<Balances>({}),[message,notify]=useState("");
- useEffect(()=>{try{const a:Log[]=JSON.parse(localStorage.getItem(key)||"[]");save(a);set(a.at(-1)?.amounts??{})}catch{notify("Storage unavailable.")}},[key]);
- const price=(id:string)=>id==="divine"?1:feed!.currencies.find(c=>c.id===id)?.price??NaN;
+ useEffect(()=>{if(!key)return;try{const a:Log[]=JSON.parse(localStorage.getItem(key)||"[]");save(a);set(a.at(-1)?.amounts??{})}catch{notify("Storage unavailable.")}},[key]);
+ const price=(id:string)=>id==="divine"?1:feed?.currencies.find(c=>c.id===id)?.price??NaN;
  const mirror=price("mirror"),wealth=options.reduce((n,id)=>n+(amounts[id]?amounts[id]!*price(id):0),0);
  const now=new Date(),date=new Date(now.getTime()-now.getTimezoneOffset()*60000).toISOString().slice(0,10);
  const prev=logs.filter(l=>l.date<date).at(-1);
@@ -121,13 +134,14 @@ function Road({compact=false}:{compact?:boolean}){
  const gain=prev?(wealth-prev.wealth)/elapsed:NaN;
  const percent=100*wealth/mirror;
  function record(){
+  if(!key)return;
   const next=[...logs.filter(l=>l.date!==date),{amounts,mirror,wealth,date}].slice(-365);
   try{localStorage.setItem(key,JSON.stringify(next));save(next);window.dispatchEvent(new Event("road"));notify("Saved on this browser for "+date)}catch{notify("Could not save this balance.")}
  }
  return <Card title={compact?"Road to Mirror":"Your currency stash"} icon={<Gem/>} actions={<span className="gold">{fmt(percent)}%</span>}>
- <div className="wealth"><strong>{div(wealth)}</strong> / {div(mirror)}</div>
+ <div className="wealth"><strong>{feed?div(wealth):"—"}</strong> / {feed?div(mirror):"—"}</div>
  <progress max={100} value={Number.isFinite(percent)?Math.min(100,percent):0}/>
- {options.map(id=>{const orb=trackedOrbs.find(o=>o.id===id)!;return <label className="balance" key={id}><img alt="" src={currencyIcon(orb.metadataId)}/>{orb.name}
+ {options.map(id=>{const orb=trackedOrbs.find(o=>o.id===id)!;return <label className="balance" key={id}><img width={28} height={28} alt="" src={currencyIcon(orb.metadataId)}/>{orb.name}
  {compact?<b>{fmt(amounts[id]??0)}</b>:<input type="number" aria-label={orb.name} min="0" step="any" value={amounts[id]??""} placeholder="0" onChange={e=>{notify("");set({...amounts,[id]:Math.max(0,+e.target.value)})}}/>}</label>})}
  {compact?<Link className="more" href="/mirror">Update balances <ArrowRight size={14}/></Link>:<>
  <p className="note">{div(Math.max(0,mirror-wealth))} remaining · {Number.isFinite(gain)?div(gain)+" / day including price changes":"Save on two days to calculate daily gains."}</p>
@@ -149,11 +163,11 @@ export function MarketDashboard({view}:{view:string}){
  <div className="row statusline" data-error={error}><span>{error?(feed?"Stale · refresh failed":"Unavailable"):busy?"Updating":feed?.partial?"Partial feed":"Connected"}</span>{feed&&<time title="Last successful response, not upstream market timestamp">Checked {new Date(feed.snapshotAt).toLocaleTimeString("en-GB",{hour:"2-digit",minute:"2-digit"})}</time>}<button aria-label="Refresh prices" disabled={busy} onClick={refresh}><RefreshCw size={16}/></button></div></div>
  {home&&<div className="leaguebar"><Coins/><div><b>{feed?.league??"Path of Exile 2"}</b><small>Estimated league end · Mar 11 – Apr 11, 2027</small></div><Link href="/market?view=uniques">Unique prices <ArrowRight size={15}/></Link></div>}
  {error&&<p>Price feed unavailable. {feed?"Showing previous snapshot.":""} <button onClick={refresh}>Retry</button></p>}
- {!feed&&!error&&<p>Loading league prices…</p>}
+ {!feed&&!error&&!home&&<p>Loading league prices…</p>}
+ {home&&<><div className="split"><Rates/><Road compact key={feed?.league??"loading"}/></div><QuickExchange/><UniqueTable mode="small"/></>}
  {feed&&<>
- {home?<><div className="split"><Rates/><Road compact key={feed.league}/></div><QuickExchange/><UniqueTable mode="small"/></>:
- mirror?<div className="split"><div className="stack"><Rates/><History league={feed.league}/></div><Road key={feed.league}/></div>:
- <><UniqueTable mode="full"/><Signals/></>}
+ {!home&&(mirror?<div className="split"><div className="stack"><Rates/><History league={feed.league}/></div><Road key={feed.league}/></div>:
+ <><UniqueTable mode="full"/><Signals/></>)}
  <small>poe.ninja · {feed.league} · Listing estimates and currency trends. Exchange uses GGG hourly data.</small></>}
  </div>
 }
