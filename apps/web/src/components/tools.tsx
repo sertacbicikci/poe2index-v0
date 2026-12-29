@@ -22,7 +22,7 @@ export function ToolsHome() {
     <div className="shortcuts">
       {[
         { href: "/market?view=uniques", title: "Unique prices", text: "Check the value of a drop.", Icon: Gem },
-        { href: "/market?view=farming", title: "Atlas farming", text: "Compare returns and entry costs.", Icon: Map },
+        { href: "/farming", title: "Atlas farming", text: "Find strategies for your build and map tier.", Icon: Map },
         { href: "/market?view=alerts", title: "Price alerts", text: "Follow exchange rates.", Icon: Bell }
       ].map(({ href, title, text, Icon }) => <Link key={href} href={href}>
         <Icon/><div><h3>{title}</h3><p>{text}</p></div><ArrowUpRight size={16}/>

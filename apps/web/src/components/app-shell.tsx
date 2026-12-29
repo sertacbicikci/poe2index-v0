@@ -6,20 +6,20 @@ import { useEffect, useRef, useState, type ReactNode } from "react";
 import { ArrowRight, ArrowUp, Bell, Bookmark, ChevronRight, Menu, Search, UserRound, X } from "lucide-react";
 import { builds, trackedOrbs } from "@poe2/core";
 import { Prices, usePrices } from "./prices";
-import { Activity, Swords, Flame, Gem, MessagesSquare } from "lucide-react";
+import { Activity, Swords, Flame, Gem, MessagesSquare, Map as MapIcon } from "lucide-react";
 import { SavedBuildsProvider, useSavedBuilds } from "./saved-builds";
 import { AnalyticsPreferences } from "./analytics";
 
 const nav = [
   {href:"/", label:"Economy", Icon:Activity}, {href:"/builds",label:"Builds",Icon:Swords},
-  {href:"/movers",label:"Market Movers",Icon:Flame}, {href:"/mirror",label:"Road to Mirror",Icon:Gem}, {href:"/forum",label:"Forum",Icon:MessagesSquare}
+  {href:"/movers",label:"Market Movers",Icon:Flame}, {href:"/farming",label:"Farming",Icon:MapIcon}, {href:"/mirror",label:"Road to Mirror",Icon:Gem}, {href:"/forum",label:"Forum",Icon:MessagesSquare}
 ];
 const destinations = [
   ...nav,
   { href:"/market", label:"Currency exchange" },
   { href:"/market?view=uniques",label:"Unique prices" },
   { href:"/market?view=alerts",label:"Price alerts" }
-].map(item => ({ ...item, kind: "Page", terms: item.label }));
+].map(item => ({ ...item, kind: "Page", terms: item.href === "/farming" ? "Farming strategy currency farm atlas waystone essence expedition abyss breach ritual delirium" : item.label }));
 
 const directory = [
   ...destinations,

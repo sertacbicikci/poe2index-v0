@@ -20,7 +20,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     "/",
     "/market",
     "/market?view=uniques",
-    "/market?view=farming",
+    "/farming",
     "/movers",
     "/mirror",
     "/builds",

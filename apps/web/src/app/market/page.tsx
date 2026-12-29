@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { permanentRedirect } from "next/navigation";
 import { MarketPage } from "@/components/exchange";
 
 type Params = { view?: string; currency?: string; search?: string };
@@ -10,6 +11,7 @@ export default async function Page({
 }) {
   const params = await searchParams;
   const view = typeof params.view === "string" ? params.view : "";
+  if (view === "farming") permanentRedirect("/farming");
   const target = typeof params.currency === "string" ? params.currency : "";
   const search = typeof params.search === "string" ? params.search : "";
   return (
@@ -62,9 +64,9 @@ export async function generateMetadata({
     );
   if (view === "farming")
     return seo(
-      "/market?view=farming",
-      "PoE 2 Atlas Farming Strategies",
-      "Explore Path of Exile 2 Atlas farming routes and compare strategies for earning currency in endgame maps.",
+      "/farming",
+      "PoE 2 Farming Guide – What Should I Farm Today?",
+      "Find Path of Exile 2 farming strategies by map tier, build strength and additional spending.",
     );
   if (view === "alerts")
     return seo(
