@@ -2,11 +2,11 @@
 
 import Link from "next/link";
 import { useEffect, useMemo, useRef, useState } from "react";
-import { ArrowRight, ArrowRightLeft, Bell, ChevronRight, Coins, Gem, Map, RefreshCw, Search } from "lucide-react";
+import { ArrowRight, ArrowRightLeft, Bell, ChevronRight, Coins, Gem, RefreshCw, Search } from "lucide-react";
 import { currencyIcon, trackedOrbs, type DivineExchangeQuote as Quote } from "@poe2/core";
 import { UniqueTable } from "./dashboard";
 import { usePrices } from "./prices";
-import { CurrencyAlerts, FarmStrategyPanel } from "./market-panels";
+import { CurrencyAlerts } from "./market-panels";
 
 interface Snapshot {
   league: string;
@@ -22,7 +22,6 @@ const catalogue: Quote[] = trackedOrbs.map(orb => ({
 const tabs = [
   { id: "", label: "Exchange", Icon: ArrowRightLeft },
   { id: "uniques", label: "Unique prices", Icon: Gem },
-  { id: "farming", label: "Atlas farming", Icon: Map },
   { id: "alerts", label: "Price alerts", Icon: Bell },
 ];
 const previewIds = ["divine", "exalted", "chaos", "regal", "vaal"];
@@ -184,7 +183,7 @@ export function MarketPage({ view, initialTarget, initialQuery }: { view: string
       <div><div className="kicker">Path of Exile 2</div><h1>{tabs.find(t => t.id === active)?.label ?? "Currency exchange"}</h1>
         <p>Compare in-game rates, check a drop, or track a currency.</p>
       </div>
-      {data && active !== "farming" && <select aria-label="League" disabled={market.status === "loading"} value={data.league}
+      {data && <select aria-label="League" disabled={market.status === "loading"} value={data.league}
         onChange={e => market.changeLeague(e.target.value)}>
         {data.leagues.map(name => <option key={name}>{name}</option>)}
       </select>}
@@ -197,7 +196,6 @@ export function MarketPage({ view, initialTarget, initialQuery }: { view: string
     {active === "" && <Exchange key={JSON.stringify([initialTarget, initialQuery])} items={market.items} status={market.status}
       initialTarget={initialTarget} initialQuery={initialQuery}/>}
     {active === "uniques" && <UniqueTable key={initialQuery} initial={initialQuery}/>}
-    {active === "farming" && <FarmStrategyPanel/>}
     <div hidden={active !== "alerts"}><CurrencyAlerts league={data?.league ?? ""} snapshotAt={data?.snapshotAt ?? ""} divineQuotes={data?.divineQuotes ?? []}/></div>
   </div>;
 }
