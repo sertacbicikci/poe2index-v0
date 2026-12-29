@@ -35,6 +35,11 @@ export default function FarmingAdvisor() {
     const index = rows.findIndex(s => s.id === "self-sustain");
     if (index > 0) rows.unshift(...rows.splice(index, 1));
   }
+  if (profile.goal === "variety") {
+    const preferred = profile.tier === 15 ? "ritual" : profile.tier === 14 ? "abyss" : profile.tier === 10 ? "expedition" : "essence";
+    const alternative = rows.findIndex(s => s.id === preferred);
+    if (alternative > 0) rows.unshift(...rows.splice(alternative, 1));
+  }
   const selected = rows.find(s => s.id === chosen) ?? rows[0];
   const change = <K extends keyof FarmProfile>(key: K, value: FarmProfile[K]) => {
     setProfile(p => ({ ...p, [key]: value }));
