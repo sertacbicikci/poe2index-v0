@@ -127,6 +127,7 @@ export function AppShell({ children }: { children: ReactNode }) {
       <footer className="site-footer"><div className="wrap">
         <img src="/images/sigil.svg" alt="" width="25" height="28"/>
         <span>PoE2Index · Independent fan project. Not affiliated with Grinding Gear Games.</span>
+        <a href="https://x.com/Poe2Index" target="_blank" rel="noopener noreferrer" style={{ whiteSpace: "nowrap" }}>@Poe2Index on X</a>
         <AnalyticsPreferences/>
         <a href="#page-top">Back to top <ArrowUp size={14}/></a>
       </div></footer>
