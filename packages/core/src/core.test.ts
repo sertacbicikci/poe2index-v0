@@ -58,9 +58,10 @@ describe("craft decision engine", () => {
 
 describe("build plans and orb economy", () => {
   it("keeps build gear free of item prices and reads official currency exchange ratios", () => {
-    expect(builds).toHaveLength(12);
+    expect(builds).toHaveLength(13);
+    expect(new Set(builds.map((build) => build.id)).size).toBe(builds.length);
     expect(builds.flatMap((build) => [...build.coreRequiredItems, ...build.optionalUpgrades]).every((item) => !("baselineDivines" in item))).toBe(true);
-    expect(trackedOrbs).toHaveLength(6);
+    expect(trackedOrbs).toHaveLength(69);
     const chaos = trackedOrbs.find((orb) => orb.id === "chaos")!;
     const exalted = trackedOrbs.find((orb) => orb.id === "exalted")!;
     const quotes = getOfficialOrbQuotes([{

@@ -1,6 +1,6 @@
 // Coordinates and artwork from PoB Community and PoE2DB. The highlighted
 // paths are illustrative class routes, independent of the original authors.
-export async function mountTree(panel, kind, ascendancy, signal) {
+export async function mountTree(panel, kind, ascendancy, signal, route) {
   const root = "/guides/tree/";
   const get = async (name) => {
     const res = await fetch(root + name + ".json", { signal });
@@ -15,10 +15,14 @@ export async function mountTree(panel, kind, ascendancy, signal) {
       ...Array.from({ length: 7 }, (_, i) => "icons-" + i),
     ].map(get),
   );
-  const [start, R] = routes[kind],
+  const [start, fallback] = routes[kind],
+    R = route?.length ? route : fallback,
     G = Object.assign({}, ...sheets);
   const portrait = ascendancy === "Leveling guide" ? kind : ascendancy;
-  G.portrait = root + portrait.replaceAll(" ", "-") + ".webp";
+  G.portrait =
+    ascendancy === "Invoker"
+      ? "/images/monk.webp"
+      : root + portrait.replaceAll(" ", "-") + ".webp";
   G.BGTree = root + "BGTree.webp";
   G.BGTreeActive = root + "BGTreeActive.webp";
   for (const [id, [icon, name, stats]] of Object.entries(variants[kind])) {
@@ -29,14 +33,23 @@ export async function mountTree(panel, kind, ascendancy, signal) {
   N[start][2] = 80;
   N[start][3] = "portrait";
   N[start][4] = kind;
-  const pins = {
-    Duelist: ["3608", "28492"],
-    Ranger: ["35987", "30341"],
-    Monk: ["49220", "63064"],
-    Shadow: ["48198", "40213"],
-    Witch: ["2254", "51184"],
-    Sorceress: ["3823", "61338"],
-  }[kind];
+  const last = R.at(-1);
+  const pins = [
+    R.slice(1, -1)
+      .reverse()
+      .find((id) => N[id][2] === 49 || N[id][2] === 69) ||
+      R[Math.floor(R.length / 2)],
+    last,
+  ];
+  panel.dataset.nodes = R.join(",");
+  const xs = R.map((id) => N[id][0]),
+    ys = R.map((id) => N[id][1]);
+  const fit = () =>
+    Math.max(
+      2200,
+      Math.max(...xs) - Math.min(...xs) + 1150,
+      ((Math.max(...ys) - Math.min(...ys) + 1600) * W) / H,
+    );
   const map = panel.querySelector("canvas"),
     info = panel.querySelector("#info"),
     tip = panel.querySelector("#tip"),
@@ -239,10 +252,10 @@ export async function mountTree(panel, kind, ascendancy, signal) {
   }
   function home() {
     select(0);
-    cx = N[start][0];
-    cy = N[start][1];
-    w = Math.max(2820, (5000 * W) / H);
-    read(start);
+    cx = (Math.min(...xs) + Math.max(...xs)) / 2;
+    cy = (Math.min(...ys) + Math.max(...ys)) / 2;
+    w = fit();
+    read(last);
     update();
   }
   function focusNode(id) {
@@ -265,7 +278,7 @@ export async function mountTree(panel, kind, ascendancy, signal) {
       home();
       return;
     }
-    if (mode === 0) w = Math.max(2820, (5000 * W) / H);
+    if (mode === 0) w = fit();
     else if (mode > 0) w = Math.max(1750, (2150 * W) / H);
     else w = (w * W) / oldW;
     update();
@@ -304,7 +317,7 @@ export async function mountTree(panel, kind, ascendancy, signal) {
   buttons[0].onclick = home;
   pins.forEach((id, i) => {
     buttons[i + 1].onclick = () => focusNode(id);
-    buttons[i + 1].textContent = N[id][4];
+    buttons[i + 1].textContent = (i ? "End · " : "") + N[id][4];
   });
   const controls = panel.querySelectorAll("#zoom button");
   controls[0].onclick = () => zoom(0.76);

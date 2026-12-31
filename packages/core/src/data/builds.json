@@ -198,5 +198,141 @@
     "updatedAt": "Dec 21, 2026",
     "coreRequiredItems": [{"id":"greentusk","name":"Greentusk weapon-set setup"},{"id":"sword","name":"High-DPS sword for the main setup"},{"id":"charges","name":"Engage to generate Frenzy Charges"}],
     "optionalUpgrades": [{"id":"chest","name":"Rare chest for budget or Morior Invictus for defence"},{"id":"formation","name":"Fallen Formation option for speed and damage"}]
+  },
+  {
+    "id": "ice-strike-invoker",
+    "name": "Ice Strike Hollow Palm Invoker",
+    "class": "Monk",
+    "ascendancy": "Invoker",
+    "playstyle": "Melee",
+    "favorites": "363",
+    "stage": "Campaign · 1.0",
+    "sourceUrl": "https://mobalytics.gg/poe-2/builds/spud-the-king-hollow-palm-technique-ice-monk-levelling",
+    "summary": "Level an ice Monk with a quarterstaff, then switch to unarmed Ice Strike and Tempest Bell.",
+    "gameplay": "Freeze packs, drop the bell near a boss and keep striking it to trigger shockwaves.",
+    "mainSkills": [
+      "Ice Strike",
+      "Tempest Bell",
+      "Frozen Locus",
+      "Hand of Chayula"
+    ],
+    "gearPriorities": [
+      "Quarterstaff until Hollow Palm Technique",
+      "Flat attack damage on rings",
+      "Evasion and energy shield on armour"
+    ],
+    "strengths": [
+      "Freeze packs, drop the bell near a boss and keep striking it to trigger shockwaves."
+    ],
+    "weaknesses": [
+      "Removing your weapon before allocating Hollow Palm interrupts the setup."
+    ],
+    "coreRequiredItems": [
+      {
+        "id": "core",
+        "name": "Quarterstaff until Hollow Palm Technique"
+      }
+    ],
+    "optionalUpgrades": [
+      {
+        "id": "upgrade",
+        "name": "Evasion and energy shield on armour"
+      }
+    ],
+    "questRewards": [
+      "Check the linked guide before choosing permanent rewards."
+    ],
+    "updatedAt": "Dec 31, 2026"
+  },
+  {
+    "id": "sandblast-master-at-arms",
+    "name": "Sandblast Master at Arms",
+    "class": "Duelist",
+    "ascendancy": "Master at Arms",
+    "playstyle": "Melee",
+    "favorites": "83",
+    "stage": "Endgame · 1.0",
+    "sourceUrl": "https://mobalytics.gg/poe-2/builds/sandblast-master-at-arms",
+    "summary": "An endgame Duelist with three weapon sets for movement, physical sand damage and Frenzy generation.",
+    "gameplay": "Use Shroud to travel, clear with Sandblast and use Engage before Eviscerate on bosses.",
+    "mainSkills": [
+      "Sandblast",
+      "Sand of the Dunes",
+      "Engage",
+      "Eviscerate",
+      "Shroud"
+    ],
+    "gearPriorities": [
+      "Physical swords with vampiric sand discs on one sword",
+      "Greentusk for charge generation",
+      "Temporalis for a luxury swap"
+    ],
+    "strengths": [
+      "Use Shroud to travel, clear with Sandblast and use Engage before Eviscerate on bosses."
+    ],
+    "weaknesses": [
+      "This setup needs multiple weapon sets and is expensive to assemble."
+    ],
+    "coreRequiredItems": [
+      {
+        "id": "core",
+        "name": "Physical swords with vampiric sand discs on one sword"
+      }
+    ],
+    "optionalUpgrades": [
+      {
+        "id": "upgrade",
+        "name": "Temporalis for a luxury swap"
+      }
+    ],
+    "questRewards": [
+      "Check the linked guide before choosing permanent rewards."
+    ],
+    "updatedAt": "Dec 31, 2026"
+  },
+  {
+    "id": "spark-comet-endgame",
+    "name": "Spark Comet Stormweaver Endgame",
+    "class": "Sorceress",
+    "ascendancy": "Stormweaver",
+    "playstyle": "Caster",
+    "favorites": "1.2K",
+    "stage": "Endgame · 1.0",
+    "sourceUrl": "https://mobalytics.gg/poe-2/builds/spark-comet-stormweaver-endgame-guide",
+    "summary": "Turn Spark into a cold conversion setup that triggers Comets. For established Stormweavers with reliable mana recovery.",
+    "gameplay": "Use the swap staff to place Sigil of Power and Frost Bomb, then return to Spark.",
+    "mainSkills": [
+      "Spark",
+      "Comet",
+      "Frost Bomb",
+      "Sigil of Power"
+    ],
+    "gearPriorities": [
+      "Call of the Brotherhood for cold conversion",
+      "Chiming Staff for exposure",
+      "High energy shield chest with Spirit"
+    ],
+    "strengths": [
+      "Use the swap staff to place Sigil of Power and Frost Bomb, then return to Spark."
+    ],
+    "weaknesses": [
+      "Triggering Comets can drain mana before your recovery is ready."
+    ],
+    "coreRequiredItems": [
+      {
+        "id": "core",
+        "name": "Call of the Brotherhood for cold conversion"
+      }
+    ],
+    "optionalUpgrades": [
+      {
+        "id": "upgrade",
+        "name": "High energy shield chest with Spirit"
+      }
+    ],
+    "questRewards": [
+      "Check the linked guide before choosing permanent rewards."
+    ],
+    "updatedAt": "Dec 31, 2026"
   }
 ]

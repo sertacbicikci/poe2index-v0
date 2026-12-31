@@ -10,6 +10,7 @@ import positions from "./positions.json";
 import gems from "./gems.json";
 
 export type Stage = {
+  route?: string[];
   label: string;
   title: string;
   tip: string;
@@ -45,58 +46,158 @@ function External({
     </a>
   );
 }
-function Gear({
-  stage,
-  open,
-  cyclone,
-}: {
-  stage: Stage;
-  open: (x: Info) => void;
-  cyclone: boolean;
-}) {
+type Props = { stage: Stage; build: BuildDefinition; open: (x: Info) => void };
+function swaps({ stage, build }: Props) {
+  const sets: Record<number, [string, string, string]> = {
+    1: ["", "", "Main setup"],
+  };
+  const id = build.id;
+  if (id === "sandblast-master-at-arms") {
+    sets[2] = [
+      "Corroded_Longsword",
+      "Vampiric_Longsword",
+      "Example bases only. Use two physical swords, one with vampiric sand discs.",
+    ];
+    sets[3] = [
+      "Greentusk",
+      "",
+      "Use Engage for Frenzy charges before switching to Set 2.",
+    ];
+  }
+  if (id === "spark-comet-endgame")
+    sets[2] = [
+      "Chiming_Staff",
+      "",
+      "Use Sigil of Power and Frost Bomb before switching back to Spark.",
+    ];
+  if (id.includes("cyclone")) {
+    if (stage.label === "Speed")
+      sets[2] = ["", "Wooden_Buckler", "Buckler for Parry"];
+    else if (stage.label !== "Early maps")
+      sets[2] = [
+        "Glass_Shank",
+        stage.label === "Lv. 1–10" ? "" : "Wooden_Buckler",
+        "Dagger for Shroud. Add a buckler for Parry when available.",
+      ];
+    if (stage.pair)
+      sets[3] = [
+        "Greentusk",
+        stage.label === "Early maps" ? "Corroded_Longsword" : "Greentusk",
+        "Dual swords for Engage and Gladiator’s Prowess. Return to Set 1 for Cyclone.",
+      ];
+  }
+  if (id.includes("eviscerate")) {
+    sets[2] = ["Glass_Shank", "", "Optional movement swap for Shroud."];
+    if (stage.pair)
+      sets[3] = ["Greentusk", "", "Use Engage to generate Frenzy Charges."];
+  }
+  if (
+    id.includes("stormweaver") &&
+    ["Acts 4–6", "Spark", "Comet"].includes(stage.label)
+  )
+    sets[2] = [
+      "Chiming_Staff",
+      "",
+      "Use Sigil of Power before switching back.",
+    ];
+  if (
+    id.includes("lightning-arrow-endgame") &&
+    stage.skills.some((x) => x[0] === "Voltaic_Mark")
+  )
+    sets[2] = [
+      stage.gear[0]![0]!,
+      stage.gear[2]?.[0] ?? "",
+      "Assign Voltaic Mark here. Bow and quiver shown as examples.",
+    ];
+  return sets;
+}
+function sockets(stage: Stage, build: BuildDefinition, set: number) {
+  const r: Record<number, string[]> = {};
+  const id = build.id;
+  const speed = stage.label === "Speed";
+  const bow = id.includes("lightning-arrow-endgame");
+  const low = Number(stage.label.match(/^Lv. (\d+)/)?.[1] || 0);
+  const early = /^Act [12]$/.test(stage.label) || (low > 0 && low < 15);
+  if (set === 1 && !stage.unarmed) {
+    r[0] = [
+      bow
+        ? "Greater_Iron_Rune"
+        : stage.label === "Comet"
+          ? "Desert_Rune"
+          : early
+            ? "Lesser_Iron_Rune"
+            : "Iron_Rune",
+    ];
+    if (stage.gear[2]?.[0]?.includes("Dagger")) r[2] = r[0]!;
+  }
+  if (!speed) r[1] = ["Lesser_Glacial_Rune"];
+  if (!speed) r[9] = ["Lesser_Storm_Rune"];
+  if (!speed) r[4] = ["Lesser_Desert_Rune"];
+  if (bow) r[4] = ["Greater_Iron_Rune"];
+  if (speed) {
+    r[4] = ["Soul_Core_of_Jiquani", "Amanamus_Gaze"];
+    r[9] = ["Bat_Idol"];
+  }
+  return r;
+}
+function Gear(props: Props) {
+  const { stage, open, build } = props;
+  const sets = swaps(props);
+  const [set, pick] = useState(1);
   const [index, setIndex] = useState(
     stage.unarmed ? 7 : stage.label === "Speed" ? 4 : 0,
   );
-  const [slug, title, desc] = stage.gear[index]!;
+  const [left, right, note] = sets[set]!;
+  const gear = stage.gear.slice();
+  if (set !== 1) {
+    gear[0] = left ? [left, left.replaceAll("_", " "), note] : null;
+    gear[2] = right ? [right, right.replaceAll("_", " "), note] : null;
+  }
+  const runes = sockets(stage, build, set);
+  const [slug, title, desc] = gear[index]!;
   return (
     <section id="equipment" className="pcard">
       <h2>
-        Equipment{" "}
-        <span className="pairbox">
-          <small>Example gear</small>
-          {stage.pair && (
-            <button
-              id="pair"
-              onClick={() =>
-                open({
-                  slug: "Greentusk",
-                  title: cyclone ? "Greentusk ×2" : "Greentusk",
-                  context: cyclone ? "Weapon set 3" : "Weapon swap",
-                  description: cyclone
-                    ? "Equip a pair in set 3 for Engage and Gladiator’s Prowess. Keep Cyclone on your main set."
-                    : "Use Engage with Greentusk to generate Frenzy Charges before switching back to your damage sword.",
-                })
-              }
-            >
-              <Icon id="Greentusk" />
-              {cyclone ? "Set 3 · Greentusk ×2" : "Greentusk"}
-            </button>
-          )}
-        </span>
+        Equipment <small>Example gear</small>
       </h2>
+      {sets[2] || sets[3] ? (
+        <div className="weaponTabs" role="group" aria-label="Weapon set">
+          {Object.keys(sets)
+            .map(Number)
+            .map((n) => (
+              <button
+                key={n}
+                aria-pressed={set === n}
+                onClick={() => {
+                  pick(n);
+                  setIndex(sets[n]![0] || n === 1 ? 0 : 2);
+                }}
+              >
+                Set {n}
+              </button>
+            ))}
+        </div>
+      ) : null}
+      {set !== 1 && <small className="swapNote">{note}</small>}
       <div className="closet">
         <div className="inventory" id="gear">
-          {!stage.gear[2] && (
+          {!gear[2] && (
             <span className="solo">
-              {stage.unarmed
-                ? "Unarmed"
-                : stage.gear[0]?.[0]?.endsWith("_Trap")
-                  ? "Trap"
-                  : "Two-handed"}
+              {set !== 1
+                ? "Unused"
+                : stage.unarmed
+                  ? "Unarmed"
+                  : stage.gear[0]?.[0]?.endsWith("_Trap")
+                    ? "Trap"
+                    : "Two-handed"}
             </span>
           )}
-          {stage.unarmed && <span className="solo left">Unarmed</span>}
-          {stage.gear.map((item, i) => {
+          {!gear[0] && (
+            <span className="solo left">
+              {stage.unarmed ? "Unarmed" : "Unused"}
+            </span>
+          )}
+          {gear.map((item, i) => {
             if (!item) return null;
             const [x, y, w, h, slot] = positions[i]!;
             const name = item[1] + " · " + slot;
@@ -117,6 +218,11 @@ function Gear({
                 onClick={() => setIndex(i)}
               >
                 <Icon id={item[0]!} />
+                <span className="runeStack">
+                  {runes[i]?.map((k) => (
+                    <Icon key={k} id={k} />
+                  ))}
+                </span>
               </button>
             );
           })}
@@ -126,14 +232,78 @@ function Gear({
         <div>
           <b>{title}</b>
           <small>{positions[index]![4]}</small>
-          <p>{desc}</p>
+          {(set === 1 || ![0, 2].includes(index)) && <p>{desc}</p>}
+          {runes[index]?.map((k) => (
+            <button
+              className="runeLink"
+              key={k}
+              onClick={() =>
+                open({
+                  slug: k,
+                  title: k
+                    .replaceAll("_", " ")
+                    .replace("Amanamus", "Amanamu’s"),
+                  context: "Socket · " + title,
+                  description:
+                    k === "Bat_Idol"
+                      ? "Helps maintain Blood Stance in the Speed variant."
+                      : k === "Desert_Rune"
+                        ? "Extra fire damage for the Comet setup if you lack another source."
+                        : index === 4 && stage.label === "Speed"
+                          ? "Use this with the other listed augment on a two-socket Fallen Formation."
+                          : "Optional socket choice. Check your item and level requirements before spending a rune.",
+                })
+              }
+            >
+              <Icon id={k} />
+              {k.replaceAll("_", " ").replace("Amanamus", "Amanamu’s")}
+            </button>
+          ))}
         </div>
         <External href={db(slug!)}>PoE2DB</External>
       </div>
     </section>
   );
 }
-function Skills({ stage, open }: { stage: Stage; open: (x: Info) => void }) {
+// Character requirements for unmodified gem ranks (PoE2DB level tables).
+const thresholds = [
+  1, 3, 6, 10, 14, 18, 22, 26, 31, 36, 41, 46, 52, 58, 64, 66, 72, 78, 84, 90,
+];
+function Skills({ stage, open, build }: Props) {
+  const range = stage.label.match(/^Lv. (\d+)–(\d+)/);
+  const targets: Record<string, number> =
+    build.id === "sandblast-master-at-arms" && stage.label === "Endgame"
+      ? {
+          Sandblast: 20,
+          Sand_of_the_Dunes: 20,
+          Shroud: 6,
+          Engage: 19,
+          Eviscerate: 20,
+        }
+      : build.id === "spark-comet-endgame"
+        ? {
+            Spark: 20,
+            Mana_Tempest: 19,
+            Frost_Bomb: 19,
+            Cast_on_Elemental_Ailment: 19,
+          }
+        : stage.label === "Speed"
+          ? {
+              Cyclone: 20,
+              Gladiators_Prowess: 14,
+              Engage: 15,
+              Herald_of_Blood: 19,
+              Intimidate: 17,
+            }
+          : build.class === "Monk" && stage.label === "Endgame"
+            ? {
+                Whirling_Assault: 20,
+                Trinity: 20,
+                Hollow_Focus: 20,
+                Charged_Staff: 20,
+              }
+            : {};
+
   function detail(slug: string, context: string) {
     const [title, description] = gemList[slug]!;
     open({ slug, title: title!, description: description!, context });
@@ -147,15 +317,35 @@ function Skills({ stage, open }: { stage: Stage; open: (x: Info) => void }) {
         const id = key!,
           [title, , level] = gemList[id]!;
         const role =
-          stage.pair && id === "Engage"
-            ? "Weapon swap"
-            : id === "Gladiators_Prowess"
-              ? "Set 3"
-              : id === "Cyclone"
-                ? "Set 1"
-                : level
-                  ? "From Lv. " + level
-                  : "";
+          build.id === "sandblast-master-at-arms"
+            ? id === "Shroud"
+              ? "Set 1"
+              : id === "Engage"
+                ? "Set 3"
+                : "Set 2"
+            : build.id === "spark-comet-endgame" &&
+                ["Frost_Bomb", "Sigil_of_Power"].includes(id)
+              ? "Set 2"
+              : stage.pair && ["Engage", "Gladiators_Prowess"].includes(id)
+                ? "Set 3"
+                : id === "Cyclone"
+                  ? "Set 1"
+                  : id === "Shroud" && build.id.includes("cyclone")
+                    ? "Set 2"
+                    : id === "Voltaic_Mark" &&
+                        build.id.includes("arrow-endgame")
+                      ? "Set 2"
+                      : "";
+        const min = Number(level);
+        const start = range ? Number(range[1]) : min;
+        const end = range ? Number(range[2]) : 90;
+        const steps = thresholds
+          .map((lv, i) => ({ lv, rank: i + 1 }))
+          .filter(
+            ({ lv, rank }) =>
+              lv >= min && lv <= end && (thresholds[rank] ?? 100) > start,
+          );
+        const fixed = id === "Shroud" && build.id.includes("daggers");
         return (
           <div key={id} className={linked.length > 3 ? "pgroup" : "pgroup few"}>
             <button
@@ -167,6 +357,36 @@ function Skills({ stage, open }: { stage: Stage; open: (x: Info) => void }) {
               <small>{role}</small>
               <Icon id={id} />
             </button>
+            {min > 0 && id !== "Demon_Form" && (
+              <details className="ranks">
+                <summary>
+                  {fixed
+                    ? "Keep gem at Lv. 1"
+                    : targets[id]
+                      ? "Target gem Lv. " + targets[id]
+                      : steps.length === 0
+                        ? "Unlocks at character Lv. " + min
+                        : range
+                          ? "Gem Lv. " +
+                            steps[0]!.rank +
+                            (steps.length > 1 ? " → " + steps.at(-1)!.rank : "")
+                          : "Gem progression"}{" "}
+                  · {stage.label}
+                </summary>
+                <p>
+                  Minimum character level → gem rank. Upgrade when you have the
+                  gem and attributes.
+                </p>
+                <div>
+                  {steps.map(({ lv, rank }) => (
+                    <span key={lv}>
+                      Lv. {lv} → <b>{rank}</b>
+                    </span>
+                  ))}
+                </div>
+                <External href={db(id)}>Level data</External>
+              </details>
+            )}
             {linked.length > 0 && (
               <div className="slots">
                 {linked.map((k) => (
@@ -199,7 +419,7 @@ function Skills({ stage, open }: { stage: Stage; open: (x: Info) => void }) {
     </section>
   );
 }
-function Tree({ build }: { build: BuildDefinition }) {
+function Tree({ build, stage }: { build: BuildDefinition; stage?: Stage | undefined }) {
   const ref = useRef<HTMLDivElement>(null);
   const [state, set] = useState("idle");
   useEffect(() => {
@@ -213,7 +433,13 @@ function Tree({ build }: { build: BuildDefinition }) {
         set("loading");
         import("./tree")
           .then((m) =>
-            m.mountTree(el, build.class, build.ascendancy, ctrl.signal),
+            m.mountTree(
+              el,
+              build.class,
+              build.ascendancy,
+              ctrl.signal,
+              stage?.route,
+            ),
           )
           .then((stop) => {
             if (ctrl.signal.aborted) {
@@ -235,11 +461,11 @@ function Tree({ build }: { build: BuildDefinition }) {
       observer.disconnect();
       cleanup?.();
     };
-  }, [build.class, build.ascendancy]);
+  }, [build.class, build.ascendancy, stage?.route]);
   return (
     <section id="passive-tree">
       <h2>
-        Passive tree <small>Example route · All stages</small>
+        Passive tree <small>{stage?.label} · Example route</small>
         <External href={build.sourceUrl}>Author’s planner</External>
       </h2>
       <div id="panel" ref={ref} className="pcard" data-state={state}>
@@ -289,7 +515,6 @@ export function BuildGuide({
 }) {
   const [name, author] = cardDetails[build.id] ?? [build.name, "Mobalytics"];
   const kind = build.class.toLowerCase();
-  const cyclone = build.id === "ronarray-cyclone-master-at-arms";
   const [step, select] = useState(0),
     [alternate, switchTo] = useState(false);
   const [detail, show] = useState<Info | null>(null);
@@ -308,7 +533,15 @@ export function BuildGuide({
         : "";
   return (
     <div className="wrap poe-guide" id="top">
+      {[
+        "ice-strike-invoker",
+        "sandblast-master-at-arms",
+        "spark-comet-endgame",
+      ].includes(build.id) && (
+        <link rel="stylesheet" href="/guides/advanced.css" precedence="guide" />
+      )}
       <link rel="stylesheet" href="/guides/common.css" precedence="guide" />
+      <link rel="stylesheet" href="/guides/sockets.css" precedence="guide" />
       <link
         rel="stylesheet"
         href={"/guides/" + kind + ".css"}
@@ -396,16 +629,22 @@ export function BuildGuide({
           </div>
           <div className="pcolumns">
             <Gear
-              key={step + String(alternate)}
+              key={"gear" + step + String(alternate)}
               stage={stage}
               open={open}
-              cyclone={cyclone}
+              build={build}
             />
-            <Skills stage={stage} open={open} />
+            <Skills
+              key={"skills" + step + String(alternate)}
+              build={build}
+              stage={stage}
+              open={open}
+            />
           </div>
           <div className="pcredit">
-            PoE2Index examples based on {author}’s guide. Check level,
-            attributes and sockets before switching.
+            PoE2Index examples based on {author}’s guide. PoE2Index socket
+            examples · Choose armour runes to fill missing resistances. Check
+            level, attributes and sockets before switching.
             {other && (
               <Link href={"/builds/fubgun-lightning-arrow-" + other}>
                 Open {other} guide →
@@ -414,8 +653,51 @@ export function BuildGuide({
           </div>
         </>
       )}
-      <Tree build={build} />
+      <div className="treeStages">
+        <label>
+          Passive tree stage{" "}
+          <select
+            value={step}
+            onChange={(e) => {
+              select(Number(e.target.value));
+              switchTo(false);
+            }}
+          >
+            {stages.map((v, i) => (
+              <option value={i} key={v.label}>
+                {v.label}
+              </option>
+            ))}
+          </select>
+        </label>
+        <span aria-live="polite">
+          {(stage?.route?.length ?? 1) - 1} nodes · PoE2Index example
+        </span>
+      </div>
+      <Tree key={step} build={build} stage={stage} />
+
       <div className="pnotes">
+        <details>
+          <summary>All stages · {name}</summary>
+          {stages.map((v, i) => (
+            <p key={v.label}>
+              <a
+                href="#stageBar"
+                onClick={() => {
+                  select(i);
+                  switchTo(false);
+                }}
+              >
+                {v.label} · {v.title}
+              </a>
+              <br />
+              {v.tip}{" "}
+              <strong>
+                {v.skills.map((row) => gemList[row[0]!]![0]).join(" · ")}
+              </strong>
+            </p>
+          ))}
+        </details>
         <details>
           <summary>Build cost &amp; budget</summary>
           <BuildCost build={build} detail />

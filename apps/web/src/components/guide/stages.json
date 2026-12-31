@@ -83,6 +83,13 @@
           "Lesser Mana Flask",
           "Keep a current mana flask for long boss fights."
         ]
+      ],
+      "route": [
+        "50459",
+        "56651",
+        "38143",
+        "43746",
+        "16460"
       ]
     },
     {
@@ -171,6 +178,17 @@
           "Grand Mana Flask",
           "Keep a current mana flask for long boss fights."
         ]
+      ],
+      "route": [
+        "50459",
+        "56651",
+        "38143",
+        "43746",
+        "16460",
+        "28992",
+        "13828",
+        "49691",
+        "31409"
       ]
     },
     {
@@ -259,6 +277,22 @@
           "Grand Mana Flask",
           "Keep a current mana flask for long boss fights."
         ]
+      ],
+      "route": [
+        "50459",
+        "56651",
+        "38143",
+        "43746",
+        "16460",
+        "28992",
+        "13828",
+        "49691",
+        "31409",
+        "50437",
+        "35987",
+        "22795",
+        "42781",
+        "43923"
       ]
     },
     {
@@ -347,6 +381,26 @@
           "Gargantuan Mana Flask",
           "Keep a current mana flask for long boss fights."
         ]
+      ],
+      "route": [
+        "50459",
+        "56651",
+        "38143",
+        "43746",
+        "16460",
+        "28992",
+        "13828",
+        "49691",
+        "31409",
+        "50437",
+        "35987",
+        "22795",
+        "42781",
+        "43923",
+        "19104",
+        "6772",
+        "60505",
+        "28050"
       ]
     },
     {
@@ -435,6 +489,30 @@
           "Gargantuan Mana Flask",
           "Keep a current mana flask for long boss fights."
         ]
+      ],
+      "route": [
+        "50459",
+        "56651",
+        "38143",
+        "43746",
+        "16460",
+        "28992",
+        "13828",
+        "49691",
+        "31409",
+        "50437",
+        "35987",
+        "22795",
+        "42781",
+        "43923",
+        "19104",
+        "6772",
+        "60505",
+        "28050",
+        "63888",
+        "61356",
+        "12498",
+        "30341"
       ]
     }
   ],
@@ -527,6 +605,22 @@
           "Ultimate Mana Flask",
           "Keep a current mana flask for long boss fights."
         ]
+      ],
+      "route": [
+        "50459",
+        "56651",
+        "38143",
+        "43746",
+        "16460",
+        "28992",
+        "13828",
+        "49691",
+        "31409",
+        "50437",
+        "35987",
+        "22795",
+        "42781",
+        "43923"
       ]
     },
     {
@@ -617,6 +711,25 @@
           "Ultimate Mana Flask",
           "Keep a current mana flask for long boss fights."
         ]
+      ],
+      "route": [
+        "50459",
+        "56651",
+        "38143",
+        "43746",
+        "16460",
+        "28992",
+        "13828",
+        "49691",
+        "31409",
+        "50437",
+        "35987",
+        "22795",
+        "42781",
+        "43923",
+        "19104",
+        "6772",
+        "60505"
       ]
     },
     {
@@ -707,6 +820,27 @@
           "Ultimate Mana Flask",
           "Keep a current mana flask for long boss fights."
         ]
+      ],
+      "route": [
+        "50459",
+        "56651",
+        "38143",
+        "43746",
+        "16460",
+        "28992",
+        "13828",
+        "49691",
+        "31409",
+        "50437",
+        "35987",
+        "22795",
+        "42781",
+        "43923",
+        "19104",
+        "6772",
+        "60505",
+        "28050",
+        "63888"
       ]
     },
     {
@@ -797,6 +931,30 @@
           "Ultimate Mana Flask",
           "Keep a current mana flask for long boss fights."
         ]
+      ],
+      "route": [
+        "50459",
+        "56651",
+        "38143",
+        "43746",
+        "16460",
+        "28992",
+        "13828",
+        "49691",
+        "31409",
+        "50437",
+        "35987",
+        "22795",
+        "42781",
+        "43923",
+        "19104",
+        "6772",
+        "60505",
+        "28050",
+        "63888",
+        "61356",
+        "12498",
+        "30341"
       ]
     }
   ],
@@ -878,6 +1036,12 @@
           "Lesser Mana Flask",
           "Keep a current mana flask for long boss fights."
         ]
+      ],
+      "route": [
+        "44683",
+        "52980",
+        "44343",
+        "55276"
       ]
     },
     {
@@ -958,6 +1122,15 @@
           "Greater Mana Flask",
           "Keep a current mana flask for long boss fights."
         ]
+      ],
+      "route": [
+        "44683",
+        "52980",
+        "44343",
+        "55276",
+        "13411",
+        "48198",
+        "10364"
       ]
     },
     {
@@ -1031,6 +1204,18 @@
           "Grand Mana Flask",
           "Keep a current mana flask for long boss fights."
         ]
+      ],
+      "route": [
+        "44683",
+        "52980",
+        "44343",
+        "55276",
+        "13411",
+        "48198",
+        "10364",
+        "42857",
+        "7576",
+        "33866"
       ]
     },
     {
@@ -1114,6 +1299,21 @@
           "Gargantuan Mana Flask",
           "Keep a current mana flask for long boss fights."
         ]
+      ],
+      "route": [
+        "44683",
+        "52980",
+        "44343",
+        "55276",
+        "13411",
+        "48198",
+        "10364",
+        "42857",
+        "7576",
+        "33866",
+        "49220",
+        "40068",
+        "32683"
       ]
     },
     {
@@ -1198,6 +1398,24 @@
           "Ultimate Mana Flask",
           "Keep a current mana flask for long boss fights."
         ]
+      ],
+      "route": [
+        "44683",
+        "52980",
+        "44343",
+        "55276",
+        "13411",
+        "48198",
+        "10364",
+        "42857",
+        "7576",
+        "33866",
+        "49220",
+        "40068",
+        "32683",
+        "65437",
+        "63064",
+        "4157"
       ]
     },
     {
@@ -1284,6 +1502,27 @@
           "Ultimate Mana Flask",
           "Keep a current mana flask for long boss fights."
         ]
+      ],
+      "route": [
+        "44683",
+        "52980",
+        "44343",
+        "55276",
+        "13411",
+        "48198",
+        "10364",
+        "42857",
+        "7576",
+        "33866",
+        "49220",
+        "40068",
+        "32683",
+        "65437",
+        "63064",
+        "4157",
+        "34168",
+        "36778",
+        "36479"
       ]
     }
   ],
@@ -1374,6 +1613,13 @@
           "Lesser Mana Flask",
           "Keep a current mana flask for long boss fights."
         ]
+      ],
+      "route": [
+        "54447",
+        "44871",
+        "56216",
+        "9485",
+        "60685"
       ]
     },
     {
@@ -1462,6 +1708,16 @@
           "Greater Mana Flask",
           "Keep a current mana flask for long boss fights."
         ]
+      ],
+      "route": [
+        "54447",
+        "44871",
+        "56216",
+        "9485",
+        "60685",
+        "2254",
+        "4739",
+        "18845"
       ]
     },
     {
@@ -1552,6 +1808,19 @@
           "Grand Mana Flask",
           "Keep a current mana flask for long boss fights."
         ]
+      ],
+      "route": [
+        "54447",
+        "44871",
+        "56216",
+        "9485",
+        "60685",
+        "2254",
+        "4739",
+        "18845",
+        "55807",
+        "6686",
+        "51184"
       ]
     },
     {
@@ -1640,6 +1909,23 @@
           "Gargantuan Mana Flask",
           "Keep a current mana flask for long boss fights."
         ]
+      ],
+      "route": [
+        "54447",
+        "44871",
+        "56216",
+        "9485",
+        "60685",
+        "2254",
+        "4739",
+        "18845",
+        "55807",
+        "6686",
+        "51184",
+        "13769",
+        "59636",
+        "1826",
+        "39037"
       ]
     },
     {
@@ -1730,6 +2016,27 @@
           "Ultimate Mana Flask",
           "Keep a current mana flask for long boss fights."
         ]
+      ],
+      "route": [
+        "54447",
+        "44871",
+        "56216",
+        "9485",
+        "60685",
+        "2254",
+        "4739",
+        "18845",
+        "55807",
+        "6686",
+        "51184",
+        "13769",
+        "59636",
+        "1826",
+        "39037",
+        "11672",
+        "65393",
+        "2732",
+        "16790"
       ]
     },
     {
@@ -1821,6 +2128,30 @@
           "Ultimate Mana Flask",
           "Keep a current mana flask for long boss fights."
         ]
+      ],
+      "route": [
+        "54447",
+        "44871",
+        "56216",
+        "9485",
+        "60685",
+        "2254",
+        "4739",
+        "18845",
+        "55807",
+        "6686",
+        "51184",
+        "13769",
+        "59636",
+        "1826",
+        "39037",
+        "11672",
+        "65393",
+        "2732",
+        "16790",
+        "48030",
+        "62436",
+        "3215"
       ]
     }
   ],
@@ -1911,6 +2242,13 @@
           "Lesser Mana Flask",
           "Keep a current mana flask for long boss fights."
         ]
+      ],
+      "route": [
+        "54447",
+        "44871",
+        "56216",
+        "9485",
+        "60685"
       ]
     },
     {
@@ -2002,6 +2340,16 @@
           "Greater Mana Flask",
           "Keep a current mana flask for long boss fights."
         ]
+      ],
+      "route": [
+        "54447",
+        "44871",
+        "56216",
+        "9485",
+        "60685",
+        "2254",
+        "4739",
+        "18845"
       ]
     },
     {
@@ -2092,6 +2440,19 @@
           "Grand Mana Flask",
           "Keep a current mana flask for long boss fights."
         ]
+      ],
+      "route": [
+        "54447",
+        "44871",
+        "56216",
+        "9485",
+        "60685",
+        "2254",
+        "4739",
+        "18845",
+        "55807",
+        "6686",
+        "51184"
       ]
     },
     {
@@ -2183,6 +2544,23 @@
           "Gargantuan Mana Flask",
           "Keep a current mana flask for long boss fights."
         ]
+      ],
+      "route": [
+        "54447",
+        "44871",
+        "56216",
+        "9485",
+        "60685",
+        "2254",
+        "4739",
+        "18845",
+        "55807",
+        "6686",
+        "51184",
+        "13769",
+        "59636",
+        "1826",
+        "39037"
       ]
     },
     {
@@ -2273,6 +2651,27 @@
           "Ultimate Mana Flask",
           "Keep a current mana flask for long boss fights."
         ]
+      ],
+      "route": [
+        "54447",
+        "44871",
+        "56216",
+        "9485",
+        "60685",
+        "2254",
+        "4739",
+        "18845",
+        "55807",
+        "6686",
+        "51184",
+        "13769",
+        "59636",
+        "1826",
+        "39037",
+        "11672",
+        "65393",
+        "2732",
+        "16790"
       ]
     },
     {
@@ -2362,6 +2761,30 @@
           "Ultimate Mana Flask",
           "Keep a current mana flask for long boss fights."
         ]
+      ],
+      "route": [
+        "54447",
+        "44871",
+        "56216",
+        "9485",
+        "60685",
+        "2254",
+        "4739",
+        "18845",
+        "55807",
+        "6686",
+        "51184",
+        "13769",
+        "59636",
+        "1826",
+        "39037",
+        "11672",
+        "65393",
+        "2732",
+        "16790",
+        "48030",
+        "62436",
+        "3215"
       ]
     }
   ],
@@ -2446,6 +2869,13 @@
           "Lesser Mana Flask",
           "Keep a current mana flask for long boss fights."
         ]
+      ],
+      "route": [
+        "54447",
+        "4739",
+        "18845",
+        "55807",
+        "6686"
       ]
     },
     {
@@ -2526,6 +2956,18 @@
           "Greater Mana Flask",
           "Keep a current mana flask for long boss fights."
         ]
+      ],
+      "route": [
+        "54447",
+        "4739",
+        "18845",
+        "55807",
+        "6686",
+        "51184",
+        "44871",
+        "56216",
+        "9485",
+        "60685"
       ]
     },
     {
@@ -2606,6 +3048,22 @@
           "Grand Mana Flask",
           "Keep a current mana flask for long boss fights."
         ]
+      ],
+      "route": [
+        "54447",
+        "4739",
+        "18845",
+        "55807",
+        "6686",
+        "51184",
+        "44871",
+        "56216",
+        "9485",
+        "60685",
+        "2254",
+        "13769",
+        "59636",
+        "22314"
       ]
     },
     {
@@ -2689,6 +3147,26 @@
           "Gargantuan Mana Flask",
           "Keep a current mana flask for long boss fights."
         ]
+      ],
+      "route": [
+        "54447",
+        "4739",
+        "18845",
+        "55807",
+        "6686",
+        "51184",
+        "44871",
+        "56216",
+        "9485",
+        "60685",
+        "2254",
+        "13769",
+        "59636",
+        "22314",
+        "22821",
+        "3823",
+        "1826",
+        "39037"
       ]
     },
     {
@@ -2771,6 +3249,31 @@
           "Ultimate Mana Flask",
           "Keep a current mana flask for long boss fights."
         ]
+      ],
+      "route": [
+        "54447",
+        "4739",
+        "18845",
+        "55807",
+        "6686",
+        "51184",
+        "44871",
+        "56216",
+        "9485",
+        "60685",
+        "2254",
+        "13769",
+        "59636",
+        "22314",
+        "22821",
+        "3823",
+        "1826",
+        "39037",
+        "11672",
+        "65393",
+        "2732",
+        "16790",
+        "57710"
       ]
     },
     {
@@ -2856,6 +3359,35 @@
           "Ultimate Mana Flask",
           "Keep a current mana flask for long boss fights."
         ]
+      ],
+      "route": [
+        "54447",
+        "4739",
+        "18845",
+        "55807",
+        "6686",
+        "51184",
+        "44871",
+        "56216",
+        "9485",
+        "60685",
+        "2254",
+        "13769",
+        "59636",
+        "22314",
+        "22821",
+        "3823",
+        "1826",
+        "39037",
+        "11672",
+        "65393",
+        "2732",
+        "16790",
+        "57710",
+        "4456",
+        "4776",
+        "14363",
+        "61338"
       ]
     }
   ],
@@ -2942,6 +3474,12 @@
           "Lesser Mana Flask",
           "Keep a current mana flask for long boss fights."
         ]
+      ],
+      "route": [
+        "44683",
+        "52980",
+        "44343",
+        "55276"
       ]
     },
     {
@@ -3031,6 +3569,15 @@
           "Greater Mana Flask",
           "Keep a current mana flask for long boss fights."
         ]
+      ],
+      "route": [
+        "44683",
+        "52980",
+        "44343",
+        "55276",
+        "13411",
+        "48198",
+        "34136"
       ]
     },
     {
@@ -3115,6 +3662,17 @@
           "Grand Mana Flask",
           "Keep a current mana flask for long boss fights."
         ]
+      ],
+      "route": [
+        "44683",
+        "52980",
+        "44343",
+        "55276",
+        "13411",
+        "48198",
+        "34136",
+        "24239",
+        "55846"
       ]
     },
     {
@@ -3202,6 +3760,20 @@
           "Colossal Mana Flask",
           "Keep a current mana flask for long boss fights."
         ]
+      ],
+      "route": [
+        "44683",
+        "52980",
+        "44343",
+        "55276",
+        "13411",
+        "48198",
+        "34136",
+        "24239",
+        "55846",
+        "40213",
+        "29479",
+        "24825"
       ]
     },
     {
@@ -3290,6 +3862,23 @@
           "Gargantuan Mana Flask",
           "Keep a current mana flask for long boss fights."
         ]
+      ],
+      "route": [
+        "44683",
+        "52980",
+        "44343",
+        "55276",
+        "13411",
+        "48198",
+        "34136",
+        "24239",
+        "55846",
+        "40213",
+        "29479",
+        "24825",
+        "60738",
+        "37408",
+        "16460"
       ]
     },
     {
@@ -3377,6 +3966,26 @@
           "Ultimate Mana Flask",
           "Keep a current mana flask for long boss fights."
         ]
+      ],
+      "route": [
+        "44683",
+        "52980",
+        "44343",
+        "55276",
+        "13411",
+        "48198",
+        "34136",
+        "24239",
+        "55846",
+        "40213",
+        "29479",
+        "24825",
+        "60738",
+        "37408",
+        "16460",
+        "28992",
+        "13783",
+        "30695"
       ]
     }
   ],
@@ -3465,6 +4074,12 @@
           "Lesser Mana Flask",
           "Keep a current mana flask for long boss fights."
         ]
+      ],
+      "route": [
+        "44683",
+        "52980",
+        "44343",
+        "55276"
       ]
     },
     {
@@ -3548,6 +4163,16 @@
           "Medium Mana Flask",
           "Keep a current mana flask for long boss fights."
         ]
+      ],
+      "route": [
+        "44683",
+        "52980",
+        "44343",
+        "55276",
+        "13411",
+        "48198",
+        "34136",
+        "24239"
       ]
     },
     {
@@ -3631,6 +4256,19 @@
           "Grand Mana Flask",
           "Keep a current mana flask for long boss fights."
         ]
+      ],
+      "route": [
+        "44683",
+        "52980",
+        "44343",
+        "55276",
+        "13411",
+        "48198",
+        "34136",
+        "24239",
+        "55846",
+        "40213",
+        "29479"
       ]
     },
     {
@@ -3714,6 +4352,23 @@
           "Colossal Mana Flask",
           "Keep a current mana flask for long boss fights."
         ]
+      ],
+      "route": [
+        "44683",
+        "52980",
+        "44343",
+        "55276",
+        "13411",
+        "48198",
+        "34136",
+        "24239",
+        "55846",
+        "40213",
+        "29479",
+        "24825",
+        "60738",
+        "37408",
+        "16460"
       ]
     },
     {
@@ -3797,6 +4452,26 @@
           "Gargantuan Mana Flask",
           "Keep a current mana flask for long boss fights."
         ]
+      ],
+      "route": [
+        "44683",
+        "52980",
+        "44343",
+        "55276",
+        "13411",
+        "48198",
+        "34136",
+        "24239",
+        "55846",
+        "40213",
+        "29479",
+        "24825",
+        "60738",
+        "37408",
+        "16460",
+        "28992",
+        "13783",
+        "30695"
       ]
     }
   ],
@@ -3878,6 +4553,15 @@
           "Lesser Mana Flask",
           "Keep a current mana flask for long boss fights."
         ]
+      ],
+      "route": [
+        "50986",
+        "59915",
+        "97",
+        "7741",
+        "42500",
+        "59881",
+        "44605"
       ]
     },
     {
@@ -3960,6 +4644,22 @@
           "Greater Mana Flask",
           "Keep a current mana flask for long boss fights."
         ]
+      ],
+      "route": [
+        "50986",
+        "59915",
+        "97",
+        "7741",
+        "42500",
+        "59881",
+        "44605",
+        "52442",
+        "34061",
+        "56910",
+        "38779",
+        "44836",
+        "57039",
+        "11037"
       ]
     },
     {
@@ -4042,6 +4742,28 @@
           "Grand Mana Flask",
           "Keep a current mana flask for long boss fights."
         ]
+      ],
+      "route": [
+        "50986",
+        "59915",
+        "97",
+        "7741",
+        "42500",
+        "59881",
+        "44605",
+        "52442",
+        "34061",
+        "56910",
+        "38779",
+        "44836",
+        "57039",
+        "11037",
+        "14926",
+        "50609",
+        "54417",
+        "49657",
+        "43578",
+        "41210"
       ]
     },
     {
@@ -4125,6 +4847,35 @@
           "Gargantuan Mana Flask",
           "Keep a current mana flask for long boss fights."
         ]
+      ],
+      "route": [
+        "50986",
+        "59915",
+        "97",
+        "7741",
+        "42500",
+        "59881",
+        "44605",
+        "52442",
+        "34061",
+        "56910",
+        "38779",
+        "44836",
+        "57039",
+        "11037",
+        "14926",
+        "50609",
+        "54417",
+        "49657",
+        "43578",
+        "41210",
+        "63526",
+        "48635",
+        "21755",
+        "56608",
+        "54282",
+        "52125",
+        "2847"
       ]
     },
     {
@@ -4205,6 +4956,41 @@
           "Gargantuan Mana Flask",
           "Keep a current mana flask for long boss fights."
         ]
+      ],
+      "route": [
+        "50986",
+        "59915",
+        "97",
+        "7741",
+        "42500",
+        "59881",
+        "44605",
+        "52442",
+        "34061",
+        "56910",
+        "38779",
+        "44836",
+        "57039",
+        "11037",
+        "14926",
+        "50609",
+        "54417",
+        "49657",
+        "43578",
+        "41210",
+        "63526",
+        "48635",
+        "21755",
+        "56608",
+        "54282",
+        "52125",
+        "2847",
+        "54099",
+        "28492",
+        "59779",
+        "42350",
+        "61438",
+        "28510"
       ]
     },
     {
@@ -4288,6 +5074,48 @@
           "Ultimate Mana Flask",
           "Keep a current mana flask for long boss fights."
         ]
+      ],
+      "route": [
+        "50986",
+        "59915",
+        "97",
+        "7741",
+        "42500",
+        "59881",
+        "44605",
+        "52442",
+        "34061",
+        "56910",
+        "38779",
+        "44836",
+        "57039",
+        "11037",
+        "14926",
+        "50609",
+        "54417",
+        "49657",
+        "43578",
+        "41210",
+        "63526",
+        "48635",
+        "21755",
+        "56608",
+        "54282",
+        "52125",
+        "2847",
+        "54099",
+        "28492",
+        "59779",
+        "42350",
+        "61438",
+        "28510",
+        "45969",
+        "25374",
+        "53589",
+        "48670",
+        "51299",
+        "35265",
+        "31903"
       ]
     },
     {
@@ -4371,6 +5199,54 @@
           "Ultimate Mana Flask",
           "Keep a current mana flask for long boss fights."
         ]
+      ],
+      "route": [
+        "50986",
+        "59915",
+        "97",
+        "7741",
+        "42500",
+        "59881",
+        "44605",
+        "52442",
+        "34061",
+        "56910",
+        "38779",
+        "44836",
+        "57039",
+        "11037",
+        "14926",
+        "50609",
+        "54417",
+        "49657",
+        "43578",
+        "41210",
+        "63526",
+        "48635",
+        "21755",
+        "56608",
+        "54282",
+        "52125",
+        "2847",
+        "54099",
+        "28492",
+        "59779",
+        "42350",
+        "61438",
+        "28510",
+        "45969",
+        "25374",
+        "53589",
+        "48670",
+        "51299",
+        "35265",
+        "31903",
+        "37258",
+        "18221",
+        "23643",
+        "15435",
+        "57619",
+        "3608"
       ]
     }
   ],
@@ -4448,15 +5324,36 @@
       "skills": [
         [
           "Charged_Slash",
-          "Lightning_Attunement",
-          "Rapid_Attacks_I"
+          "Rapid_Attacks_I",
+          "Elemental_Armament_I",
+          "Lightning_Attunement"
         ],
         [
           "Bloodied_Blade",
-          "Rage_I"
+          "Rage_I",
+          "Rapid_Attacks_I"
+        ],
+        [
+          "Shroud"
+        ],
+        [
+          "Intimidate",
+          "Tireless"
         ]
       ],
-      "pair": false
+      "pair": false,
+      "route": [
+        "50986",
+        "59779",
+        "42350",
+        "61438",
+        "28510",
+        "10247",
+        "28370",
+        "14997",
+        "47856",
+        "32561"
+      ]
     },
     {
       "label": "Lv. 11–20",
@@ -4464,7 +5361,7 @@
       "tip": "Keep Charged Slash as your main attack. Look for a faster sword and movement speed on boots.",
       "note": "Ronarray’s vendor search highlights movement speed, physical damage, melee skill levels and attack speed.",
       "advice": [
-        "Use Lightning Attunement for damage. Try Chain I for packs if you have a second socket.",
+        "Add Lightning Attunement when you have room for a third support.",
         "At 16, look for Wake of Destruction. You can continue with regular boots while you save up."
       ],
       "gear": [
@@ -4531,15 +5428,44 @@
       "skills": [
         [
           "Charged_Slash",
-          "Lightning_Attunement",
-          "Chain_I"
+          "Rapid_Attacks_I",
+          "Elemental_Armament_I",
+          "Lightning_Attunement"
         ],
         [
           "Bloodied_Blade",
-          "Rage_I"
+          "Rage_I",
+          "Rapid_Attacks_I"
+        ],
+        [
+          "Shroud"
+        ],
+        [
+          "Intimidate",
+          "Tireless"
         ]
       ],
-      "pair": false
+      "pair": false,
+      "route": [
+        "50986",
+        "59779",
+        "42350",
+        "61438",
+        "28510",
+        "10247",
+        "28370",
+        "14997",
+        "47856",
+        "32561",
+        "51825",
+        "9164",
+        "25513",
+        "45969",
+        "25374",
+        "16168",
+        "55478",
+        "48006"
+      ]
     },
     {
       "label": "Lv. 21–30",
@@ -4547,7 +5473,7 @@
       "tip": "Cyclone becomes available at 22. Keep Charged Slash until the new setup feels stronger.",
       "note": "Ronarray recommends pairing Hiltless with Wake of Destruction. He suggests finishing the campaign with Charged Slash if the swap feels weak.",
       "advice": [
-        "Check your Strength and Dexterity before buying Hiltless. Use your existing sword until level 27.",
+        "At level 23, move to the next links as gems become available. Keep your existing sword until you can equip Hiltless.",
         "Gladiator’s Prowess becomes available at level 31. Save two Greentusks for the stance setup."
       ],
       "gear": [
@@ -4614,16 +5540,50 @@
       "skills": [
         [
           "Charged_Slash",
-          "Lightning_Attunement",
-          "Elemental_Armament_II"
+          "Rapid_Attacks_I",
+          "Elemental_Armament_II",
+          "Lightning_Attunement"
         ],
         [
           "Bloodied_Blade",
-          "Rage_I",
-          "Defensive_Stance"
+          "Defensive_Stance",
+          "Rapid_Attacks_I",
+          "Ancestral_Advantage"
+        ],
+        [
+          "Shroud"
+        ],
+        [
+          "Intimidate",
+          "Tireless"
         ]
       ],
-      "pair": false
+      "pair": false,
+      "route": [
+        "50986",
+        "59779",
+        "42350",
+        "61438",
+        "28510",
+        "10247",
+        "28370",
+        "14997",
+        "47856",
+        "32561",
+        "51825",
+        "9164",
+        "25513",
+        "45969",
+        "25374",
+        "16168",
+        "55478",
+        "48006",
+        "53589",
+        "48670",
+        "64995",
+        "17924",
+        "51867"
+      ]
     },
     {
       "label": "Lv. 31–45",
@@ -4783,17 +5743,80 @@
         "skills": [
           [
             "Charged_Slash",
-            "Lightning_Attunement",
-            "Elemental_Armament_II"
+            "Rapid_Attacks_I",
+            "Elemental_Armament_II",
+            "Lightning_Attunement"
           ],
           [
             "Bloodied_Blade",
-            "Rage_I",
-            "Defensive_Stance"
+            "Defensive_Stance",
+            "Rapid_Attacks_I",
+            "Ancestral_Advantage"
+          ],
+          [
+            "Shroud"
+          ],
+          [
+            "Intimidate",
+            "Tireless"
           ]
         ],
-        "pair": false
-      }
+        "pair": false,
+        "route": [
+          "50986",
+          "59779",
+          "42350",
+          "61438",
+          "28510",
+          "10247",
+          "28370",
+          "14997",
+          "47856",
+          "32561",
+          "51825",
+          "9164",
+          "25513",
+          "45969",
+          "25374",
+          "16168",
+          "55478",
+          "48006",
+          "53589",
+          "48670",
+          "64995",
+          "17924",
+          "51867",
+          "11916",
+          "50609"
+        ]
+      },
+      "route": [
+        "50986",
+        "59779",
+        "42350",
+        "61438",
+        "28510",
+        "10247",
+        "28370",
+        "14997",
+        "47856",
+        "32561",
+        "51825",
+        "9164",
+        "25513",
+        "45969",
+        "25374",
+        "16168",
+        "55478",
+        "48006",
+        "53589",
+        "48670",
+        "64995",
+        "17924",
+        "51867",
+        "11916",
+        "50609"
+      ]
     },
     {
       "label": "Lv. 46–65",
@@ -4865,15 +5888,29 @@
         [
           "Cyclone",
           "Rapid_Attacks_I",
-          "Ancestral_Call_I"
+          "Burgeon_I",
+          "Ancestral_Call_I",
+          "Close_Combat_I"
         ],
         [
           "Engage",
+          "Rapid_Attacks_I",
           "Rage_I"
         ],
         [
           "Gladiators_Prowess",
+          "Defensive_Stance",
+          "Rapid_Attacks_I",
+          "Rage_I",
           "Ancestral_Advantage"
+        ],
+        [
+          "Herald_of_Blood",
+          "Magnified_Area_I"
+        ],
+        [
+          "Intimidate",
+          "Tireless"
         ]
       ],
       "pair": true,
@@ -4950,17 +5987,88 @@
         "skills": [
           [
             "Charged_Slash",
-            "Lightning_Attunement",
-            "Elemental_Armament_II"
+            "Rapid_Attacks_I",
+            "Elemental_Armament_II",
+            "Lightning_Attunement"
           ],
           [
             "Bloodied_Blade",
-            "Rage_I",
-            "Defensive_Stance"
+            "Defensive_Stance",
+            "Rapid_Attacks_I",
+            "Ancestral_Advantage"
+          ],
+          [
+            "Shroud"
+          ],
+          [
+            "Intimidate",
+            "Tireless"
           ]
         ],
-        "pair": false
-      }
+        "pair": false,
+        "route": [
+          "50986",
+          "59779",
+          "42350",
+          "61438",
+          "28510",
+          "10247",
+          "28370",
+          "14997",
+          "47856",
+          "32561",
+          "51825",
+          "9164",
+          "25513",
+          "45969",
+          "25374",
+          "16168",
+          "55478",
+          "48006",
+          "53589",
+          "48670",
+          "64995",
+          "17924",
+          "51867",
+          "11916",
+          "50609",
+          "63526",
+          "49657",
+          "43578",
+          "41210"
+        ]
+      },
+      "route": [
+        "50986",
+        "59779",
+        "42350",
+        "61438",
+        "28510",
+        "10247",
+        "28370",
+        "14997",
+        "47856",
+        "32561",
+        "51825",
+        "9164",
+        "25513",
+        "45969",
+        "25374",
+        "16168",
+        "55478",
+        "48006",
+        "53589",
+        "48670",
+        "64995",
+        "17924",
+        "51867",
+        "11916",
+        "50609",
+        "63526",
+        "49657",
+        "43578",
+        "41210"
+      ]
     },
     {
       "label": "Early maps",
@@ -5031,19 +6139,68 @@
       "skills": [
         [
           "Cyclone",
-          "Rapid_Attacks_I",
-          "Ancestral_Call_I"
+          "Rageforged_II",
+          "Burgeon_II",
+          "Rapid_Attacks_II",
+          "Close_Combat_II"
         ],
         [
           "Engage",
+          "Rapid_Attacks_I",
           "Rage_I"
         ],
         [
           "Gladiators_Prowess",
+          "Armour_Demolisher_II",
+          "Eroding_Sands",
           "Ancestral_Advantage"
+        ],
+        [
+          "Herald_of_Blood",
+          "Magnified_Area_II"
+        ],
+        [
+          "Intimidate",
+          "Tireless"
         ]
       ],
-      "pair": true
+      "pair": true,
+      "route": [
+        "50986",
+        "59779",
+        "42350",
+        "61438",
+        "28510",
+        "10247",
+        "28370",
+        "14997",
+        "47856",
+        "32561",
+        "51825",
+        "9164",
+        "25513",
+        "45969",
+        "25374",
+        "16168",
+        "55478",
+        "48006",
+        "53589",
+        "48670",
+        "64995",
+        "17924",
+        "51867",
+        "11916",
+        "50609",
+        "63526",
+        "49657",
+        "43578",
+        "41210",
+        "51299",
+        "35265",
+        "31903",
+        "37258",
+        "18221"
+      ]
     },
     {
       "label": "Speed",
@@ -5163,9 +6320,1130 @@
           "Brutality_II",
           "Amanamus_Tithe",
           "Culling_Strike_II"
+        ],
+        [
+          "Intimidate",
+          "Tireless"
         ]
       ],
-      "pair": true
+      "pair": true,
+      "route": [
+        "50986",
+        "59779",
+        "42350",
+        "61438",
+        "28510",
+        "10247",
+        "28370",
+        "14997",
+        "47856",
+        "32561",
+        "51825",
+        "9164",
+        "25513",
+        "45969",
+        "25374",
+        "16168",
+        "55478",
+        "48006",
+        "53589",
+        "48670",
+        "64995",
+        "17924",
+        "51867",
+        "11916",
+        "50609",
+        "63526",
+        "49657",
+        "43578",
+        "41210",
+        "51299",
+        "35265",
+        "31903",
+        "37258",
+        "18221",
+        "23643",
+        "15435",
+        "57619",
+        "3608"
+      ]
+    }
+  ],
+  "ice-strike-invoker": [
+    {
+      "label": "Lv. 1–13",
+      "title": "Freeze with a quarterstaff",
+      "tip": "Leave Frozen Locus near a group. Hit frozen targets at the far end of Glacial Cascade.",
+      "note": "Spud starts with a staff. Add Tempest Bell at gem rank 3.",
+      "skills": [
+        [
+          "Frozen_Locus"
+        ],
+        [
+          "Glacial_Cascade"
+        ],
+        [
+          "Tempest_Bell"
+        ]
+      ],
+      "gear": [
+        [
+          "Wrapped_Quarterstaff",
+          "Wrapped Quarterstaff",
+          "Quarterstaff with balanced elemental damage"
+        ],
+        [
+          "Shabby_Hood",
+          "Shabby Hood",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        null,
+        [
+          "Crimson_Amulet",
+          "Crimson Amulet",
+          "Check your attributes and life when changing amulets."
+        ],
+        [
+          "Leather_Vest",
+          "Leather Vest",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Iron_Ring",
+          "Iron Ring",
+          "Look for added damage to attacks."
+        ],
+        [
+          "Iron_Ring",
+          "Iron Ring",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Suede_Bracers",
+          "Suede Bracers",
+          "Compare added damage to attacks and attack speed."
+        ],
+        [
+          "Rawhide_Belt",
+          "Rawhide Belt",
+          "Look for life, resistances and useful charm slots."
+        ],
+        [
+          "Rawhide_Boots",
+          "Rawhide Boots",
+          "Look for movement speed first, then life and resistances."
+        ],
+        [
+          "Lesser_Life_Flask",
+          "Lesser Life Flask",
+          "Check recovery per use and refill rate."
+        ],
+        null,
+        null,
+        null,
+        [
+          "Lesser_Mana_Flask",
+          "Lesser Mana Flask",
+          "Keep a current mana flask for long boss fights."
+        ]
+      ],
+      "route": [
+        "44683",
+        "10364",
+        "55342",
+        "17248",
+        "53960",
+        "8975",
+        "61196",
+        "56045",
+        "11604",
+        "17088"
+      ]
+    },
+    {
+      "label": "Lv. 14–21",
+      "title": "Switch to Ice Strike",
+      "tip": "Keep the staff until you can allocate Hollow Palm Technique. Then empty both hands.",
+      "note": "The unarmed example below assumes the keystone. Check your rings for added attack damage.",
+      "skills": [
+        [
+          "Ice_Strike",
+          "Rapid_Attacks_I"
+        ],
+        [
+          "Tempest_Bell",
+          "Overabundance_I",
+          "Rage_I"
+        ]
+      ],
+      "gear": [
+        null,
+        [
+          "Shabby_Hood",
+          "Shabby Hood",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        null,
+        [
+          "Crimson_Amulet",
+          "Crimson Amulet",
+          "Check your attributes and life when changing amulets."
+        ],
+        [
+          "Leather_Vest",
+          "Leather Vest",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Iron_Ring",
+          "Iron Ring",
+          "Look for added damage to attacks."
+        ],
+        [
+          "Ruby_Ring",
+          "Ruby Ring",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Suede_Bracers",
+          "Suede Bracers",
+          "Compare added damage to attacks and attack speed."
+        ],
+        [
+          "Rawhide_Belt",
+          "Rawhide Belt",
+          "Look for life, resistances and useful charm slots."
+        ],
+        [
+          "Rawhide_Boots",
+          "Rawhide Boots",
+          "Look for movement speed first, then life and resistances."
+        ],
+        [
+          "Greater_Life_Flask",
+          "Greater Life Flask",
+          "Check recovery per use and refill rate."
+        ],
+        null,
+        null,
+        null,
+        [
+          "Greater_Mana_Flask",
+          "Greater Mana Flask",
+          "Keep a current mana flask for long boss fights."
+        ]
+      ],
+      "unarmed": true,
+      "route": [
+        "44683",
+        "10364",
+        "55342",
+        "17248",
+        "53960",
+        "8975",
+        "61196",
+        "56045",
+        "11604",
+        "17088",
+        "16387",
+        "24958",
+        "41877",
+        "64601"
+      ]
+    },
+    {
+      "label": "Lv. 22–30",
+      "title": "Mark tougher enemies",
+      "tip": "Apply Freezing Mark before the bell combo. Use Wave of Frost when surrounded.",
+      "note": "Spud replaces Frozen Locus with Wave of Frost in this part of the campaign.",
+      "skills": [
+        [
+          "Ice_Strike",
+          "Rapid_Attacks_I"
+        ],
+        [
+          "Tempest_Bell",
+          "Overabundance_I",
+          "Rage_I"
+        ],
+        [
+          "Freezing_Mark"
+        ],
+        [
+          "Wave_of_Frost"
+        ]
+      ],
+      "gear": [
+        null,
+        [
+          "Lace_Hood",
+          "Lace Hood",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        null,
+        [
+          "Crimson_Amulet",
+          "Crimson Amulet",
+          "Check your attributes and life when changing amulets."
+        ],
+        [
+          "Shrouded_Vest",
+          "Shrouded Vest",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Lazuli_Ring",
+          "Lazuli Ring",
+          "Look for added damage to attacks."
+        ],
+        [
+          "Ruby_Ring",
+          "Ruby Ring",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Firm_Bracers",
+          "Firm Bracers",
+          "Compare added damage to attacks and attack speed."
+        ],
+        [
+          "Rawhide_Belt",
+          "Rawhide Belt",
+          "Look for life, resistances and useful charm slots."
+        ],
+        [
+          "Laced_Boots",
+          "Laced Boots",
+          "Look for movement speed first, then life and resistances."
+        ],
+        [
+          "Grand_Life_Flask",
+          "Grand Life Flask",
+          "Check recovery per use and refill rate."
+        ],
+        null,
+        null,
+        null,
+        [
+          "Grand_Mana_Flask",
+          "Grand Mana Flask",
+          "Keep a current mana flask for long boss fights."
+        ]
+      ],
+      "unarmed": true,
+      "route": [
+        "44683",
+        "10364",
+        "55342",
+        "17248",
+        "53960",
+        "8975",
+        "61196",
+        "56045",
+        "11604",
+        "17088",
+        "16387",
+        "24958",
+        "41877",
+        "64601",
+        "24647",
+        "5702",
+        "13411",
+        "48198"
+      ]
+    },
+    {
+      "label": "Lv. 31–40",
+      "title": "Deliver the mark on hit",
+      "tip": "Socket Freezing Mark in Hand of Chayula and use it to start fights.",
+      "note": "Spud uses Hand of Chayula to set up freezes on bosses.",
+      "skills": [
+        [
+          "Ice_Strike",
+          "Rapid_Attacks_I"
+        ],
+        [
+          "Tempest_Bell",
+          "Overabundance_I",
+          "Rage_I"
+        ],
+        [
+          "Hand_of_Chayula",
+          "Freezing_Mark"
+        ]
+      ],
+      "gear": [
+        null,
+        [
+          "Hunter_Hood",
+          "Hunter Hood",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        null,
+        [
+          "Bloodstone_Amulet",
+          "Bloodstone Amulet",
+          "Check your attributes and life when changing amulets."
+        ],
+        [
+          "Scouts_Vest",
+          "Scouts Vest",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Lazuli_Ring",
+          "Lazuli Ring",
+          "Look for added damage to attacks."
+        ],
+        [
+          "Amethyst_Ring",
+          "Amethyst Ring",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Sectioned_Bracers",
+          "Sectioned Bracers",
+          "Compare added damage to attacks and attack speed."
+        ],
+        [
+          "Rawhide_Belt",
+          "Rawhide Belt",
+          "Look for life, resistances and useful charm slots."
+        ],
+        [
+          "Studded_Boots",
+          "Studded Boots",
+          "Look for movement speed first, then life and resistances."
+        ],
+        [
+          "Gargantuan_Life_Flask",
+          "Gargantuan Life Flask",
+          "Check recovery per use and refill rate."
+        ],
+        null,
+        null,
+        null,
+        [
+          "Gargantuan_Mana_Flask",
+          "Gargantuan Mana Flask",
+          "Keep a current mana flask for long boss fights."
+        ]
+      ],
+      "unarmed": true,
+      "route": [
+        "44683",
+        "10364",
+        "55342",
+        "17248",
+        "53960",
+        "8975",
+        "61196",
+        "56045",
+        "11604",
+        "17088",
+        "16387",
+        "24958",
+        "41877",
+        "64601",
+        "24647",
+        "5702",
+        "13411",
+        "48198",
+        "49220",
+        "53149",
+        "32683",
+        "55088"
+      ]
+    },
+    {
+      "label": "Lv. 41+",
+      "title": "Close the gap",
+      "tip": "Open packs with Shattering Palm. Save the bell for enemies that survive the first freeze.",
+      "note": "Spud adds Shattering Palm for faster clears. Check resistances each time you replace armour.",
+      "skills": [
+        [
+          "Ice_Strike",
+          "Rapid_Attacks_I"
+        ],
+        [
+          "Tempest_Bell",
+          "Overabundance_I",
+          "Rage_I"
+        ],
+        [
+          "Hand_of_Chayula",
+          "Freezing_Mark"
+        ],
+        [
+          "Shattering_Palm"
+        ]
+      ],
+      "gear": [
+        null,
+        [
+          "Hunter_Hood",
+          "Hunter Hood",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        null,
+        [
+          "Bloodstone_Amulet",
+          "Bloodstone Amulet",
+          "Check your attributes and life when changing amulets."
+        ],
+        [
+          "Scouts_Vest",
+          "Scouts Vest",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Lazuli_Ring",
+          "Lazuli Ring",
+          "Look for added damage to attacks."
+        ],
+        [
+          "Amethyst_Ring",
+          "Amethyst Ring",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Sectioned_Bracers",
+          "Sectioned Bracers",
+          "Compare added damage to attacks and attack speed."
+        ],
+        [
+          "Rawhide_Belt",
+          "Rawhide Belt",
+          "Look for life, resistances and useful charm slots."
+        ],
+        [
+          "Studded_Boots",
+          "Studded Boots",
+          "Look for movement speed first, then life and resistances."
+        ],
+        [
+          "Ultimate_Life_Flask",
+          "Ultimate Life Flask",
+          "Check recovery per use and refill rate."
+        ],
+        null,
+        null,
+        null,
+        [
+          "Ultimate_Mana_Flask",
+          "Ultimate Mana Flask",
+          "Keep a current mana flask for long boss fights."
+        ]
+      ],
+      "unarmed": true,
+      "route": [
+        "44683",
+        "10364",
+        "55342",
+        "17248",
+        "53960",
+        "8975",
+        "61196",
+        "56045",
+        "11604",
+        "17088",
+        "16387",
+        "24958",
+        "41877",
+        "64601",
+        "24647",
+        "5702",
+        "13411",
+        "48198",
+        "49220",
+        "53149",
+        "32683",
+        "55088",
+        "34168"
+      ]
+    }
+  ],
+  "sandblast-master-at-arms": [
+    {
+      "label": "Endgame",
+      "title": "Set up all three weapons",
+      "tip": "Start with Shroud for movement. Switch to Set 2 for damage. Use Set 3 to build charges.",
+      "note": "Fubgun prioritises physical damage and attack levels. Keep the vampiric sand disc modifier on one sword.",
+      "skills": [
+        [
+          "Sandblast",
+          "Rageforged_II"
+        ],
+        [
+          "Sand_of_the_Dunes",
+          "Eroding_Sands",
+          "Sandstorm",
+          "Voranas_Siege",
+          "Uruks_Smelting"
+        ],
+        [
+          "Engage",
+          "Rapid_Attacks_II",
+          "Rage_III",
+          "Ancestral_Call_II"
+        ],
+        [
+          "Eviscerate"
+        ],
+        [
+          "Shroud"
+        ]
+      ],
+      "gear": [
+        [
+          "Glass_Shank",
+          "Glass Shank",
+          "Use a fast dagger for movement."
+        ],
+        [
+          "Spired_Greathelm",
+          "Spired Greathelm",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Palm_of_the_Dreamer",
+          "Palm of the Dreamer",
+          "Clear groups with explosions."
+        ],
+        [
+          "Bloodstone_Amulet",
+          "Bloodstone Amulet",
+          "Check your attributes and life when changing amulets."
+        ],
+        [
+          "Morior_Invictus",
+          "Morior Invictus",
+          "Defensive option for difficult maps."
+        ],
+        [
+          "Lazuli_Ring",
+          "Lazuli Ring",
+          "Look for added damage to attacks."
+        ],
+        [
+          "Amethyst_Ring",
+          "Amethyst Ring",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Bolstered_Mitts",
+          "Bolstered Mitts",
+          "Compare added damage to attacks and attack speed."
+        ],
+        [
+          "Rawhide_Belt",
+          "Rawhide Belt",
+          "Look for life, resistances and useful charm slots."
+        ],
+        [
+          "Iron_Greaves",
+          "Iron Greaves",
+          "Look for movement speed first, then life and resistances."
+        ],
+        [
+          "Ultimate_Life_Flask",
+          "Ultimate Life Flask",
+          "Check recovery per use and refill rate."
+        ],
+        null,
+        null,
+        null,
+        [
+          "Ultimate_Mana_Flask",
+          "Ultimate Mana Flask",
+          "Keep a current mana flask for long boss fights."
+        ]
+      ],
+      "route": [
+        "50986",
+        "59779",
+        "42350",
+        "61438",
+        "28510",
+        "45969",
+        "25374",
+        "16168",
+        "55478",
+        "48006",
+        "97",
+        "14254",
+        "13081",
+        "44605",
+        "57039",
+        "11037",
+        "8092",
+        "59028",
+        "41210",
+        "56910",
+        "14926",
+        "50609",
+        "53589",
+        "48670",
+        "51299"
+      ]
+    },
+    {
+      "label": "Temporalis",
+      "title": "Upgrade movement last",
+      "tip": "Only consider this body armour once your swords and charge generation are working.",
+      "note": "Fubgun reserves this variant for very high budgets. Keep the cheaper setup if backtracking is rare.",
+      "skills": [
+        [
+          "Sandblast",
+          "Rageforged_II"
+        ],
+        [
+          "Sand_of_the_Dunes",
+          "Eroding_Sands",
+          "Sandstorm",
+          "Voranas_Siege",
+          "Uruks_Smelting"
+        ],
+        [
+          "Engage",
+          "Rapid_Attacks_II",
+          "Rage_III",
+          "Ancestral_Call_II"
+        ],
+        [
+          "Eviscerate"
+        ]
+      ],
+      "gear": [
+        [
+          "Glass_Shank",
+          "Glass Shank",
+          "Use a fast dagger for movement."
+        ],
+        [
+          "Spired_Greathelm",
+          "Spired Greathelm",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Palm_of_the_Dreamer",
+          "Palm of the Dreamer",
+          "Clear groups with explosions."
+        ],
+        [
+          "Bloodstone_Amulet",
+          "Bloodstone Amulet",
+          "Check your attributes and life when changing amulets."
+        ],
+        [
+          "Temporalis",
+          "Temporalis",
+          "Luxury cooldown upgrade."
+        ],
+        [
+          "Lazuli_Ring",
+          "Lazuli Ring",
+          "Look for added damage to attacks."
+        ],
+        [
+          "Amethyst_Ring",
+          "Amethyst Ring",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Bolstered_Mitts",
+          "Bolstered Mitts",
+          "Compare added damage to attacks and attack speed."
+        ],
+        [
+          "Rawhide_Belt",
+          "Rawhide Belt",
+          "Look for life, resistances and useful charm slots."
+        ],
+        [
+          "Iron_Greaves",
+          "Iron Greaves",
+          "Look for movement speed first, then life and resistances."
+        ],
+        [
+          "Ultimate_Life_Flask",
+          "Ultimate Life Flask",
+          "Check recovery per use and refill rate."
+        ],
+        null,
+        null,
+        null,
+        [
+          "Ultimate_Mana_Flask",
+          "Ultimate Mana Flask",
+          "Keep a current mana flask for long boss fights."
+        ]
+      ],
+      "route": [
+        "50986",
+        "59779",
+        "42350",
+        "61438",
+        "28510",
+        "45969",
+        "25374",
+        "16168",
+        "55478",
+        "48006",
+        "97",
+        "14254",
+        "13081",
+        "44605",
+        "57039",
+        "11037",
+        "8092",
+        "59028",
+        "41210",
+        "56910",
+        "14926",
+        "50609",
+        "53589",
+        "48670",
+        "51299",
+        "35265",
+        "31903",
+        "37258",
+        "18221",
+        "23643",
+        "15435",
+        "57619",
+        "3608"
+      ]
+    }
+  ],
+  "spark-comet-endgame": [
+    {
+      "label": "Conversion",
+      "title": "Convert lightning to cold",
+      "tip": "Equip Call of the Brotherhood. Check that Spark freezes enemies and that the trigger has enough Spirit.",
+      "note": "animeprincess scales all spell levels on the staff so both Spark and Comet benefit.",
+      "skills": [
+        [
+          "Spark",
+          "Controlled_Destruction"
+        ],
+        [
+          "Cast_on_Elemental_Ailment",
+          "Comet"
+        ],
+        [
+          "Mana_Tempest"
+        ]
+      ],
+      "gear": [
+        [
+          "Roaring_Staff",
+          "Roaring Staff",
+          "Spell staff with useful spell damage and skill levels"
+        ],
+        [
+          "Feathered_Tiara",
+          "Feathered Tiara",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        null,
+        [
+          "Bloodstone_Amulet",
+          "Bloodstone Amulet",
+          "Check your attributes and life when changing amulets."
+        ],
+        [
+          "Votive_Raiment",
+          "Votive Raiment",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Call_of_the_Brotherhood",
+          "Call of the Brotherhood",
+          "Converts lightning damage to cold."
+        ],
+        [
+          "Amethyst_Ring",
+          "Amethyst Ring",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Stitched_Gloves",
+          "Stitched Gloves",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Rawhide_Belt",
+          "Rawhide Belt",
+          "Look for life, resistances and useful charm slots."
+        ],
+        [
+          "Silk_Slippers",
+          "Silk Slippers",
+          "Look for movement speed first, then life and resistances."
+        ],
+        [
+          "Ultimate_Life_Flask",
+          "Ultimate Life Flask",
+          "Check recovery per use and refill rate."
+        ],
+        null,
+        null,
+        null,
+        [
+          "Ultimate_Mana_Flask",
+          "Ultimate Mana Flask",
+          "Keep a current mana flask for long boss fights."
+        ]
+      ],
+      "route": [
+        "54447",
+        "4739",
+        "18845",
+        "55807",
+        "6686",
+        "51184",
+        "44871",
+        "56216",
+        "9485",
+        "60685",
+        "2254",
+        "13769",
+        "59636",
+        "22314",
+        "22821",
+        "3823",
+        "1826",
+        "39037"
+      ]
+    },
+    {
+      "label": "Boss setup",
+      "title": "Set up exposure",
+      "tip": "Switch to the Chiming Staff. Place Frost Bomb and Sigil of Power before swapping back.",
+      "note": "The secondary staff prioritises exposure effect. Use the primary staff to deal damage.",
+      "skills": [
+        [
+          "Spark",
+          "Controlled_Destruction"
+        ],
+        [
+          "Cast_on_Elemental_Ailment",
+          "Comet"
+        ],
+        [
+          "Mana_Tempest"
+        ],
+        [
+          "Sigil_of_Power",
+          "Magnified_Area_II"
+        ],
+        [
+          "Frost_Bomb"
+        ]
+      ],
+      "gear": [
+        [
+          "Roaring_Staff",
+          "Roaring Staff",
+          "Spell staff with useful spell damage and skill levels"
+        ],
+        [
+          "Feathered_Tiara",
+          "Feathered Tiara",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        null,
+        [
+          "Bloodstone_Amulet",
+          "Bloodstone Amulet",
+          "Check your attributes and life when changing amulets."
+        ],
+        [
+          "Votive_Raiment",
+          "Votive Raiment",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Call_of_the_Brotherhood",
+          "Call of the Brotherhood",
+          "Converts lightning damage to cold."
+        ],
+        [
+          "Amethyst_Ring",
+          "Amethyst Ring",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Stitched_Gloves",
+          "Stitched Gloves",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Rawhide_Belt",
+          "Rawhide Belt",
+          "Look for life, resistances and useful charm slots."
+        ],
+        [
+          "Silk_Slippers",
+          "Silk Slippers",
+          "Look for movement speed first, then life and resistances."
+        ],
+        [
+          "Ultimate_Life_Flask",
+          "Ultimate Life Flask",
+          "Check recovery per use and refill rate."
+        ],
+        null,
+        null,
+        null,
+        [
+          "Ultimate_Mana_Flask",
+          "Ultimate Mana Flask",
+          "Keep a current mana flask for long boss fights."
+        ]
+      ],
+      "route": [
+        "54447",
+        "4739",
+        "18845",
+        "55807",
+        "6686",
+        "51184",
+        "44871",
+        "56216",
+        "9485",
+        "60685",
+        "2254",
+        "13769",
+        "59636",
+        "22314",
+        "22821",
+        "3823",
+        "1826",
+        "39037",
+        "11672",
+        "65393",
+        "2732",
+        "16790",
+        "57710"
+      ]
+    },
+    {
+      "label": "Min-max",
+      "title": "Scale both spells",
+      "tip": "Test sustained casting against a single target before trading mana recovery for more damage.",
+      "note": "The guide favours Dominion on the amulet and Archon buff effect on a luxury belt.",
+      "skills": [
+        [
+          "Spark",
+          "Controlled_Destruction"
+        ],
+        [
+          "Cast_on_Elemental_Ailment",
+          "Comet"
+        ],
+        [
+          "Mana_Tempest"
+        ],
+        [
+          "Sigil_of_Power",
+          "Magnified_Area_II"
+        ],
+        [
+          "Frost_Bomb"
+        ]
+      ],
+      "gear": [
+        [
+          "Roaring_Staff",
+          "Roaring Staff",
+          "Spell staff with useful spell damage and skill levels"
+        ],
+        [
+          "Feathered_Tiara",
+          "Feathered Tiara",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        null,
+        [
+          "Bloodstone_Amulet",
+          "Bloodstone Amulet",
+          "Look for spell levels, Spirit and the Dominion anoint."
+        ],
+        [
+          "Votive_Raiment",
+          "Votive Raiment",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Call_of_the_Brotherhood",
+          "Call of the Brotherhood",
+          "Converts lightning damage to cold."
+        ],
+        [
+          "Amethyst_Ring",
+          "Amethyst Ring",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Stitched_Gloves",
+          "Stitched Gloves",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Rawhide_Belt",
+          "Rawhide Belt",
+          "Look for life, resistances and useful charm slots."
+        ],
+        [
+          "Silk_Slippers",
+          "Silk Slippers",
+          "Look for movement speed first, then life and resistances."
+        ],
+        [
+          "Ultimate_Life_Flask",
+          "Ultimate Life Flask",
+          "Check recovery per use and refill rate."
+        ],
+        null,
+        null,
+        null,
+        [
+          "Ultimate_Mana_Flask",
+          "Ultimate Mana Flask",
+          "Keep a current mana flask for long boss fights."
+        ]
+      ],
+      "route": [
+        "54447",
+        "4739",
+        "18845",
+        "55807",
+        "6686",
+        "51184",
+        "44871",
+        "56216",
+        "9485",
+        "60685",
+        "2254",
+        "13769",
+        "59636",
+        "22314",
+        "22821",
+        "3823",
+        "1826",
+        "39037",
+        "11672",
+        "65393",
+        "2732",
+        "16790",
+        "57710",
+        "4456",
+        "4776",
+        "14363",
+        "61338"
+      ]
     }
   ]
 }

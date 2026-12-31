@@ -438,5 +438,80 @@
     "Whispers of the Damned",
     "Whisper a malediction that condemns all who hear it to a shared fate. Chaos damage dealt to one linked target causes every other linked targets to Lose Life equal to a portion the Chaos damage dealt. Also Empowers subsequent Attacks you use or Trigger to deal…",
     "14"
+  ],
+  "Close_Combat_I": [
+    "Close Combat I",
+    "Deal more melee damage at close range.",
+    ""
+  ],
+  "Close_Combat_II": [
+    "Close Combat II",
+    "Boost melee damage against nearby enemies.",
+    ""
+  ],
+  "Rageforged_II": [
+    "Rageforged II",
+    "Spend Rage to empower attacks.",
+    ""
+  ],
+  "Armour_Demolisher_II": [
+    "Armour Demolisher II",
+    "Increase armour break with the supported skill.",
+    ""
+  ],
+  "Tireless": [
+    "Tireless",
+    "Reduce the cost of the supported skill.",
+    ""
+  ],
+  "Frozen_Locus": [
+    "Frozen Locus",
+    "Leave an icy crystal behind as you move away.",
+    "1"
+  ],
+  "Glacial_Cascade": [
+    "Glacial Cascade",
+    "Aim the end of the wave at frozen targets.",
+    "1"
+  ],
+  "Freezing_Mark": [
+    "Freezing Mark",
+    "Mark a priority target before building freeze.",
+    "22"
+  ],
+  "Hand_of_Chayula": [
+    "Hand of Chayula",
+    "Apply a socketed mark with a strike.",
+    "31"
+  ],
+  "Wave_of_Frost": [
+    "Wave of Frost",
+    "Retreat while chilling enemies in front of you.",
+    "22"
+  ],
+  "Shattering_Palm": [
+    "Shattering Palm",
+    "Dash into packs to spread icy explosions.",
+    "41"
+  ],
+  "Sandblast": [
+    "Sandblast",
+    "Use the physical sword set for sand damage.",
+    "52"
+  ],
+  "Sand_of_the_Dunes": [
+    "Sand of the Dunes",
+    "Check the vampiric modifier on your damage swords.",
+    ""
+  ],
+  "Sandstorm": [
+    "Sandstorm",
+    "Support Sand of the Dunes.",
+    ""
+  ],
+  "Sigil_of_Power": [
+    "Sigil of Power",
+    "Granted by the Chiming Staff on swap.",
+    ""
   ]
 }

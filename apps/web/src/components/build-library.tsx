@@ -8,6 +8,9 @@ import { builds, type BuildDefinition } from "@poe2/core";
 import { SaveBuild, useSavedBuilds } from "./saved-builds";
 
 export const cardDetails: Record<string, [string, string]> = {
+  "ice-strike-invoker":["Ice Strike Invoker","Spud the King"],
+  "sandblast-master-at-arms":["Sandblast Master at Arms","Fubgun"],
+  "spark-comet-endgame":["Spark Comet Endgame","animeprincess"],
   "fubgun-lightning-arrow-endgame": ["Lightning Arrow Deadeye", "Fubgun"],
   "ronarray-whirling-martial-artist": ["Whirling Trinity Monk", "Ronarray"],
   "fubgun-lightning-arrow-leveling": ["Lightning Arrow Leveling", "Fubgun"],
@@ -19,7 +22,8 @@ export const cardDetails: Record<string, [string, string]> = {
   "fubgun-shadow-leveling": ["Shadow Leveling", "Fubgun"],
   "fgkorbyn-eviscerate-duelist": ["Flash Step Eviscerate", "FGKorbyn"],
 };
-const popular = [...builds].sort((a,b) => parseFloat(b.favorites) - parseFloat(a.favorites));
+const score=(v:string)=>parseFloat(v)*(v.toUpperCase().endsWith("K")?1000:1);
+const popular = [...builds].sort((a,b) => score(b.favorites) - score(a.favorites));
 const classes = Array.from(new Set(popular.map(b => b.class)));
 const styles = Array.from(new Set(popular.map(b => b.playstyle)));
 const featured = popular.filter((build, i) => popular.findIndex(b => b.class === build.class) === i);
@@ -86,7 +90,7 @@ export function BuildsPage({ savedOnly }: { savedOnly: boolean }) {
   return <div className="wrap inner-page">
     <header className="page-intro">
       <div><div className="kicker">Path of Exile 2</div>
-        <h1>{savedOnly ? "Saved Builds" : "Build Guides"}</h1>
+        <h1>{savedOnly ? "Saved Builds" : "Path of Exile 2 Build Guides"}</h1>
         <p>{savedOnly ? "Your bookmarks on this browser." : "Find a class, compare skill setups, and follow a guide from leveling to endgame."}</p>
       </div>
       <Link href={savedOnly ? "/builds" : "/builds?saved=1"} className="cta secondary"><Bookmark size={16}/>{savedOnly ? "All builds" : "Saved builds (" + ids.length + ")"}</Link>
