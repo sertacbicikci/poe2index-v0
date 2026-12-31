@@ -1,0 +1,442 @@
+{
+  "Lightning_Arrow": [
+    "Lightning Arrow",
+    "Fire a charged arrow at the target. On hitting an enemy or wall, the arrow will fire Chaining Lightning beams at nearby enemies.",
+    "1"
+  ],
+  "Elemental_Armament_II": [
+    "Elemental Armament II",
+    "Supports Attacks that Hit, causing them to deal more Elemental damage.",
+    ""
+  ],
+  "Rapid_Attacks_II": [
+    "Rapid Attacks II",
+    "Supports Attacks, causing them to Attack faster.",
+    ""
+  ],
+  "Innervate": [
+    "Innervate",
+    "Supports damaging Skills you use or Trigger yourself. Shocking or Electrocuting targets with Supported Skills imbues your damage with Lightning damage for a short time.",
+    ""
+  ],
+  "Lightning_Rod": [
+    "Lightning Rod",
+    "Fire an arrow that drops from above, creating a Lightning burst. The arrow remains in the ground, and any Chaining Lightning beams can Chain to it. When Chained to, the arrows charge up for a brief period before releasing another Lightning burst. The…",
+    "1"
+  ],
+  "Concentrated_Area": [
+    "Concentrated Area",
+    "Supports any Skill with an area of effect, causing that area to be smaller but any area damage it deals to be higher.",
+    ""
+  ],
+  "Voltaic_Mark": [
+    "Voltaic Mark",
+    "Mark a target, making them more susceptible to being Electrocuted. When the Marked target is Electrocuted, the Mark Activates, granting a Buff which gives extra Lightning damage and Consuming the Mark. Marking another target while you have the Buff will…",
+    "22"
+  ],
+  "Electrocuting_Arrow": [
+    "Electrocuting Arrow",
+    "Fire an electrifying arrow that explodes in an Area on Hit. Hitting an enemy will attach an Electrocuting Rod to them, causing all incoming Lightning damage to build up Electrocution. This rod is removed when the enemy is next Electrocuted.",
+    "14"
+  ],
+  "Barrage": [
+    "Barrage",
+    "Ready a volley of arrows or spears, Empowering your next Repeatable Bow or Projectile Spear Attack to Repeat multiple times. Consumes your Frenzy Charges on use to add additional repeats.",
+    "14"
+  ],
+  "Wind_Dancer": [
+    "Wind Dancer",
+    "While active, periodically grants stages of a buff that gives you more Evasion per stage. Being Hit by an Enemy while you have this buff consumes all stages to Trigger Gale Force, damaging and Knocking Back enemies around you.",
+    "10"
+  ],
+  "Herald_of_Thunder": [
+    "Herald of Thunder",
+    "While active, killing Shocked enemies with a non-Herald Attack Hit will cause subsequent Attack Hits to release lightning bolts which deal Attack damage to all surrounding enemies.",
+    "10"
+  ],
+  "Tornado_Shot": [
+    "Tornado Shot",
+    "Fire a skyward shot that whips up a Tornado where it lands, dealing Physical damage over time and Hindering enemies standing in it. Arrows, thrown Spears and Crossbow bolts fired at the Tornado are sucked into it, causing the Tornado to spit out a ring of…",
+    "41"
+  ],
+  "Falling_Thunder": [
+    "Falling Thunder",
+    "Suffuse your Quarterstaff with electrical energy, then Slam the ground to deal damage in a large cone in front of you. Consumes your Power Charges to fire Lightning Projectiles forwards from the impact.",
+    "1"
+  ],
+  "Lightning_Attunement": [
+    "Lightning Attunement",
+    "Supports any Skill that Hits, causing it to Gain Lightning damage but deal less Cold and Fire damage.",
+    ""
+  ],
+  "Killing_Palm": [
+    "Killing Palm",
+    "Dash to an enemy and Strike them, Culling enemies if their life is low enough and performing additional dashing Strikes to other Cullable targets in range if your target was Culled. Each enemy killed by this strike grants a Power Charge, with higher Rarity…",
+    "1"
+  ],
+  "Tempest_Bell": [
+    "Tempest Bell",
+    "Build Combo by successfully Striking Enemies with other skills. After reaching maximum Combo, use this skill to cause the Bell on your staff to grow to massive size as you drop it on the ground. The Bell damages enemies on impact and can be Hit by your…",
+    "6"
+  ],
+  "Ice_Strike": [
+    "Ice Strike",
+    "Perform a fast icy Strike. Using this Attack three times in quick succession causes a final strike that is slower and more powerful.",
+    "14"
+  ],
+  "Rapid_Attacks_I": [
+    "Rapid Attacks I",
+    "Supports Attacks, causing them to Attack faster.",
+    ""
+  ],
+  "Magnified_Area_I": [
+    "Magnified Area I",
+    "Supports any Skill with an area of effect, making it larger.",
+    ""
+  ],
+  "Whirling_Assault": [
+    "Whirling Assault",
+    "Advance while hitting enemies around you with a series of spinning Strikes.",
+    "41"
+  ],
+  "Elemental_Armament_I": [
+    "Elemental Armament I",
+    "Supports Attacks that Hit, causing them to deal more Elemental damage.",
+    ""
+  ],
+  "Charged_Staff": [
+    "Charged Staff",
+    "Consume all Power Charges to charge your Quarterstaff with electricity, adding Lightning damage and a Lightning shockwave to your Quarterstaff Attacks. Reusing this skill while the Buff is active adds to the Buff's duration and damage.",
+    "31"
+  ],
+  "Ancestral_Call_II": [
+    "Ancestral Call II",
+    "Supports Strikes you use yourself, providing a powerful Ancestral Boost every few seconds. Cannot Support Skills used by Minions or Skills with a Usage Condition.",
+    ""
+  ],
+  "Trinity": [
+    "Trinity",
+    "Become attuned to all Elements building up Fire, Cold and Lightning Affinity based off the highest Elemental Damage type dealt by your Hits. Your Elemental Damage is enhanced the more Affinity of any type you have.",
+    "58"
+  ],
+  "Hollow_Focus": [
+    "Hollow Focus",
+    "While active, ethereal bells periodically appear near you. Your Hits immediately destroy the bells, creating a shockwave that damages nearby enemies and causes a Heavy Stun on enemies that are Primed for Stun. The bells are themselves always Primed for Stun,…",
+    "1"
+  ],
+  "Magnified_Area_II": [
+    "Magnified Area II",
+    "Supports any Skill with an area of effect, making it larger.",
+    ""
+  ],
+  "Efficiency_II": [
+    "Efficiency II",
+    "Supports any Skill with a cost, making it cost less to use. Cannot Support Skills which reserve Spirit.",
+    ""
+  ],
+  "Voranas_Siege": [
+    "Vorana's Siege",
+    "Supports Skills which Hit targets and have an area of effect, increasing the affected area and causing it to Hit Isolated targets harder.",
+    ""
+  ],
+  "Frost_Bomb": [
+    "Frost Bomb",
+    "Create a pulsing Orb of frost. Each pulse inflicts Elemental Exposure on nearby enemies. When the Orb's duration ends, it Detonates, dealing Cold damage to surrounding enemies and leaving behind a Cold Infusion.",
+    "1"
+  ],
+  "Contagion": [
+    "Contagion",
+    "Afflict a single enemy with a Debuff that deals Chaos damage over time. If the enemy dies while affected by Contagion, it spreads itself, Curses, and other Chaos damage over time Debuffs on the target to nearby enemies. Each Poison Spread this way is Spread…",
+    "1"
+  ],
+  "Unleash": [
+    "Unleash",
+    "Repeatable spells you cast gain seals over time. Each seal adds a repeat when you cast. Excludes spells with a cooldown or their own seals.",
+    ""
+  ],
+  "Entangle": [
+    "Entangle",
+    "Conjures a rootbound fissure that crawls forward, damaging enemies in its path. While the fissure persists, vines lash out from it and attach to nearby enemies, damaging and Slowing them.",
+    "1"
+  ],
+  "Volcano": [
+    "Volcano",
+    "Uplift a volcano from the earth, damaging enemies standing on it and releasing a spray of molten Projectiles. While the volcano persists, Slamming it will cause another Projectile spray. Channelling this Skill for longer makes the initial eruption more…",
+    "1"
+  ],
+  "Burgeon_I": [
+    "Burgeon I",
+    "Supports Channelling Skills you use yourself, causing them to deal more damage the longer they have been Channelled.",
+    ""
+  ],
+  "Essence_Drain": [
+    "Essence Drain",
+    "Fire a Projectile that applies a powerful Chaos damage over time debuff to enemies it hits.",
+    "6"
+  ],
+  "Chain_I": [
+    "Chain I",
+    "Supports Projectile Skills and any other Skills that Chain, causing them to Chain additional times.",
+    ""
+  ],
+  "Swift_Affliction_I": [
+    "Swift Affliction I",
+    "Supports any Skill that deals damage, causing it to deal more damage over time but have a shorter duration.",
+    ""
+  ],
+  "Bonestorm": [
+    "Bonestorm",
+    "Channel to conjure a swarm of bone spikes in the air, then release to fire them at enemies and explode. Shrapnel Impales enemies Hit, causing subsequent Attack Hits against those targets to deal extra damage. Consumes your Power Charges to cause much larger…",
+    "14"
+  ],
+  "Zenith_I": [
+    "Zenith I",
+    "Supports Spell Skills. Supported Skills deal more damage while you are above 90% of your maximum Mana. Cannot Support Skills used by Minions.",
+    ""
+  ],
+  "Withering_Presence": [
+    "Withering Presence",
+    "While active, emits an Aura that periodically Withers enemies in your Presence.",
+    "10"
+  ],
+  "Spark": [
+    "Spark",
+    "Launch a spray of sparking Projectiles that travel erratically along the ground until they hit an enemy or expire. Consumes a Cold Infusion if possible to fire many sparks in a circle.",
+    "1"
+  ],
+  "Controlled_Destruction": [
+    "Controlled Destruction",
+    "Supports Spells that Hit, boosting their damage but preventing them from dealing Critical Hits.",
+    ""
+  ],
+  "Rapid_Casting_I": [
+    "Rapid Casting I",
+    "Supports Spells, causing them to cast faster.",
+    ""
+  ],
+  "Flame_Wall": [
+    "Flame Wall",
+    "Create a wall of Fire in front of you, which Ignites everything within its area. Any Projectiles fired through the wall by you and Allies deal added Fire damage. Consumes a Lightning Infusion if possible to also add Lightning damage to the Projectiles.",
+    "1"
+  ],
+  "Ember_Fusillade": [
+    "Ember Fusillade",
+    "Conjure a blazing Ember that hovers above you. After a short duration, the Ember launches at an enemy, dealing Fire damage in an area on impact and prioritising the last enemy targeted. Recasting this spell resets the duration for all active Embers. Multiple…",
+    "14"
+  ],
+  "Orb_of_Storms": [
+    "Orb of Storms",
+    "Create an Orb of electricity that fires Chaining Lightning bolts at nearby enemies. The Orb leaves behind a Lightning Infusion Remnant when it expires.",
+    "14"
+  ],
+  "Overabundance_I": [
+    "Overabundance I",
+    "Supports Skills which have a Limit, increasing that Limit at the cost of their duration..",
+    ""
+  ],
+  "Mana_Tempest": [
+    "Mana Tempest",
+    "Create a storm of arcane energies that Empowers your Mana-costing Spells while you remain inside it. Maintaining the storm constantly drains your Mana, and spending more causes it to drain faster. The storm will dissipate when you exit it or run out of Mana.",
+    "22"
+  ],
+  "Cast_on_Elemental_Ailment": [
+    "Cast on Elemental Ailment",
+    "While active, gains Energy when you Freeze, Shock, or Ignite enemies, and triggers socketed spells on reaching maximum Energy.",
+    "58"
+  ],
+  "Comet": [
+    "Comet",
+    "Call down a mass of ice from the sky, dealing high damage at the targeted location. Targeting close to you will cause you to jump back as you cast. Consumes a Fire Infusion if possible to cause a devastating blast of ice and fire.",
+    ""
+  ],
+  "Charged_Slash": [
+    "Charged Slash",
+    "Slash in front of you, dealing Shocking Hits. If used from Ready Stance, instead perform a spinning slash that creates Chaining Projectiles of electricity. Charges Buried Blades on Hit.",
+    "1"
+  ],
+  "Bloodied_Blade": [
+    "Bloodied Blade",
+    "Whirl forward and perform two slashing Strikes. Hitting a Parried target Consumes the Debuff to cause an explosion of gore that inflicts Bleeding, and expending a Frenzy Charge to use this Skill causes the explosion from every target Hit. Holding down the…",
+    "1"
+  ],
+  "Rage_I": [
+    "Rage I",
+    "Supports Melee Attacks that Hit, causing them to grant Rage on Hit.",
+    ""
+  ],
+  "Defensive_Stance": [
+    "Defensive Stance",
+    "Supports Skills which place you in Ready Stance, causing you to gain Guard on doing so.",
+    ""
+  ],
+  "Cyclone": [
+    "Cyclone",
+    "Channel to spin rapidly, damaging targets around you and moving forward. Overlapping an Elemental Ground Surface takes on that Element, applying the Elemental Ground Surface's Debuff to enemies Hit. Using this Skill from Blood or Sand Stances causes blood…",
+    "22"
+  ],
+  "Engage": [
+    "Engage",
+    "Stab forward with your weapon, causing Knockback and Stun buildup. Hitting an enemy that has been Parried Consumes the Debuff to cause an explosion around them and grant you a Frenzy Charge. This Skill can be used while using other Skills to interrupt them.",
+    "1"
+  ],
+  "Gladiators_Prowess": [
+    "Gladiator's Prowess",
+    "Whirl around you, Striking with both of your Swords. Hitting a Parried target Consumes the Debuff to cause an explosion of gore that inflicts Bleeding, and Hitting an enemy that is Primed for Stun will Heavy Stun them. Holding down the Skill places you in a…",
+    "31"
+  ],
+  "Ancestral_Call_I": [
+    "Ancestral Call I",
+    "Supports Strikes you use yourself, providing a powerful Ancestral Boost every few seconds. Cannot Support Skills used by Minions or Skills with a Usage Condition.",
+    ""
+  ],
+  "Ancestral_Advantage": [
+    "Ancestral Advantage",
+    "Supports Skills which can Consume Parried, causing your next Strike or Slam after doing so to be Ancestrally Boosted.",
+    ""
+  ],
+  "Burgeon_II": [
+    "Burgeon II",
+    "Supports Channelling Skills you use yourself, causing them to deal more damage the longer they have been Channelled.",
+    ""
+  ],
+  "Brutality_II": [
+    "Brutality II",
+    "Supports any Skill that deals damage, boosting its Physical damage at the expense of all other Damage Types.",
+    ""
+  ],
+  "Medveds_Felling": [
+    "Medved's Felling",
+    "Supports Melee Attacks you use yourself, causing them to attack faster the more Rage you have and grant Rage on Hit, but also making you lose Life based on your Rage when using them. ",
+    ""
+  ],
+  "Heft": [
+    "Heft",
+    "Supports Skills which deal damage, increasing the maximum Physical damage of their Hits.",
+    ""
+  ],
+  "Uruks_Smelting": [
+    "Uruk's Smelting",
+    "Supports any Skill, causing Armour Break it inflicts to be stronger. Fully Breaking Armour with Supported Skills permanently increases the Physical damage taken by the target, up to a cap.",
+    ""
+  ],
+  "Eroding_Sands": [
+    "Eroding Sands",
+    "Supports Skills which create Sand Disks, causing those Sand Disks to Break Armour on Hit.",
+    ""
+  ],
+  "Open_Wound_II": [
+    "Open Wound II",
+    "Supports Attacks that Hit, increasing the duration of Bleeding they inflict and making targets take increased Physical damage from all sources for as long as that Bleeding lasts.",
+    ""
+  ],
+  "Rage_III": [
+    "Rage III",
+    "Supports Melee Attacks, causing them to grant Rage on Hit. Supported Skills have signficantly higher Attack speed while the user is not at maximum Rage.",
+    ""
+  ],
+  "Charge_Profusion_II": [
+    "Charge Profusion II",
+    "Supports Skills that can generate Charges, giving them a chance to generate an additional Charge when they do so, as well as a chance to generate an additional Charge of a random type.",
+    ""
+  ],
+  "Maim": [
+    "Maim",
+    "Supports Attacks that Hit, causing them to Maim targets.",
+    ""
+  ],
+  "Herald_of_Blood": [
+    "Herald of Blood",
+    "While active, Bleeding deals increased damage and killing an enemy with Blood Loss will cause a bloody explosion that deals Physical Attack damage to surrounding enemies. This damage is not based on your Weapon, but is partially based on their accumulated…",
+    "10"
+  ],
+  "Life_Leech_III": [
+    "Life Leech III",
+    "Supports Attacks that Hit, causing their Physical damage to Leech Life and preventing Leech gained this way from being removed at full Life.",
+    ""
+  ],
+  "Amanamus_Tithe": [
+    "Amanamu's Tithe",
+    "Supports any Skill that Hits, granting an Abyssal Monster Modifier when it Culls a target.",
+    ""
+  ],
+  "Culling_Strike_II": [
+    "Culling Strike II",
+    "Supports Attack Skills that Hit, causing them to Cull Rare and Unique targets on Hit, and increasing the threshold at which they will Cull targets.",
+    ""
+  ],
+  "Unearth": [
+    "Unearth",
+    "Raise spikes of bone from the earth in front of you, damaging enemies. The bones of Corpses and dead Reviving Minions in the area are ripped out and reassembled into short-lived Bone Construct Undead Minions that fight for you. Larger Corpses create more than…",
+    "1"
+  ],
+  "Demon_Form": [
+    "Demon Form",
+    "Shapeshift into a demon, vastly boosting the power of your Spells. You gain Demonflame every second you remain in demon form, causing your Life to be lost at an ever-increasing rate. Maximum 10 Demonflame. Revert to human form if you reach 1 Life, use a Skill…",
+    "1"
+  ],
+  "Viper_Strike": [
+    "Viper Strike",
+    "Perform a noxious stab that Poisons enemies. If the target is further away, dash to them and Trigger Virulent Burst in addition to the stab. Ambushing a target Empowers your next few Melee Attacks to also Trigger Virulent Burst the first time they Hit a…",
+    "1"
+  ],
+  "Ethereal_Knives": [
+    "Ethereal Knives",
+    "Flip backwards and throw a fan of daggers, multiple of which can Hit the same target, damaging and Impaling them. Using this Skill from Stealth does not break Stealth or backflip, and throws spectral knives in a tighter spread. The spectral knives do not Hit…",
+    "1"
+  ],
+  "Brutality_I": [
+    "Brutality I",
+    "Supports any Skill that deals damage, boosting its Physical damage at the expense of all other Damage Types.",
+    ""
+  ],
+  "Shroud": [
+    "Shroud",
+    "Cloak yourself in shadow, dash in the target direction and enter Stealth, creating a Shade at your previous location. Targets near the Shade take minor damage and are Blinded, and Unique monsters are Blinded in a much larger radius. This Skill can be used…",
+    "1"
+  ],
+  "Whirling_Blades": [
+    "Whirling Blades",
+    "Spin forward and throw a volley of knives in a spiral around you, Impaling targets Hit. Multiple knives can hit the same target. When Ambushing, throws additional knives based on the amount of Darkness expended.",
+    "22"
+  ],
+  "Jagged_Edge": [
+    "Jagged Edge",
+    "While active, extracting Impales coats your Melee Weapons in shards. Each shard grants base Physical damage to your Melee Hits.",
+    "10"
+  ],
+  "Shrapnel_Trap": [
+    "Shrapnel Trap",
+    "Throw a Trap that sprays shards of metal when Triggered, damaging and Impaling nearby enemies.",
+    "1"
+  ],
+  "Freezing_Trap": [
+    "Freezing Trap",
+    "Throw a Trap that emits an icy burst followed by a series of smaller explosions when Triggered, with very high potential to Freeze targets. Extracting Impale from a target Triggers Ice Fragments.",
+    "1"
+  ],
+  "Ice_Bite_I": [
+    "Ice Bite I",
+    "Supports damaging Skills and Warcries you use or Trigger yourself. Freezing a target with Supported Skills grants a Buff that infuses your damage with Cold for a short time.",
+    ""
+  ],
+  "Concussive_Trap": [
+    "Concussive Trap",
+    "Throw a Trap that emits a forceful blast wave when Triggered, causing significant Heavy Stun buildup. Frozen targets Hit have their icy coating shattered into an explosion, Ignited targets release Projectiles that explode and Spread the Ignite as Ignited…",
+    "6"
+  ],
+  "Intimidate": [
+    "Intimidate",
+    "Perform a Warcry, Intimidating nearby enemies and Empowering subsequent Melee Attacks to Trigger a damaging shockwave on Hit. This Skill's cooldown can be bypassed by expending an Endurance Charge.",
+    "6"
+  ],
+  "Eviscerate": [
+    "Eviscerate",
+    "Consumes your Frenzy Charges to teleport to enemies around you and Strike them. Killing blows Dismember enemies and prolong the Skill use, causing you to teleport and Strike even more times in a larger area.",
+    "41"
+  ],
+  "Whispers_of_the_Damned": [
+    "Whispers of the Damned",
+    "Whisper a malediction that condemns all who hear it to a shared fate. Chaos damage dealt to one linked target causes every other linked targets to Lose Life equal to a portion the Chaos damage dealt. Also Empowers subsequent Attacks you use or Trigger to deal…",
+    "14"
+  ]
+}

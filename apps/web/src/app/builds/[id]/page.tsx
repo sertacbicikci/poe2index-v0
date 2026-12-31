@@ -1,7 +1,9 @@
 import { notFound } from "next/navigation";
 import { builds } from "@poe2/core";
 import { seo } from "@/lib/seo";
-import { BuildDetailPage } from "@/components/tools";
+import { BuildGuide, type Stage } from "@/components/guide/build-guide";
+import plans from "@/components/guide/stages.json";
+import "./guide.css";
 
 type Props = { params: Promise<{ id: string }> };
 async function findBuild({ params }: Props) {
@@ -14,5 +16,7 @@ export async function generateMetadata(props: Props) {
     `Explore the ${b.name} build for ${b.class} in Path of Exile 2. Review ${b.mainSkills.join(", ")}, gear choices and upgrade priorities.`);
 }
 export default async function Page(props: Props) {
-  return <BuildDetailPage buildId={(await findBuild(props)).id}/>;
+  const build = await findBuild(props);
+  const stages: Stage[] | undefined = (plans as Record<string,Stage[]>)[build.id];
+  return <BuildGuide key={build.id} build={build} stages={stages ?? []}/>;
 }

@@ -164,7 +164,7 @@
     "sourceUrl": "https://mobalytics.gg/poe-2/builds/shadow-league-starter-leveling-guide",
     "summary": "A campaign leveling route for Shadow using a trap-focused setup. The guide separates passive and skill progress into level bands, then links to endgame build options.",
     "gameplay": "Use the level-specific trap setup to clear campaign zones and place traps ahead of tougher enemies. The source recommends switching to an endgame Shadow guide after finishing the campaign.",
-    "mainSkills": ["Explosive Trap", "Lightning Trap", "Gas Arrow", "Concussive Trap", "Movement skill"],
+    "mainSkills": ["Shroud", "Ethereal Knives", "Freezing Trap", "Concussive Trap", "Shrapnel Trap"],
     "gearPriorities": ["Keep a suitable weapon and skill levels current", "Prioritize life, resistances, and movement speed", "Use attribute gear only as needed for gem requirements", "Follow the source guide's level-band equipment and vendor notes"],
     "strengths": ["Step-by-step campaign progression", "Passive tree organized by level ranges", "Endgame build links included"],
     "weaknesses": ["This is a leveling guide rather than a complete endgame build", "Trap placement affects clear rhythm"],
@@ -174,7 +174,7 @@
     "changelog": ["Open the source guide for current progression notes and linked endgame build updates."],
     "updatedAt": "Dec 21, 2026",
     "coreRequiredItems": [{"id":"weapon","name":"Campaign weapon with useful damage"},{"id":"traps","name":"Level-appropriate trap gems and supports"},{"id":"defence","name":"Life, resistances, and movement speed"}],
-    "optionalUpgrades": [{"id":"endgame","name":"Endgame transition guide linked by Fubgun"},{"id":"gas-arrow","name":"Gas Arrow Shadow alternative"}]
+    "optionalUpgrades": [{"id":"endgame","name":"Endgame transition guide linked by Fubgun"}]
   },
   {
     "id": "fgkorbyn-eviscerate-duelist",

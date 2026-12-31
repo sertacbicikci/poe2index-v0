@@ -1,0 +1,5171 @@
+{
+  "fubgun-lightning-arrow-leveling": [
+    {
+      "label": "Lv. 1–14",
+      "skills": [
+        [
+          "Lightning_Arrow",
+          "Innervate",
+          "Elemental_Armament_I"
+        ],
+        [
+          "Lightning_Rod",
+          "Concentrated_Area"
+        ],
+        [
+          "Frost_Bomb"
+        ]
+      ],
+      "title": "Link your first arrows",
+      "tip": "Clear with Lightning Arrow. Place rods close to bosses so arrows can chain back through them. Add a quiver from level 8.",
+      "note": "Fubgun suggests taking Innervate first and moving Elemental Armament to Lightning Rod on bosses if you only have one copy.",
+      "gear": [
+        [
+          "Crude_Bow",
+          "Crude Bow",
+          "Prioritize a usable bow and bow skill levels"
+        ],
+        [
+          "Shabby_Hood",
+          "Shabby Hood",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Broadhead_Quiver",
+          "Broadhead Quiver",
+          "Available from level 8. Look for added attack damage and attack speed."
+        ],
+        [
+          "Crimson_Amulet",
+          "Crimson Amulet",
+          "Check your attributes and life when changing amulets."
+        ],
+        [
+          "Leather_Vest",
+          "Leather Vest",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Iron_Ring",
+          "Iron Ring",
+          "Look for added damage to attacks."
+        ],
+        [
+          "Iron_Ring",
+          "Iron Ring",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Suede_Bracers",
+          "Suede Bracers",
+          "Compare added damage to attacks and attack speed."
+        ],
+        [
+          "Rawhide_Belt",
+          "Rawhide Belt",
+          "Look for life, resistances and useful charm slots."
+        ],
+        [
+          "Rawhide_Boots",
+          "Rawhide Boots",
+          "Look for movement speed first, then life and resistances."
+        ],
+        [
+          "Lesser_Life_Flask",
+          "Lesser Life Flask",
+          "Check recovery per use and refill rate."
+        ],
+        null,
+        null,
+        null,
+        [
+          "Lesser_Mana_Flask",
+          "Lesser Mana Flask",
+          "Keep a current mana flask for long boss fights."
+        ]
+      ]
+    },
+    {
+      "label": "Lv. 15–27",
+      "skills": [
+        [
+          "Lightning_Arrow",
+          "Innervate",
+          "Elemental_Armament_I"
+        ],
+        [
+          "Lightning_Rod",
+          "Concentrated_Area"
+        ],
+        [
+          "Electrocuting_Arrow"
+        ],
+        [
+          "Herald_of_Thunder"
+        ]
+      ],
+      "title": "Check the vendor at 16",
+      "tip": "Compare Recurve Bow hits before spending crafting currency. Keep enough Strength for your supports.",
+      "note": "Fubgun builds around a well-rolled Recurve Bow through the middle of the campaign. Keep flasks current too.",
+      "gear": [
+        [
+          "Recurve_Bow",
+          "Recurve Bow",
+          "Prioritize a usable bow and bow skill levels"
+        ],
+        [
+          "Lace_Hood",
+          "Lace Hood",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Fire_Quiver",
+          "Fire Quiver",
+          "Available from level 8. Look for added attack damage and attack speed."
+        ],
+        [
+          "Crimson_Amulet",
+          "Crimson Amulet",
+          "Check your attributes and life when changing amulets."
+        ],
+        [
+          "Shrouded_Vest",
+          "Shrouded Vest",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Lazuli_Ring",
+          "Lazuli Ring",
+          "Look for added damage to attacks."
+        ],
+        [
+          "Ruby_Ring",
+          "Ruby Ring",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Firm_Bracers",
+          "Firm Bracers",
+          "Compare added damage to attacks and attack speed."
+        ],
+        [
+          "Rawhide_Belt",
+          "Rawhide Belt",
+          "Look for life, resistances and useful charm slots."
+        ],
+        [
+          "Laced_Boots",
+          "Laced Boots",
+          "Look for movement speed first, then life and resistances."
+        ],
+        [
+          "Grand_Life_Flask",
+          "Grand Life Flask",
+          "Check recovery per use and refill rate."
+        ],
+        null,
+        null,
+        null,
+        [
+          "Grand_Mana_Flask",
+          "Grand Mana Flask",
+          "Keep a current mana flask for long boss fights."
+        ]
+      ]
+    },
+    {
+      "label": "Lv. 28–39",
+      "skills": [
+        [
+          "Lightning_Arrow",
+          "Innervate",
+          "Elemental_Armament_I"
+        ],
+        [
+          "Lightning_Rod",
+          "Concentrated_Area"
+        ],
+        [
+          "Electrocuting_Arrow"
+        ],
+        [
+          "Voltaic_Mark"
+        ]
+      ],
+      "title": "Add a mark for bosses",
+      "tip": "Place rods, apply Voltaic Mark, then attack. Try Chain I in place of Elemental Armament on Lightning Arrow.",
+      "note": "Fubgun looks for item level 33 on Dualstring or Cultist bases before crafting for stronger added damage.",
+      "gear": [
+        [
+          "Dualstring_Bow",
+          "Dualstring Bow",
+          "Prioritize a usable bow and bow skill levels"
+        ],
+        [
+          "Lace_Hood",
+          "Lace Hood",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Broadhead_Quiver",
+          "Broadhead Quiver",
+          "Available from level 8. Look for added attack damage and attack speed."
+        ],
+        [
+          "Bloodstone_Amulet",
+          "Bloodstone Amulet",
+          "Check your attributes and life when changing amulets."
+        ],
+        [
+          "Shrouded_Vest",
+          "Shrouded Vest",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Lazuli_Ring",
+          "Lazuli Ring",
+          "Look for added damage to attacks."
+        ],
+        [
+          "Amethyst_Ring",
+          "Amethyst Ring",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Firm_Bracers",
+          "Firm Bracers",
+          "Compare added damage to attacks and attack speed."
+        ],
+        [
+          "Rawhide_Belt",
+          "Rawhide Belt",
+          "Look for life, resistances and useful charm slots."
+        ],
+        [
+          "Laced_Boots",
+          "Laced Boots",
+          "Look for movement speed first, then life and resistances."
+        ],
+        [
+          "Grand_Life_Flask",
+          "Grand Life Flask",
+          "Check recovery per use and refill rate."
+        ],
+        null,
+        null,
+        null,
+        [
+          "Grand_Mana_Flask",
+          "Grand Mana Flask",
+          "Keep a current mana flask for long boss fights."
+        ]
+      ]
+    },
+    {
+      "label": "Lv. 40–52",
+      "skills": [
+        [
+          "Lightning_Arrow",
+          "Innervate",
+          "Elemental_Armament_I"
+        ],
+        [
+          "Lightning_Rod",
+          "Concentrated_Area"
+        ],
+        [
+          "Barrage"
+        ],
+        [
+          "Voltaic_Mark"
+        ]
+      ],
+      "title": "Prepare an Artillery Bow",
+      "tip": "Keep the current bow until the replacement wins on damage. Recheck resistances after each armour swap.",
+      "note": "Fubgun targets item level 46 on the next bow to unlock better flat damage rolls.",
+      "gear": [
+        [
+          "Dualstring_Bow",
+          "Dualstring Bow",
+          "Prioritize a usable bow and bow skill levels"
+        ],
+        [
+          "Hunter_Hood",
+          "Hunter Hood",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Broadhead_Quiver",
+          "Broadhead Quiver",
+          "Available from level 8. Look for added attack damage and attack speed."
+        ],
+        [
+          "Bloodstone_Amulet",
+          "Bloodstone Amulet",
+          "Check your attributes and life when changing amulets."
+        ],
+        [
+          "Scouts_Vest",
+          "Scouts Vest",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Lazuli_Ring",
+          "Lazuli Ring",
+          "Look for added damage to attacks."
+        ],
+        [
+          "Amethyst_Ring",
+          "Amethyst Ring",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Sectioned_Bracers",
+          "Sectioned Bracers",
+          "Compare added damage to attacks and attack speed."
+        ],
+        [
+          "Rawhide_Belt",
+          "Rawhide Belt",
+          "Look for life, resistances and useful charm slots."
+        ],
+        [
+          "Studded_Boots",
+          "Studded Boots",
+          "Look for movement speed first, then life and resistances."
+        ],
+        [
+          "Gargantuan_Life_Flask",
+          "Gargantuan Life Flask",
+          "Check recovery per use and refill rate."
+        ],
+        null,
+        null,
+        null,
+        [
+          "Gargantuan_Mana_Flask",
+          "Gargantuan Mana Flask",
+          "Keep a current mana flask for long boss fights."
+        ]
+      ]
+    },
+    {
+      "label": "Lv. 53+",
+      "skills": [
+        [
+          "Lightning_Arrow",
+          "Innervate",
+          "Elemental_Armament_I"
+        ],
+        [
+          "Lightning_Rod",
+          "Concentrated_Area"
+        ],
+        [
+          "Electrocuting_Arrow"
+        ],
+        [
+          "Herald_of_Thunder"
+        ]
+      ],
+      "title": "Finish the campaign",
+      "tip": "Replace the weakest jewellery slot and check attribute requirements before changing to the mapping setup.",
+      "note": "Fubgun uses several rods for single targets and chains Lightning Arrow through them. Keep moving between bursts.",
+      "gear": [
+        [
+          "Artillery_Bow",
+          "Artillery Bow",
+          "Prioritize a usable bow and bow skill levels"
+        ],
+        [
+          "Hunter_Hood",
+          "Hunter Hood",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Serrated_Quiver",
+          "Serrated Quiver",
+          "Available from level 8. Look for added attack damage and attack speed."
+        ],
+        [
+          "Bloodstone_Amulet",
+          "Bloodstone Amulet",
+          "Check your attributes and life when changing amulets."
+        ],
+        [
+          "Scouts_Vest",
+          "Scouts Vest",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Lazuli_Ring",
+          "Lazuli Ring",
+          "Look for added damage to attacks."
+        ],
+        [
+          "Amethyst_Ring",
+          "Amethyst Ring",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Sectioned_Bracers",
+          "Sectioned Bracers",
+          "Compare added damage to attacks and attack speed."
+        ],
+        [
+          "Rawhide_Belt",
+          "Rawhide Belt",
+          "Look for life, resistances and useful charm slots."
+        ],
+        [
+          "Studded_Boots",
+          "Studded Boots",
+          "Look for movement speed first, then life and resistances."
+        ],
+        [
+          "Gargantuan_Life_Flask",
+          "Gargantuan Life Flask",
+          "Check recovery per use and refill rate."
+        ],
+        null,
+        null,
+        null,
+        [
+          "Gargantuan_Mana_Flask",
+          "Gargantuan Mana Flask",
+          "Keep a current mana flask for long boss fights."
+        ]
+      ]
+    }
+  ],
+  "fubgun-lightning-arrow-endgame": [
+    {
+      "label": "Early maps",
+      "skills": [
+        [
+          "Lightning_Arrow",
+          "Elemental_Armament_II",
+          "Rapid_Attacks_II",
+          "Innervate"
+        ],
+        [
+          "Lightning_Rod",
+          "Concentrated_Area",
+          "Elemental_Armament_II"
+        ],
+        [
+          "Voltaic_Mark"
+        ],
+        [
+          "Electrocuting_Arrow"
+        ]
+      ],
+      "title": "Balance damage and resistances",
+      "tip": "Check elemental resistances before your first maps. Use the separate leveling guide during the campaign.",
+      "note": "Fubgun prioritises a strong bow and added lightning or physical damage on gloves and rings.",
+      "gear": [
+        [
+          "Artillery_Bow",
+          "Artillery Bow",
+          "Fast elemental bow with strong added lightning damage"
+        ],
+        [
+          "Hunter_Hood",
+          "Hunter Hood",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Serrated_Quiver",
+          "Serrated Quiver",
+          "Available from level 8. Look for added attack damage and attack speed."
+        ],
+        [
+          "Bloodstone_Amulet",
+          "Bloodstone Amulet",
+          "Check your attributes and life when changing amulets."
+        ],
+        [
+          "Scouts_Vest",
+          "Scouts Vest",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Lazuli_Ring",
+          "Lazuli Ring",
+          "Look for added damage to attacks."
+        ],
+        [
+          "Amethyst_Ring",
+          "Amethyst Ring",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Sectioned_Bracers",
+          "Sectioned Bracers",
+          "Compare added damage to attacks and attack speed."
+        ],
+        [
+          "Rawhide_Belt",
+          "Rawhide Belt",
+          "Look for life, resistances and useful charm slots."
+        ],
+        [
+          "Studded_Boots",
+          "Studded Boots",
+          "Look for movement speed first, then life and resistances."
+        ],
+        [
+          "Ultimate_Life_Flask",
+          "Ultimate Life Flask",
+          "Check recovery per use and refill rate."
+        ],
+        null,
+        null,
+        null,
+        [
+          "Ultimate_Mana_Flask",
+          "Ultimate Mana Flask",
+          "Keep a current mana flask for long boss fights."
+        ]
+      ]
+    },
+    {
+      "label": "Midgame",
+      "skills": [
+        [
+          "Lightning_Arrow",
+          "Elemental_Armament_II",
+          "Rapid_Attacks_II",
+          "Innervate"
+        ],
+        [
+          "Lightning_Rod",
+          "Concentrated_Area",
+          "Elemental_Armament_II"
+        ],
+        [
+          "Barrage"
+        ],
+        [
+          "Voltaic_Mark"
+        ]
+      ],
+      "title": "Upgrade the quiver",
+      "tip": "Compare the bow and quiver as a pair. Test boss damage with the rods already down.",
+      "note": "Fubgun looks for several useful quiver stats together, including attack speed, bow damage and projectile speed.",
+      "gear": [
+        [
+          "Double_Limb_Bow",
+          "Double Limb Bow",
+          "Fast elemental bow with strong added lightning damage"
+        ],
+        [
+          "Hunter_Hood",
+          "Hunter Hood",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Broadhead_Quiver",
+          "Broadhead Quiver",
+          "Available from level 8. Look for added attack damage and attack speed."
+        ],
+        [
+          "Bloodstone_Amulet",
+          "Bloodstone Amulet",
+          "Check your attributes and life when changing amulets."
+        ],
+        [
+          "Scouts_Vest",
+          "Scouts Vest",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Lazuli_Ring",
+          "Lazuli Ring",
+          "Look for added damage to attacks."
+        ],
+        [
+          "Amethyst_Ring",
+          "Amethyst Ring",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Sectioned_Bracers",
+          "Sectioned Bracers",
+          "Compare added damage to attacks and attack speed."
+        ],
+        [
+          "Rawhide_Belt",
+          "Rawhide Belt",
+          "Look for life, resistances and useful charm slots."
+        ],
+        [
+          "Studded_Boots",
+          "Studded Boots",
+          "Look for movement speed first, then life and resistances."
+        ],
+        [
+          "Ultimate_Life_Flask",
+          "Ultimate Life Flask",
+          "Check recovery per use and refill rate."
+        ],
+        null,
+        null,
+        null,
+        [
+          "Ultimate_Mana_Flask",
+          "Ultimate Mana Flask",
+          "Keep a current mana flask for long boss fights."
+        ]
+      ]
+    },
+    {
+      "label": "Hybrid",
+      "skills": [
+        [
+          "Lightning_Arrow",
+          "Elemental_Armament_II",
+          "Rapid_Attacks_II",
+          "Innervate"
+        ],
+        [
+          "Lightning_Rod",
+          "Concentrated_Area",
+          "Elemental_Armament_II"
+        ],
+        [
+          "Wind_Dancer"
+        ],
+        [
+          "Herald_of_Thunder"
+        ]
+      ],
+      "title": "Check defences after each swap",
+      "tip": "Compare life, energy shield and evasion before replacing your chest. Keep resistances covered.",
+      "note": "Fubgun uses armour and jewellery to fill resistance and attribute gaps around offensive slots.",
+      "gear": [
+        [
+          "Double_Limb_Bow",
+          "Double Limb Bow",
+          "Fast elemental bow with strong added lightning damage"
+        ],
+        [
+          "Hunter_Hood",
+          "Hunter Hood",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Serrated_Quiver",
+          "Serrated Quiver",
+          "Available from level 8. Look for added attack damage and attack speed."
+        ],
+        [
+          "Bloodstone_Amulet",
+          "Bloodstone Amulet",
+          "Check your attributes and life when changing amulets."
+        ],
+        [
+          "Scouts_Vest",
+          "Scouts Vest",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Lazuli_Ring",
+          "Lazuli Ring",
+          "Look for added damage to attacks."
+        ],
+        [
+          "Amethyst_Ring",
+          "Amethyst Ring",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Sectioned_Bracers",
+          "Sectioned Bracers",
+          "Compare added damage to attacks and attack speed."
+        ],
+        [
+          "Rawhide_Belt",
+          "Rawhide Belt",
+          "Look for life, resistances and useful charm slots."
+        ],
+        [
+          "Studded_Boots",
+          "Studded Boots",
+          "Look for movement speed first, then life and resistances."
+        ],
+        [
+          "Ultimate_Life_Flask",
+          "Ultimate Life Flask",
+          "Check recovery per use and refill rate."
+        ],
+        null,
+        null,
+        null,
+        [
+          "Ultimate_Mana_Flask",
+          "Ultimate Mana Flask",
+          "Keep a current mana flask for long boss fights."
+        ]
+      ]
+    },
+    {
+      "label": "Uber",
+      "skills": [
+        [
+          "Lightning_Arrow",
+          "Elemental_Armament_II",
+          "Rapid_Attacks_II",
+          "Innervate"
+        ],
+        [
+          "Lightning_Rod",
+          "Concentrated_Area",
+          "Elemental_Armament_II"
+        ],
+        [
+          "Tornado_Shot"
+        ],
+        [
+          "Barrage"
+        ]
+      ],
+      "title": "Tune single-target damage",
+      "tip": "Compare a full boss rotation on the same encounter before upgrading. Recheck Spirit after changing your buffs.",
+      "note": "Fubgun prepares Lightning Rods and a mark before firing into a durable target.",
+      "gear": [
+        [
+          "Artillery_Bow",
+          "Artillery Bow",
+          "Fast elemental bow with strong added lightning damage"
+        ],
+        [
+          "Hunter_Hood",
+          "Hunter Hood",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Serrated_Quiver",
+          "Serrated Quiver",
+          "Available from level 8. Look for added attack damage and attack speed."
+        ],
+        [
+          "Bloodstone_Amulet",
+          "Bloodstone Amulet",
+          "Check your attributes and life when changing amulets."
+        ],
+        [
+          "Scouts_Vest",
+          "Scouts Vest",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Lazuli_Ring",
+          "Lazuli Ring",
+          "Look for added damage to attacks."
+        ],
+        [
+          "Amethyst_Ring",
+          "Amethyst Ring",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Sectioned_Bracers",
+          "Sectioned Bracers",
+          "Compare added damage to attacks and attack speed."
+        ],
+        [
+          "Rawhide_Belt",
+          "Rawhide Belt",
+          "Look for life, resistances and useful charm slots."
+        ],
+        [
+          "Studded_Boots",
+          "Studded Boots",
+          "Look for movement speed first, then life and resistances."
+        ],
+        [
+          "Ultimate_Life_Flask",
+          "Ultimate Life Flask",
+          "Check recovery per use and refill rate."
+        ],
+        null,
+        null,
+        null,
+        [
+          "Ultimate_Mana_Flask",
+          "Ultimate Mana Flask",
+          "Keep a current mana flask for long boss fights."
+        ]
+      ]
+    }
+  ],
+  "ronarray-whirling-martial-artist": [
+    {
+      "label": "Lv. 1–10",
+      "skills": [
+        [
+          "Falling_Thunder",
+          "Lightning_Attunement"
+        ],
+        [
+          "Killing_Palm"
+        ],
+        [
+          "Tempest_Bell"
+        ]
+      ],
+      "title": "Build your first charges",
+      "tip": "Finish weakened enemies with Killing Palm. Add Tempest Bell once available for targets that stay close.",
+      "note": "Ronarray starts with a weapon before moving into the unarmed setup. Look for movement speed and attack speed.",
+      "gear": [
+        [
+          "Wrapped_Quarterstaff",
+          "Wrapped Quarterstaff",
+          "Quarterstaff with balanced elemental damage"
+        ],
+        [
+          "Shabby_Hood",
+          "Shabby Hood",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        null,
+        [
+          "Crimson_Amulet",
+          "Crimson Amulet",
+          "Check your attributes and life when changing amulets."
+        ],
+        [
+          "Leather_Vest",
+          "Leather Vest",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Iron_Ring",
+          "Iron Ring",
+          "Look for added damage to attacks."
+        ],
+        [
+          "Iron_Ring",
+          "Iron Ring",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Suede_Bracers",
+          "Suede Bracers",
+          "Compare added damage to attacks and attack speed."
+        ],
+        [
+          "Rawhide_Belt",
+          "Rawhide Belt",
+          "Look for life, resistances and useful charm slots."
+        ],
+        [
+          "Rawhide_Boots",
+          "Rawhide Boots",
+          "Look for movement speed first, then life and resistances."
+        ],
+        [
+          "Lesser_Life_Flask",
+          "Lesser Life Flask",
+          "Check recovery per use and refill rate."
+        ],
+        null,
+        null,
+        null,
+        [
+          "Lesser_Mana_Flask",
+          "Lesser Mana Flask",
+          "Keep a current mana flask for long boss fights."
+        ]
+      ]
+    },
+    {
+      "label": "Lv. 11–22",
+      "skills": [
+        [
+          "Ice_Strike",
+          "Rapid_Attacks_I"
+        ],
+        [
+          "Tempest_Bell",
+          "Magnified_Area_I"
+        ],
+        [
+          "Killing_Palm"
+        ]
+      ],
+      "title": "Keep your combo going",
+      "tip": "Try Ice Strike from level 14. Place the bell next to the target once your combo is ready.",
+      "note": "Ronarray checks vendors for flat damage and melee skill levels before the unarmed transition.",
+      "gear": [
+        [
+          "Long_Quarterstaff",
+          "Long Quarterstaff",
+          "Quarterstaff with balanced elemental damage"
+        ],
+        [
+          "Shabby_Hood",
+          "Shabby Hood",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        null,
+        [
+          "Crimson_Amulet",
+          "Crimson Amulet",
+          "Check your attributes and life when changing amulets."
+        ],
+        [
+          "Leather_Vest",
+          "Leather Vest",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Iron_Ring",
+          "Iron Ring",
+          "Look for added damage to attacks."
+        ],
+        [
+          "Ruby_Ring",
+          "Ruby Ring",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Suede_Bracers",
+          "Suede Bracers",
+          "Compare added damage to attacks and attack speed."
+        ],
+        [
+          "Rawhide_Belt",
+          "Rawhide Belt",
+          "Look for life, resistances and useful charm slots."
+        ],
+        [
+          "Rawhide_Boots",
+          "Rawhide Boots",
+          "Look for movement speed first, then life and resistances."
+        ],
+        [
+          "Greater_Life_Flask",
+          "Greater Life Flask",
+          "Check recovery per use and refill rate."
+        ],
+        null,
+        null,
+        null,
+        [
+          "Greater_Mana_Flask",
+          "Greater Mana Flask",
+          "Keep a current mana flask for long boss fights."
+        ]
+      ]
+    },
+    {
+      "label": "Lv. 23+",
+      "skills": [
+        [
+          "Killing_Palm"
+        ],
+        [
+          "Tempest_Bell",
+          "Magnified_Area_I"
+        ]
+      ],
+      "title": "Check the unarmed setup",
+      "tip": "Only remove your staff once your unarmed skills and gloves are ready. Check the source planner for the full setup.",
+      "note": "Ronarray builds around the damage on gloves for the unarmed phase. Look for physical and elemental rolls.",
+      "unarmed": true,
+      "gear": [
+        null,
+        [
+          "Lace_Hood",
+          "Lace Hood",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        null,
+        [
+          "Crimson_Amulet",
+          "Crimson Amulet",
+          "Check your attributes and life when changing amulets."
+        ],
+        [
+          "Shrouded_Vest",
+          "Shrouded Vest",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Lazuli_Ring",
+          "Lazuli Ring",
+          "Look for added damage to attacks."
+        ],
+        [
+          "Ruby_Ring",
+          "Ruby Ring",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Firm_Bracers",
+          "Firm Bracers",
+          "Compare added damage to attacks and attack speed."
+        ],
+        [
+          "Rawhide_Belt",
+          "Rawhide Belt",
+          "Look for life, resistances and useful charm slots."
+        ],
+        [
+          "Laced_Boots",
+          "Laced Boots",
+          "Look for movement speed first, then life and resistances."
+        ],
+        [
+          "Grand_Life_Flask",
+          "Grand Life Flask",
+          "Check recovery per use and refill rate."
+        ],
+        null,
+        null,
+        null,
+        [
+          "Grand_Mana_Flask",
+          "Grand Mana Flask",
+          "Keep a current mana flask for long boss fights."
+        ]
+      ]
+    },
+    {
+      "label": "Lv. 41+",
+      "skills": [
+        [
+          "Whirling_Assault",
+          "Rapid_Attacks_I",
+          "Elemental_Armament_I"
+        ],
+        [
+          "Killing_Palm"
+        ],
+        [
+          "Charged_Staff"
+        ],
+        [
+          "Tempest_Bell"
+        ]
+      ],
+      "title": "Test Whirling Assault",
+      "tip": "Use a quarterstaff for this example. Build Power Charges, then activate Charged Staff and spin through packs.",
+      "note": "Ronarray suggests using the bell for single targets and working toward a weapon with several elements.",
+      "gear": [
+        [
+          "Crackling_Quarterstaff",
+          "Crackling Quarterstaff",
+          "Quarterstaff with balanced elemental damage"
+        ],
+        [
+          "Hunter_Hood",
+          "Hunter Hood",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        null,
+        [
+          "Bloodstone_Amulet",
+          "Bloodstone Amulet",
+          "Check your attributes and life when changing amulets."
+        ],
+        [
+          "Scouts_Vest",
+          "Scouts Vest",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Lazuli_Ring",
+          "Lazuli Ring",
+          "Look for added damage to attacks."
+        ],
+        [
+          "Amethyst_Ring",
+          "Amethyst Ring",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Sectioned_Bracers",
+          "Sectioned Bracers",
+          "Compare added damage to attacks and attack speed."
+        ],
+        [
+          "Rawhide_Belt",
+          "Rawhide Belt",
+          "Look for life, resistances and useful charm slots."
+        ],
+        [
+          "Studded_Boots",
+          "Studded Boots",
+          "Look for movement speed first, then life and resistances."
+        ],
+        [
+          "Gargantuan_Life_Flask",
+          "Gargantuan Life Flask",
+          "Check recovery per use and refill rate."
+        ],
+        null,
+        null,
+        null,
+        [
+          "Gargantuan_Mana_Flask",
+          "Gargantuan Mana Flask",
+          "Keep a current mana flask for long boss fights."
+        ]
+      ]
+    },
+    {
+      "label": "Early maps",
+      "skills": [
+        [
+          "Whirling_Assault",
+          "Elemental_Armament_II",
+          "Ancestral_Call_II"
+        ],
+        [
+          "Trinity"
+        ],
+        [
+          "Charged_Staff"
+        ],
+        [
+          "Hollow_Focus",
+          "Magnified_Area_II"
+        ]
+      ],
+      "title": "Balance Trinity",
+      "tip": "Watch your elemental affinities during a map. Compare damage types if one element always dominates.",
+      "note": "Ronarray looks for two or three added elements on the staff, with fire and cold as priorities.",
+      "gear": [
+        [
+          "Slicing_Quarterstaff",
+          "Slicing Quarterstaff",
+          "Quarterstaff with balanced elemental damage"
+        ],
+        [
+          "Hunter_Hood",
+          "Hunter Hood",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        null,
+        [
+          "Bloodstone_Amulet",
+          "Bloodstone Amulet",
+          "Check your attributes and life when changing amulets."
+        ],
+        [
+          "Scouts_Vest",
+          "Scouts Vest",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Lazuli_Ring",
+          "Lazuli Ring",
+          "Look for added damage to attacks."
+        ],
+        [
+          "Amethyst_Ring",
+          "Amethyst Ring",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Sectioned_Bracers",
+          "Sectioned Bracers",
+          "Compare added damage to attacks and attack speed."
+        ],
+        [
+          "Rawhide_Belt",
+          "Rawhide Belt",
+          "Look for life, resistances and useful charm slots."
+        ],
+        [
+          "Studded_Boots",
+          "Studded Boots",
+          "Look for movement speed first, then life and resistances."
+        ],
+        [
+          "Ultimate_Life_Flask",
+          "Ultimate Life Flask",
+          "Check recovery per use and refill rate."
+        ],
+        null,
+        null,
+        null,
+        [
+          "Ultimate_Mana_Flask",
+          "Ultimate Mana Flask",
+          "Keep a current mana flask for long boss fights."
+        ]
+      ]
+    },
+    {
+      "label": "Endgame",
+      "skills": [
+        [
+          "Whirling_Assault",
+          "Efficiency_II",
+          "Voranas_Siege",
+          "Ancestral_Call_II",
+          "Elemental_Armament_II"
+        ],
+        [
+          "Trinity"
+        ],
+        [
+          "Hollow_Focus",
+          "Magnified_Area_II"
+        ],
+        [
+          "Charged_Staff"
+        ]
+      ],
+      "title": "Extend your reach",
+      "tip": "Check survivability before trading defence for more area. Test the new setup against a rare enemy.",
+      "note": "Ronarray moves into area scaling once damage is high enough to clear reliably.",
+      "gear": [
+        [
+          "Slicing_Quarterstaff",
+          "Slicing Quarterstaff",
+          "Quarterstaff with balanced elemental damage"
+        ],
+        [
+          "Hunter_Hood",
+          "Hunter Hood",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        null,
+        [
+          "Bloodstone_Amulet",
+          "Bloodstone Amulet",
+          "Check your attributes and life when changing amulets."
+        ],
+        [
+          "Scouts_Vest",
+          "Scouts Vest",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Lazuli_Ring",
+          "Lazuli Ring",
+          "Look for added damage to attacks."
+        ],
+        [
+          "Amethyst_Ring",
+          "Amethyst Ring",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Sectioned_Bracers",
+          "Sectioned Bracers",
+          "Compare added damage to attacks and attack speed."
+        ],
+        [
+          "Rawhide_Belt",
+          "Rawhide Belt",
+          "Look for life, resistances and useful charm slots."
+        ],
+        [
+          "Studded_Boots",
+          "Studded Boots",
+          "Look for movement speed first, then life and resistances."
+        ],
+        [
+          "Ultimate_Life_Flask",
+          "Ultimate Life Flask",
+          "Check recovery per use and refill rate."
+        ],
+        null,
+        null,
+        null,
+        [
+          "Ultimate_Mana_Flask",
+          "Ultimate Mana Flask",
+          "Keep a current mana flask for long boss fights."
+        ]
+      ]
+    }
+  ],
+  "deadrabb1t-ed-contagion-lich": [
+    {
+      "label": "Act 1",
+      "skills": [
+        [
+          "Contagion",
+          "Unleash"
+        ],
+        [
+          "Entangle"
+        ],
+        [
+          "Volcano",
+          "Burgeon_I"
+        ],
+        [
+          "Essence_Drain",
+          "Chain_I"
+        ]
+      ],
+      "title": "Spread the first debuff",
+      "tip": "Open with Contagion. Use Volcano on bosses while waiting for Essence Drain.",
+      "note": "DeadRabb1t pairs Contagion with Entangle early. A Withered Wand offers another tool for bosses.",
+      "gear": [
+        [
+          "Withered_Wand",
+          "Withered Wand",
+          "Prioritize spell levels and chaos or damage-over-time scaling"
+        ],
+        [
+          "Twig_Circlet",
+          "Twig Circlet",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Twig_Focus",
+          "Twig Focus",
+          "Compare spell levels and cast speed."
+        ],
+        [
+          "Crimson_Amulet",
+          "Crimson Amulet",
+          "Check your attributes and life when changing amulets."
+        ],
+        [
+          "Tattered_Robe",
+          "Tattered Robe",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Lazuli_Ring",
+          "Lazuli Ring",
+          "Check mana and resistance needs."
+        ],
+        [
+          "Lazuli_Ring",
+          "Lazuli Ring",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Torn_Gloves",
+          "Torn Gloves",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Rawhide_Belt",
+          "Rawhide Belt",
+          "Look for life, resistances and useful charm slots."
+        ],
+        [
+          "Straw_Sandals",
+          "Straw Sandals",
+          "Look for movement speed first, then life and resistances."
+        ],
+        [
+          "Lesser_Life_Flask",
+          "Lesser Life Flask",
+          "Check recovery per use and refill rate."
+        ],
+        null,
+        null,
+        null,
+        [
+          "Lesser_Mana_Flask",
+          "Lesser Mana Flask",
+          "Keep a current mana flask for long boss fights."
+        ]
+      ]
+    },
+    {
+      "label": "Act 2",
+      "skills": [
+        [
+          "Essence_Drain",
+          "Swift_Affliction_I",
+          "Chain_I"
+        ],
+        [
+          "Contagion",
+          "Unleash",
+          "Magnified_Area_I"
+        ],
+        [
+          "Bonestorm",
+          "Burgeon_I",
+          "Zenith_I"
+        ]
+      ],
+      "title": "Separate clear and boss skills",
+      "tip": "Target the front of a pack with Contagion and Essence Drain. Use Bonestorm on survivors.",
+      "note": "DeadRabb1t prioritises Essence Drain levels, then Contagion. Chain helps the projectile reach more enemies.",
+      "gear": [
+        [
+          "Withered_Wand",
+          "Withered Wand",
+          "Prioritize spell levels and chaos or damage-over-time scaling"
+        ],
+        [
+          "Twig_Circlet",
+          "Twig Circlet",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Antler_Focus",
+          "Antler Focus",
+          "Compare spell levels and cast speed."
+        ],
+        [
+          "Crimson_Amulet",
+          "Crimson Amulet",
+          "Check your attributes and life when changing amulets."
+        ],
+        [
+          "Tattered_Robe",
+          "Tattered Robe",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Lazuli_Ring",
+          "Lazuli Ring",
+          "Check mana and resistance needs."
+        ],
+        [
+          "Ruby_Ring",
+          "Ruby Ring",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Torn_Gloves",
+          "Torn Gloves",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Rawhide_Belt",
+          "Rawhide Belt",
+          "Look for life, resistances and useful charm slots."
+        ],
+        [
+          "Straw_Sandals",
+          "Straw Sandals",
+          "Look for movement speed first, then life and resistances."
+        ],
+        [
+          "Greater_Life_Flask",
+          "Greater Life Flask",
+          "Check recovery per use and refill rate."
+        ],
+        null,
+        null,
+        null,
+        [
+          "Greater_Mana_Flask",
+          "Greater Mana Flask",
+          "Keep a current mana flask for long boss fights."
+        ]
+      ]
+    },
+    {
+      "label": "Act 3",
+      "skills": [
+        [
+          "Essence_Drain",
+          "Swift_Affliction_I",
+          "Chain_I"
+        ],
+        [
+          "Contagion",
+          "Unleash",
+          "Magnified_Area_I"
+        ],
+        [
+          "Withering_Presence"
+        ],
+        [
+          "Bonestorm",
+          "Burgeon_I"
+        ]
+      ],
+      "title": "Improve your casting rhythm",
+      "tip": "Check Spirit before activating Withering Presence. Add mana recovery if you run dry on long fights.",
+      "note": "DeadRabb1t recommends chaos skill levels and spell damage on the weapon and focus. Cast speed makes the combo smoother.",
+      "gear": [
+        [
+          "Withered_Wand",
+          "Withered Wand",
+          "Prioritize spell levels and chaos or damage-over-time scaling"
+        ],
+        [
+          "Beaded_Circlet",
+          "Beaded Circlet",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Tonal_Focus",
+          "Tonal Focus",
+          "Compare spell levels and cast speed."
+        ],
+        [
+          "Bloodstone_Amulet",
+          "Bloodstone Amulet",
+          "Check your attributes and life when changing amulets."
+        ],
+        [
+          "Bone_Raiment",
+          "Bone Raiment",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Lazuli_Ring",
+          "Lazuli Ring",
+          "Check mana and resistance needs."
+        ],
+        [
+          "Amethyst_Ring",
+          "Amethyst Ring",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Sombre_Gloves",
+          "Sombre Gloves",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Rawhide_Belt",
+          "Rawhide Belt",
+          "Look for life, resistances and useful charm slots."
+        ],
+        [
+          "Wrapped_Sandals",
+          "Wrapped Sandals",
+          "Look for movement speed first, then life and resistances."
+        ],
+        [
+          "Grand_Life_Flask",
+          "Grand Life Flask",
+          "Check recovery per use and refill rate."
+        ],
+        null,
+        null,
+        null,
+        [
+          "Grand_Mana_Flask",
+          "Grand Mana Flask",
+          "Keep a current mana flask for long boss fights."
+        ]
+      ]
+    },
+    {
+      "label": "Acts 4–6",
+      "skills": [
+        [
+          "Essence_Drain",
+          "Swift_Affliction_I",
+          "Chain_I"
+        ],
+        [
+          "Contagion",
+          "Unleash",
+          "Magnified_Area_I"
+        ],
+        [
+          "Bonestorm",
+          "Burgeon_I",
+          "Zenith_I"
+        ]
+      ],
+      "title": "Prepare for maps",
+      "tip": "Compare your wand and focus together against a staff. Fix low resistances before the next boss.",
+      "note": "DeadRabb1t treats the listed bases as examples and prioritises useful affixes on each slot.",
+      "gear": [
+        [
+          "Withered_Wand",
+          "Withered Wand",
+          "Prioritize spell levels and chaos or damage-over-time scaling"
+        ],
+        [
+          "Feathered_Tiara",
+          "Feathered Tiara",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Tonal_Focus",
+          "Tonal Focus",
+          "Compare spell levels and cast speed."
+        ],
+        [
+          "Bloodstone_Amulet",
+          "Bloodstone Amulet",
+          "Check your attributes and life when changing amulets."
+        ],
+        [
+          "Votive_Raiment",
+          "Votive Raiment",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Lazuli_Ring",
+          "Lazuli Ring",
+          "Check mana and resistance needs."
+        ],
+        [
+          "Amethyst_Ring",
+          "Amethyst Ring",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Stitched_Gloves",
+          "Stitched Gloves",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Rawhide_Belt",
+          "Rawhide Belt",
+          "Look for life, resistances and useful charm slots."
+        ],
+        [
+          "Silk_Slippers",
+          "Silk Slippers",
+          "Look for movement speed first, then life and resistances."
+        ],
+        [
+          "Gargantuan_Life_Flask",
+          "Gargantuan Life Flask",
+          "Check recovery per use and refill rate."
+        ],
+        null,
+        null,
+        null,
+        [
+          "Gargantuan_Mana_Flask",
+          "Gargantuan Mana Flask",
+          "Keep a current mana flask for long boss fights."
+        ]
+      ]
+    },
+    {
+      "label": "Early maps",
+      "skills": [
+        [
+          "Essence_Drain",
+          "Swift_Affliction_I",
+          "Chain_I"
+        ],
+        [
+          "Contagion",
+          "Unleash",
+          "Magnified_Area_I"
+        ],
+        [
+          "Withering_Presence"
+        ],
+        [
+          "Bonestorm",
+          "Zenith_I"
+        ]
+      ],
+      "title": "Stabilise your defences",
+      "tip": "Run an easy map and check mana use on rares. Increase energy shield without giving up your resistances.",
+      "note": "DeadRabb1t keeps the chaos pair for packs and uses a separate setup for longer encounters.",
+      "gear": [
+        [
+          "Withered_Wand",
+          "Withered Wand",
+          "Prioritize spell levels and chaos or damage-over-time scaling"
+        ],
+        [
+          "Feathered_Tiara",
+          "Feathered Tiara",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Tonal_Focus",
+          "Tonal Focus",
+          "Compare spell levels and cast speed."
+        ],
+        [
+          "Bloodstone_Amulet",
+          "Bloodstone Amulet",
+          "Check your attributes and life when changing amulets."
+        ],
+        [
+          "Votive_Raiment",
+          "Votive Raiment",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Lazuli_Ring",
+          "Lazuli Ring",
+          "Check mana and resistance needs."
+        ],
+        [
+          "Amethyst_Ring",
+          "Amethyst Ring",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Stitched_Gloves",
+          "Stitched Gloves",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Rawhide_Belt",
+          "Rawhide Belt",
+          "Look for life, resistances and useful charm slots."
+        ],
+        [
+          "Silk_Slippers",
+          "Silk Slippers",
+          "Look for movement speed first, then life and resistances."
+        ],
+        [
+          "Ultimate_Life_Flask",
+          "Ultimate Life Flask",
+          "Check recovery per use and refill rate."
+        ],
+        null,
+        null,
+        null,
+        [
+          "Ultimate_Mana_Flask",
+          "Ultimate Mana Flask",
+          "Keep a current mana flask for long boss fights."
+        ]
+      ]
+    },
+    {
+      "label": "Low life",
+      "skills": [
+        [
+          "Essence_Drain",
+          "Swift_Affliction_I",
+          "Chain_I"
+        ],
+        [
+          "Contagion",
+          "Unleash",
+          "Magnified_Area_I"
+        ],
+        [
+          "Withering_Presence"
+        ],
+        [
+          "Bonestorm",
+          "Burgeon_I",
+          "Zenith_I"
+        ]
+      ],
+      "title": "Review the low-life swap",
+      "tip": "Confirm the full defensive setup in the source before reserving life.",
+      "note": "DeadRabb1t separates the low-life version from early mapping.",
+      "gear": [
+        [
+          "Withered_Wand",
+          "Withered Wand",
+          "Prioritize spell levels and chaos or damage-over-time scaling"
+        ],
+        [
+          "Feathered_Tiara",
+          "Feathered Tiara",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Tonal_Focus",
+          "Tonal Focus",
+          "Compare spell levels and cast speed."
+        ],
+        [
+          "Bloodstone_Amulet",
+          "Bloodstone Amulet",
+          "Check your attributes and life when changing amulets."
+        ],
+        [
+          "Votive_Raiment",
+          "Votive Raiment",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Lazuli_Ring",
+          "Lazuli Ring",
+          "Check mana and resistance needs."
+        ],
+        [
+          "Amethyst_Ring",
+          "Amethyst Ring",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Stitched_Gloves",
+          "Stitched Gloves",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Rawhide_Belt",
+          "Rawhide Belt",
+          "Look for life, resistances and useful charm slots."
+        ],
+        [
+          "Silk_Slippers",
+          "Silk Slippers",
+          "Look for movement speed first, then life and resistances."
+        ],
+        [
+          "Ultimate_Life_Flask",
+          "Ultimate Life Flask",
+          "Check recovery per use and refill rate."
+        ],
+        null,
+        null,
+        null,
+        [
+          "Ultimate_Mana_Flask",
+          "Ultimate Mana Flask",
+          "Keep a current mana flask for long boss fights."
+        ]
+      ]
+    }
+  ],
+  "deadrabb1t-ed-contagion-infernalist": [
+    {
+      "label": "Act 1",
+      "skills": [
+        [
+          "Contagion",
+          "Unleash"
+        ],
+        [
+          "Unearth"
+        ],
+        [
+          "Volcano",
+          "Burgeon_I"
+        ],
+        [
+          "Essence_Drain",
+          "Chain_I"
+        ]
+      ],
+      "title": "Spread the first debuff",
+      "tip": "Open with Contagion. Use Volcano on bosses while waiting for Essence Drain.",
+      "note": "DeadRabb1t pairs Contagion with Unearth early. A Withered Wand offers another tool for bosses.",
+      "gear": [
+        [
+          "Withered_Wand",
+          "Withered Wand",
+          "Prioritize chaos damage and damage-over-time or spell level modifiers"
+        ],
+        [
+          "Twig_Circlet",
+          "Twig Circlet",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Twig_Focus",
+          "Twig Focus",
+          "Compare spell levels and cast speed."
+        ],
+        [
+          "Crimson_Amulet",
+          "Crimson Amulet",
+          "Check your attributes and life when changing amulets."
+        ],
+        [
+          "Tattered_Robe",
+          "Tattered Robe",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Lazuli_Ring",
+          "Lazuli Ring",
+          "Check mana and resistance needs."
+        ],
+        [
+          "Lazuli_Ring",
+          "Lazuli Ring",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Torn_Gloves",
+          "Torn Gloves",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Rawhide_Belt",
+          "Rawhide Belt",
+          "Look for life, resistances and useful charm slots."
+        ],
+        [
+          "Straw_Sandals",
+          "Straw Sandals",
+          "Look for movement speed first, then life and resistances."
+        ],
+        [
+          "Lesser_Life_Flask",
+          "Lesser Life Flask",
+          "Check recovery per use and refill rate."
+        ],
+        null,
+        null,
+        null,
+        [
+          "Lesser_Mana_Flask",
+          "Lesser Mana Flask",
+          "Keep a current mana flask for long boss fights."
+        ]
+      ]
+    },
+    {
+      "label": "Act 2",
+      "skills": [
+        [
+          "Essence_Drain",
+          "Swift_Affliction_I",
+          "Chain_I"
+        ],
+        [
+          "Contagion",
+          "Unleash",
+          "Magnified_Area_I"
+        ],
+        [
+          "Ember_Fusillade",
+          "Concentrated_Area"
+        ],
+        [
+          "Orb_of_Storms",
+          "Overabundance_I"
+        ]
+      ],
+      "title": "Separate clear and boss skills",
+      "tip": "Target the front of a pack with Contagion and Essence Drain. Use Orb of Storms and Ember Fusillade on survivors.",
+      "note": "DeadRabb1t prioritises Essence Drain levels, then Contagion. Chain helps the projectile reach more enemies.",
+      "gear": [
+        [
+          "Withered_Wand",
+          "Withered Wand",
+          "Prioritize chaos damage and damage-over-time or spell level modifiers"
+        ],
+        [
+          "Twig_Circlet",
+          "Twig Circlet",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Antler_Focus",
+          "Antler Focus",
+          "Compare spell levels and cast speed."
+        ],
+        [
+          "Crimson_Amulet",
+          "Crimson Amulet",
+          "Check your attributes and life when changing amulets."
+        ],
+        [
+          "Tattered_Robe",
+          "Tattered Robe",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Lazuli_Ring",
+          "Lazuli Ring",
+          "Check mana and resistance needs."
+        ],
+        [
+          "Ruby_Ring",
+          "Ruby Ring",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Torn_Gloves",
+          "Torn Gloves",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Rawhide_Belt",
+          "Rawhide Belt",
+          "Look for life, resistances and useful charm slots."
+        ],
+        [
+          "Straw_Sandals",
+          "Straw Sandals",
+          "Look for movement speed first, then life and resistances."
+        ],
+        [
+          "Greater_Life_Flask",
+          "Greater Life Flask",
+          "Check recovery per use and refill rate."
+        ],
+        null,
+        null,
+        null,
+        [
+          "Greater_Mana_Flask",
+          "Greater Mana Flask",
+          "Keep a current mana flask for long boss fights."
+        ]
+      ]
+    },
+    {
+      "label": "Act 3",
+      "skills": [
+        [
+          "Essence_Drain",
+          "Swift_Affliction_I",
+          "Chain_I"
+        ],
+        [
+          "Contagion",
+          "Unleash",
+          "Magnified_Area_I"
+        ],
+        [
+          "Withering_Presence"
+        ],
+        [
+          "Ember_Fusillade",
+          "Concentrated_Area"
+        ]
+      ],
+      "title": "Improve your casting rhythm",
+      "tip": "Check Spirit before activating Withering Presence. Add mana recovery if you run dry on long fights.",
+      "note": "DeadRabb1t recommends chaos skill levels and spell damage on the weapon and focus. Cast speed makes the combo smoother.",
+      "gear": [
+        [
+          "Withered_Wand",
+          "Withered Wand",
+          "Prioritize chaos damage and damage-over-time or spell level modifiers"
+        ],
+        [
+          "Beaded_Circlet",
+          "Beaded Circlet",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Tonal_Focus",
+          "Tonal Focus",
+          "Compare spell levels and cast speed."
+        ],
+        [
+          "Bloodstone_Amulet",
+          "Bloodstone Amulet",
+          "Check your attributes and life when changing amulets."
+        ],
+        [
+          "Bone_Raiment",
+          "Bone Raiment",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Lazuli_Ring",
+          "Lazuli Ring",
+          "Check mana and resistance needs."
+        ],
+        [
+          "Amethyst_Ring",
+          "Amethyst Ring",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Sombre_Gloves",
+          "Sombre Gloves",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Rawhide_Belt",
+          "Rawhide Belt",
+          "Look for life, resistances and useful charm slots."
+        ],
+        [
+          "Wrapped_Sandals",
+          "Wrapped Sandals",
+          "Look for movement speed first, then life and resistances."
+        ],
+        [
+          "Grand_Life_Flask",
+          "Grand Life Flask",
+          "Check recovery per use and refill rate."
+        ],
+        null,
+        null,
+        null,
+        [
+          "Grand_Mana_Flask",
+          "Grand Mana Flask",
+          "Keep a current mana flask for long boss fights."
+        ]
+      ]
+    },
+    {
+      "label": "Acts 4–6",
+      "skills": [
+        [
+          "Essence_Drain",
+          "Swift_Affliction_I",
+          "Chain_I"
+        ],
+        [
+          "Contagion",
+          "Unleash",
+          "Magnified_Area_I"
+        ],
+        [
+          "Ember_Fusillade",
+          "Concentrated_Area"
+        ],
+        [
+          "Orb_of_Storms",
+          "Overabundance_I"
+        ]
+      ],
+      "title": "Prepare for maps",
+      "tip": "Compare your wand and focus together against a staff. Fix low resistances before the next boss.",
+      "note": "DeadRabb1t treats the listed bases as examples and prioritises useful affixes on each slot.",
+      "gear": [
+        [
+          "Withered_Wand",
+          "Withered Wand",
+          "Prioritize chaos damage and damage-over-time or spell level modifiers"
+        ],
+        [
+          "Feathered_Tiara",
+          "Feathered Tiara",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Tonal_Focus",
+          "Tonal Focus",
+          "Compare spell levels and cast speed."
+        ],
+        [
+          "Bloodstone_Amulet",
+          "Bloodstone Amulet",
+          "Check your attributes and life when changing amulets."
+        ],
+        [
+          "Votive_Raiment",
+          "Votive Raiment",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Lazuli_Ring",
+          "Lazuli Ring",
+          "Check mana and resistance needs."
+        ],
+        [
+          "Amethyst_Ring",
+          "Amethyst Ring",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Stitched_Gloves",
+          "Stitched Gloves",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Rawhide_Belt",
+          "Rawhide Belt",
+          "Look for life, resistances and useful charm slots."
+        ],
+        [
+          "Silk_Slippers",
+          "Silk Slippers",
+          "Look for movement speed first, then life and resistances."
+        ],
+        [
+          "Gargantuan_Life_Flask",
+          "Gargantuan Life Flask",
+          "Check recovery per use and refill rate."
+        ],
+        null,
+        null,
+        null,
+        [
+          "Gargantuan_Mana_Flask",
+          "Gargantuan Mana Flask",
+          "Keep a current mana flask for long boss fights."
+        ]
+      ]
+    },
+    {
+      "label": "Early maps",
+      "skills": [
+        [
+          "Essence_Drain",
+          "Swift_Affliction_I",
+          "Chain_I"
+        ],
+        [
+          "Contagion",
+          "Unleash",
+          "Magnified_Area_I"
+        ],
+        [
+          "Withering_Presence"
+        ],
+        [
+          "Orb_of_Storms",
+          "Overabundance_I"
+        ]
+      ],
+      "title": "Stabilise your defences",
+      "tip": "Run an easy map and check mana use on rares. Increase energy shield without giving up your resistances.",
+      "note": "DeadRabb1t keeps the chaos pair for packs and uses a separate setup for longer encounters.",
+      "gear": [
+        [
+          "Withered_Wand",
+          "Withered Wand",
+          "Prioritize chaos damage and damage-over-time or spell level modifiers"
+        ],
+        [
+          "Feathered_Tiara",
+          "Feathered Tiara",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Tonal_Focus",
+          "Tonal Focus",
+          "Compare spell levels and cast speed."
+        ],
+        [
+          "Bloodstone_Amulet",
+          "Bloodstone Amulet",
+          "Check your attributes and life when changing amulets."
+        ],
+        [
+          "Votive_Raiment",
+          "Votive Raiment",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Lazuli_Ring",
+          "Lazuli Ring",
+          "Check mana and resistance needs."
+        ],
+        [
+          "Amethyst_Ring",
+          "Amethyst Ring",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Stitched_Gloves",
+          "Stitched Gloves",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Rawhide_Belt",
+          "Rawhide Belt",
+          "Look for life, resistances and useful charm slots."
+        ],
+        [
+          "Silk_Slippers",
+          "Silk Slippers",
+          "Look for movement speed first, then life and resistances."
+        ],
+        [
+          "Ultimate_Life_Flask",
+          "Ultimate Life Flask",
+          "Check recovery per use and refill rate."
+        ],
+        null,
+        null,
+        null,
+        [
+          "Ultimate_Mana_Flask",
+          "Ultimate Mana Flask",
+          "Keep a current mana flask for long boss fights."
+        ]
+      ]
+    },
+    {
+      "label": "Endgame",
+      "skills": [
+        [
+          "Essence_Drain",
+          "Swift_Affliction_I",
+          "Chain_I"
+        ],
+        [
+          "Contagion",
+          "Unleash",
+          "Magnified_Area_I"
+        ],
+        [
+          "Withering_Presence"
+        ],
+        [
+          "Demon_Form"
+        ]
+      ],
+      "title": "Check Demon Form sustain",
+      "tip": "Test how long you can sustain the transformation. Check life recovery and the spells available in form.",
+      "note": "DeadRabb1t includes a Demon Form setup for the later stages. Check the source for its recovery requirements.",
+      "gear": [
+        [
+          "Withered_Wand",
+          "Withered Wand",
+          "Prioritize chaos damage and damage-over-time or spell level modifiers"
+        ],
+        [
+          "Feathered_Tiara",
+          "Feathered Tiara",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Tonal_Focus",
+          "Tonal Focus",
+          "Compare spell levels and cast speed."
+        ],
+        [
+          "Bloodstone_Amulet",
+          "Bloodstone Amulet",
+          "Check your attributes and life when changing amulets."
+        ],
+        [
+          "Votive_Raiment",
+          "Votive Raiment",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Lazuli_Ring",
+          "Lazuli Ring",
+          "Check mana and resistance needs."
+        ],
+        [
+          "Amethyst_Ring",
+          "Amethyst Ring",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Stitched_Gloves",
+          "Stitched Gloves",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Rawhide_Belt",
+          "Rawhide Belt",
+          "Look for life, resistances and useful charm slots."
+        ],
+        [
+          "Silk_Slippers",
+          "Silk Slippers",
+          "Look for movement speed first, then life and resistances."
+        ],
+        [
+          "Ultimate_Life_Flask",
+          "Ultimate Life Flask",
+          "Check recovery per use and refill rate."
+        ],
+        null,
+        null,
+        null,
+        [
+          "Ultimate_Mana_Flask",
+          "Ultimate Mana Flask",
+          "Keep a current mana flask for long boss fights."
+        ]
+      ]
+    }
+  ],
+  "animeprincess-spark-comet-stormweaver": [
+    {
+      "label": "Act 1",
+      "skills": [
+        [
+          "Spark",
+          "Unleash",
+          "Controlled_Destruction",
+          "Rapid_Casting_I"
+        ],
+        [
+          "Frost_Bomb",
+          "Rapid_Casting_I"
+        ],
+        [
+          "Flame_Wall"
+        ]
+      ],
+      "title": "Start with projectiles",
+      "tip": "Place Flame Wall across your firing line. Cast Spark through it while moving between packs.",
+      "note": "animeprincess opens with Spark and utility spells before Ember Fusillade and Orb of Storms are available.",
+      "gear": [
+        [
+          "Ashen_Staff",
+          "Ashen Staff",
+          "Spell staff with useful spell damage and skill levels"
+        ],
+        [
+          "Twig_Circlet",
+          "Twig Circlet",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        null,
+        [
+          "Crimson_Amulet",
+          "Crimson Amulet",
+          "Check your attributes and life when changing amulets."
+        ],
+        [
+          "Tattered_Robe",
+          "Tattered Robe",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Lazuli_Ring",
+          "Lazuli Ring",
+          "Check mana and resistance needs."
+        ],
+        [
+          "Lazuli_Ring",
+          "Lazuli Ring",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Torn_Gloves",
+          "Torn Gloves",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Rawhide_Belt",
+          "Rawhide Belt",
+          "Look for life, resistances and useful charm slots."
+        ],
+        [
+          "Straw_Sandals",
+          "Straw Sandals",
+          "Look for movement speed first, then life and resistances."
+        ],
+        [
+          "Lesser_Life_Flask",
+          "Lesser Life Flask",
+          "Check recovery per use and refill rate."
+        ],
+        null,
+        null,
+        null,
+        [
+          "Lesser_Mana_Flask",
+          "Lesser Mana Flask",
+          "Keep a current mana flask for long boss fights."
+        ]
+      ]
+    },
+    {
+      "label": "Act 2",
+      "skills": [
+        [
+          "Ember_Fusillade",
+          "Rapid_Casting_I"
+        ],
+        [
+          "Orb_of_Storms",
+          "Overabundance_I"
+        ],
+        [
+          "Frost_Bomb"
+        ]
+      ],
+      "title": "Combine two elements",
+      "tip": "Place the orb where enemies gather. Fire short bursts of Ember Fusillade and reposition as the bolts release.",
+      "note": "animeprincess favours generic spell levels and cast speed so both spells benefit.",
+      "gear": [
+        [
+          "Voltaic_Staff",
+          "Voltaic Staff",
+          "Spell staff with useful spell damage and skill levels"
+        ],
+        [
+          "Twig_Circlet",
+          "Twig Circlet",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        null,
+        [
+          "Crimson_Amulet",
+          "Crimson Amulet",
+          "Check your attributes and life when changing amulets."
+        ],
+        [
+          "Tattered_Robe",
+          "Tattered Robe",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Lazuli_Ring",
+          "Lazuli Ring",
+          "Check mana and resistance needs."
+        ],
+        [
+          "Ruby_Ring",
+          "Ruby Ring",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Torn_Gloves",
+          "Torn Gloves",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Rawhide_Belt",
+          "Rawhide Belt",
+          "Look for life, resistances and useful charm slots."
+        ],
+        [
+          "Straw_Sandals",
+          "Straw Sandals",
+          "Look for movement speed first, then life and resistances."
+        ],
+        [
+          "Greater_Life_Flask",
+          "Greater Life Flask",
+          "Check recovery per use and refill rate."
+        ],
+        null,
+        null,
+        null,
+        [
+          "Greater_Mana_Flask",
+          "Greater Mana Flask",
+          "Keep a current mana flask for long boss fights."
+        ]
+      ]
+    },
+    {
+      "label": "Act 3",
+      "skills": [
+        [
+          "Ember_Fusillade",
+          "Rapid_Casting_I"
+        ],
+        [
+          "Orb_of_Storms",
+          "Overabundance_I"
+        ],
+        [
+          "Flame_Wall"
+        ]
+      ],
+      "title": "Improve your staff",
+      "tip": "Compare cast speed and mana use on a boss. Check both skills before accepting a fire-only upgrade.",
+      "note": "animeprincess recommends scaling both halves of the rotation with generic spell damage.",
+      "gear": [
+        [
+          "Chiming_Staff",
+          "Chiming Staff",
+          "Spell staff with useful spell damage and skill levels"
+        ],
+        [
+          "Beaded_Circlet",
+          "Beaded Circlet",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        null,
+        [
+          "Crimson_Amulet",
+          "Crimson Amulet",
+          "Check your attributes and life when changing amulets."
+        ],
+        [
+          "Bone_Raiment",
+          "Bone Raiment",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Lazuli_Ring",
+          "Lazuli Ring",
+          "Check mana and resistance needs."
+        ],
+        [
+          "Ruby_Ring",
+          "Ruby Ring",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Sombre_Gloves",
+          "Sombre Gloves",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Rawhide_Belt",
+          "Rawhide Belt",
+          "Look for life, resistances and useful charm slots."
+        ],
+        [
+          "Wrapped_Sandals",
+          "Wrapped Sandals",
+          "Look for movement speed first, then life and resistances."
+        ],
+        [
+          "Grand_Life_Flask",
+          "Grand Life Flask",
+          "Check recovery per use and refill rate."
+        ],
+        null,
+        null,
+        null,
+        [
+          "Grand_Mana_Flask",
+          "Grand Mana Flask",
+          "Keep a current mana flask for long boss fights."
+        ]
+      ]
+    },
+    {
+      "label": "Acts 4–6",
+      "skills": [
+        [
+          "Ember_Fusillade",
+          "Rapid_Casting_I"
+        ],
+        [
+          "Orb_of_Storms",
+          "Overabundance_I"
+        ],
+        [
+          "Mana_Tempest"
+        ],
+        [
+          "Frost_Bomb"
+        ]
+      ],
+      "title": "Keep the campaign setup",
+      "tip": "Use short damage windows against bosses. Save a lightning staff for the Spark transition.",
+      "note": "animeprincess plays through the campaign without requiring a unique item for the switch.",
+      "gear": [
+        [
+          "Chiming_Staff",
+          "Chiming Staff",
+          "Spell staff with useful spell damage and skill levels"
+        ],
+        [
+          "Feathered_Tiara",
+          "Feathered Tiara",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        null,
+        [
+          "Bloodstone_Amulet",
+          "Bloodstone Amulet",
+          "Check your attributes and life when changing amulets."
+        ],
+        [
+          "Votive_Raiment",
+          "Votive Raiment",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Lazuli_Ring",
+          "Lazuli Ring",
+          "Check mana and resistance needs."
+        ],
+        [
+          "Amethyst_Ring",
+          "Amethyst Ring",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Stitched_Gloves",
+          "Stitched Gloves",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Rawhide_Belt",
+          "Rawhide Belt",
+          "Look for life, resistances and useful charm slots."
+        ],
+        [
+          "Silk_Slippers",
+          "Silk Slippers",
+          "Look for movement speed first, then life and resistances."
+        ],
+        [
+          "Gargantuan_Life_Flask",
+          "Gargantuan Life Flask",
+          "Check recovery per use and refill rate."
+        ],
+        null,
+        null,
+        null,
+        [
+          "Gargantuan_Mana_Flask",
+          "Gargantuan Mana Flask",
+          "Keep a current mana flask for long boss fights."
+        ]
+      ]
+    },
+    {
+      "label": "Spark",
+      "skills": [
+        [
+          "Spark",
+          "Unleash",
+          "Controlled_Destruction",
+          "Rapid_Casting_I"
+        ],
+        [
+          "Orb_of_Storms",
+          "Overabundance_I"
+        ],
+        [
+          "Mana_Tempest"
+        ]
+      ],
+      "title": "Change to Spark",
+      "tip": "Test clear speed and mana recovery together. Use the campaign setup until Spark feels consistent.",
+      "note": "animeprincess moves to Spark first and adds the Comet trigger after further investment.",
+      "gear": [
+        [
+          "Roaring_Staff",
+          "Roaring Staff",
+          "Spell staff with useful spell damage and skill levels"
+        ],
+        [
+          "Feathered_Tiara",
+          "Feathered Tiara",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        null,
+        [
+          "Bloodstone_Amulet",
+          "Bloodstone Amulet",
+          "Check your attributes and life when changing amulets."
+        ],
+        [
+          "Votive_Raiment",
+          "Votive Raiment",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Lazuli_Ring",
+          "Lazuli Ring",
+          "Check mana and resistance needs."
+        ],
+        [
+          "Amethyst_Ring",
+          "Amethyst Ring",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Stitched_Gloves",
+          "Stitched Gloves",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Rawhide_Belt",
+          "Rawhide Belt",
+          "Look for life, resistances and useful charm slots."
+        ],
+        [
+          "Silk_Slippers",
+          "Silk Slippers",
+          "Look for movement speed first, then life and resistances."
+        ],
+        [
+          "Ultimate_Life_Flask",
+          "Ultimate Life Flask",
+          "Check recovery per use and refill rate."
+        ],
+        null,
+        null,
+        null,
+        [
+          "Ultimate_Mana_Flask",
+          "Ultimate Mana Flask",
+          "Keep a current mana flask for long boss fights."
+        ]
+      ]
+    },
+    {
+      "label": "Comet",
+      "skills": [
+        [
+          "Spark",
+          "Unleash",
+          "Controlled_Destruction",
+          "Rapid_Casting_I"
+        ],
+        [
+          "Cast_on_Elemental_Ailment",
+          "Comet"
+        ],
+        [
+          "Mana_Tempest"
+        ],
+        [
+          "Orb_of_Storms"
+        ]
+      ],
+      "title": "Trigger Comet",
+      "tip": "Socket Comet inside the trigger. Check Spirit and watch energy gain against a durable target.",
+      "note": "animeprincess combines Call of the Brotherhood with Stormweaver and extra fire damage to sustain multiple ailments.",
+      "gear": [
+        [
+          "Roaring_Staff",
+          "Roaring Staff",
+          "Spell staff with useful spell damage and skill levels"
+        ],
+        [
+          "Feathered_Tiara",
+          "Feathered Tiara",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        null,
+        [
+          "Bloodstone_Amulet",
+          "Bloodstone Amulet",
+          "Check your attributes and life when changing amulets."
+        ],
+        [
+          "Votive_Raiment",
+          "Votive Raiment",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Call_of_the_Brotherhood",
+          "Call of the Brotherhood",
+          "Convert lightning damage to cold for the ailment setup."
+        ],
+        [
+          "Amethyst_Ring",
+          "Amethyst Ring",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Stitched_Gloves",
+          "Stitched Gloves",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Rawhide_Belt",
+          "Rawhide Belt",
+          "Look for life, resistances and useful charm slots."
+        ],
+        [
+          "Silk_Slippers",
+          "Silk Slippers",
+          "Look for movement speed first, then life and resistances."
+        ],
+        [
+          "Ultimate_Life_Flask",
+          "Ultimate Life Flask",
+          "Check recovery per use and refill rate."
+        ],
+        null,
+        null,
+        null,
+        [
+          "Ultimate_Mana_Flask",
+          "Ultimate Mana Flask",
+          "Keep a current mana flask for long boss fights."
+        ]
+      ]
+    }
+  ],
+  "screamheart-shadow-daggers": [
+    {
+      "label": "Lv. 1–10",
+      "skills": [
+        [
+          "Viper_Strike",
+          "Magnified_Area_I"
+        ],
+        [
+          "Ethereal_Knives",
+          "Brutality_I"
+        ],
+        [
+          "Shroud"
+        ]
+      ],
+      "title": "Open from stealth",
+      "tip": "Start with Shroud, then close the gap with Viper Strike. Use Ethereal Knives once unlocked.",
+      "note": "Screamheart keeps Shroud at its first level early to save mana.",
+      "gear": [
+        [
+          "Glass_Shank",
+          "Glass Shank",
+          "Look for flat physical damage on rings, weapons, and gloves"
+        ],
+        [
+          "Shabby_Hood",
+          "Shabby Hood",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Glass_Shank",
+          "Glass Shank",
+          "Look for physical damage and attack speed."
+        ],
+        [
+          "Crimson_Amulet",
+          "Crimson Amulet",
+          "Check your attributes and life when changing amulets."
+        ],
+        [
+          "Leather_Vest",
+          "Leather Vest",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Iron_Ring",
+          "Iron Ring",
+          "Look for added damage to attacks."
+        ],
+        [
+          "Iron_Ring",
+          "Iron Ring",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Suede_Bracers",
+          "Suede Bracers",
+          "Compare added damage to attacks and attack speed."
+        ],
+        [
+          "Rawhide_Belt",
+          "Rawhide Belt",
+          "Look for life, resistances and useful charm slots."
+        ],
+        [
+          "Rawhide_Boots",
+          "Rawhide Boots",
+          "Look for movement speed first, then life and resistances."
+        ],
+        [
+          "Lesser_Life_Flask",
+          "Lesser Life Flask",
+          "Check recovery per use and refill rate."
+        ],
+        null,
+        null,
+        null,
+        [
+          "Lesser_Mana_Flask",
+          "Lesser Mana Flask",
+          "Keep a current mana flask for long boss fights."
+        ]
+      ]
+    },
+    {
+      "label": "Lv. 11–21",
+      "skills": [
+        [
+          "Viper_Strike",
+          "Magnified_Area_I",
+          "Brutality_I"
+        ],
+        [
+          "Ethereal_Knives",
+          "Brutality_I"
+        ],
+        [
+          "Contagion",
+          "Magnified_Area_I"
+        ],
+        [
+          "Shroud"
+        ]
+      ],
+      "title": "Set up Impale",
+      "tip": "Throw knives at tougher enemies before striking. Compare physical damage on both weapons.",
+      "note": "Screamheart uses Contagion for packs and Ethereal Knives to prepare burst damage.",
+      "gear": [
+        [
+          "Simple_Dagger",
+          "Simple Dagger",
+          "Look for flat physical damage on rings, weapons, and gloves"
+        ],
+        [
+          "Shabby_Hood",
+          "Shabby Hood",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Simple_Dagger",
+          "Simple Dagger",
+          "Look for physical damage and attack speed."
+        ],
+        [
+          "Crimson_Amulet",
+          "Crimson Amulet",
+          "Check your attributes and life when changing amulets."
+        ],
+        [
+          "Leather_Vest",
+          "Leather Vest",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Iron_Ring",
+          "Iron Ring",
+          "Look for added damage to attacks."
+        ],
+        [
+          "Iron_Ring",
+          "Iron Ring",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Suede_Bracers",
+          "Suede Bracers",
+          "Compare added damage to attacks and attack speed."
+        ],
+        [
+          "Rawhide_Belt",
+          "Rawhide Belt",
+          "Look for life, resistances and useful charm slots."
+        ],
+        [
+          "Rawhide_Boots",
+          "Rawhide Boots",
+          "Look for movement speed first, then life and resistances."
+        ],
+        [
+          "Greater_Life_Flask",
+          "Greater Life Flask",
+          "Check recovery per use and refill rate."
+        ],
+        null,
+        null,
+        null,
+        [
+          "Greater_Mana_Flask",
+          "Greater Mana Flask",
+          "Keep a current mana flask for long boss fights."
+        ]
+      ]
+    },
+    {
+      "label": "Lv. 22–32",
+      "skills": [
+        [
+          "Whirling_Blades",
+          "Brutality_I"
+        ],
+        [
+          "Viper_Strike",
+          "Magnified_Area_I"
+        ],
+        [
+          "Shroud"
+        ]
+      ],
+      "title": "Switch to Whirling Blades",
+      "tip": "Enter stealth and spin through the pack. Finish a surviving enemy with Viper Strike to reset Shroud.",
+      "note": "Screamheart introduces Whirling Blades at level 22 and keeps Viper Strike for priority targets.",
+      "gear": [
+        [
+          "Moon_Dagger",
+          "Moon Dagger",
+          "Look for flat physical damage on rings, weapons, and gloves"
+        ],
+        [
+          "Lace_Hood",
+          "Lace Hood",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Moon_Dagger",
+          "Moon Dagger",
+          "Look for physical damage and attack speed."
+        ],
+        [
+          "Crimson_Amulet",
+          "Crimson Amulet",
+          "Check your attributes and life when changing amulets."
+        ],
+        [
+          "Shrouded_Vest",
+          "Shrouded Vest",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Lazuli_Ring",
+          "Lazuli Ring",
+          "Look for added damage to attacks."
+        ],
+        [
+          "Ruby_Ring",
+          "Ruby Ring",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Firm_Bracers",
+          "Firm Bracers",
+          "Compare added damage to attacks and attack speed."
+        ],
+        [
+          "Rawhide_Belt",
+          "Rawhide Belt",
+          "Look for life, resistances and useful charm slots."
+        ],
+        [
+          "Laced_Boots",
+          "Laced Boots",
+          "Look for movement speed first, then life and resistances."
+        ],
+        [
+          "Grand_Life_Flask",
+          "Grand Life Flask",
+          "Check recovery per use and refill rate."
+        ],
+        null,
+        null,
+        null,
+        [
+          "Grand_Mana_Flask",
+          "Grand Mana Flask",
+          "Keep a current mana flask for long boss fights."
+        ]
+      ]
+    },
+    {
+      "label": "Lv. 33–40",
+      "skills": [
+        [
+          "Whirling_Blades",
+          "Brutality_I"
+        ],
+        [
+          "Viper_Strike",
+          "Magnified_Area_I"
+        ],
+        [
+          "Shroud"
+        ],
+        [
+          "Jagged_Edge"
+        ]
+      ],
+      "title": "Improve physical damage",
+      "tip": "Compare flat damage on gloves and rings. Check Jagged Edge reservation before enabling it.",
+      "note": "Screamheart stacks Impales before extracting them with a follow-up attack.",
+      "gear": [
+        [
+          "Obsidian_Dagger",
+          "Obsidian Dagger",
+          "Look for flat physical damage on rings, weapons, and gloves"
+        ],
+        [
+          "Lace_Hood",
+          "Lace Hood",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Obsidian_Dagger",
+          "Obsidian Dagger",
+          "Look for physical damage and attack speed."
+        ],
+        [
+          "Bloodstone_Amulet",
+          "Bloodstone Amulet",
+          "Check your attributes and life when changing amulets."
+        ],
+        [
+          "Shrouded_Vest",
+          "Shrouded Vest",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Lazuli_Ring",
+          "Lazuli Ring",
+          "Look for added damage to attacks."
+        ],
+        [
+          "Amethyst_Ring",
+          "Amethyst Ring",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Firm_Bracers",
+          "Firm Bracers",
+          "Compare added damage to attacks and attack speed."
+        ],
+        [
+          "Rawhide_Belt",
+          "Rawhide Belt",
+          "Look for life, resistances and useful charm slots."
+        ],
+        [
+          "Laced_Boots",
+          "Laced Boots",
+          "Look for movement speed first, then life and resistances."
+        ],
+        [
+          "Colossal_Life_Flask",
+          "Colossal Life Flask",
+          "Check recovery per use and refill rate."
+        ],
+        null,
+        null,
+        null,
+        [
+          "Colossal_Mana_Flask",
+          "Colossal Mana Flask",
+          "Keep a current mana flask for long boss fights."
+        ]
+      ]
+    },
+    {
+      "label": "Lv. 41+",
+      "skills": [
+        [
+          "Whirling_Blades",
+          "Brutality_I"
+        ],
+        [
+          "Viper_Strike",
+          "Magnified_Area_I"
+        ],
+        [
+          "Shroud"
+        ],
+        [
+          "Ethereal_Knives",
+          "Brutality_I"
+        ]
+      ],
+      "title": "Practice the boss combo",
+      "tip": "Use knives when closing the gap is unsafe. Wait for an opening before dashing back in.",
+      "note": "Screamheart uses Shroud between the Impale setup and the finishing strike.",
+      "gear": [
+        [
+          "Mail_Breaker",
+          "Mail Breaker",
+          "Look for flat physical damage on rings, weapons, and gloves"
+        ],
+        [
+          "Hunter_Hood",
+          "Hunter Hood",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Obsidian_Dagger",
+          "Obsidian Dagger",
+          "Look for physical damage and attack speed."
+        ],
+        [
+          "Bloodstone_Amulet",
+          "Bloodstone Amulet",
+          "Check your attributes and life when changing amulets."
+        ],
+        [
+          "Scouts_Vest",
+          "Scouts Vest",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Lazuli_Ring",
+          "Lazuli Ring",
+          "Look for added damage to attacks."
+        ],
+        [
+          "Amethyst_Ring",
+          "Amethyst Ring",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Sectioned_Bracers",
+          "Sectioned Bracers",
+          "Compare added damage to attacks and attack speed."
+        ],
+        [
+          "Rawhide_Belt",
+          "Rawhide Belt",
+          "Look for life, resistances and useful charm slots."
+        ],
+        [
+          "Studded_Boots",
+          "Studded Boots",
+          "Look for movement speed first, then life and resistances."
+        ],
+        [
+          "Gargantuan_Life_Flask",
+          "Gargantuan Life Flask",
+          "Check recovery per use and refill rate."
+        ],
+        null,
+        null,
+        null,
+        [
+          "Gargantuan_Mana_Flask",
+          "Gargantuan Mana Flask",
+          "Keep a current mana flask for long boss fights."
+        ]
+      ]
+    },
+    {
+      "label": "Maps",
+      "skills": [
+        [
+          "Whirling_Blades",
+          "Brutality_I"
+        ],
+        [
+          "Viper_Strike",
+          "Magnified_Area_I"
+        ],
+        [
+          "Shroud"
+        ],
+        [
+          "Jagged_Edge"
+        ]
+      ],
+      "title": "Cover resistance gaps",
+      "tip": "Check both dagger rolls after a swap. Fill missing resistances on your belt, boots and helmet.",
+      "note": "Screamheart keeps attack damage on weapons and uses defensive suffixes to cap resistances.",
+      "gear": [
+        [
+          "Phantom_Kris",
+          "Phantom Kris",
+          "Look for flat physical damage on rings, weapons, and gloves"
+        ],
+        [
+          "Hunter_Hood",
+          "Hunter Hood",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Mail_Breaker",
+          "Mail Breaker",
+          "Look for physical damage and attack speed."
+        ],
+        [
+          "Bloodstone_Amulet",
+          "Bloodstone Amulet",
+          "Check your attributes and life when changing amulets."
+        ],
+        [
+          "Scouts_Vest",
+          "Scouts Vest",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Lazuli_Ring",
+          "Lazuli Ring",
+          "Look for added damage to attacks."
+        ],
+        [
+          "Amethyst_Ring",
+          "Amethyst Ring",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Sectioned_Bracers",
+          "Sectioned Bracers",
+          "Compare added damage to attacks and attack speed."
+        ],
+        [
+          "Rawhide_Belt",
+          "Rawhide Belt",
+          "Look for life, resistances and useful charm slots."
+        ],
+        [
+          "Studded_Boots",
+          "Studded Boots",
+          "Look for movement speed first, then life and resistances."
+        ],
+        [
+          "Ultimate_Life_Flask",
+          "Ultimate Life Flask",
+          "Check recovery per use and refill rate."
+        ],
+        null,
+        null,
+        null,
+        [
+          "Ultimate_Mana_Flask",
+          "Ultimate Mana Flask",
+          "Keep a current mana flask for long boss fights."
+        ]
+      ]
+    }
+  ],
+  "fubgun-shadow-leveling": [
+    {
+      "label": "Lv. 1–5",
+      "skills": [
+        [
+          "Shrapnel_Trap"
+        ],
+        [
+          "Viper_Strike",
+          "Brutality_I"
+        ],
+        [
+          "Ethereal_Knives"
+        ],
+        [
+          "Freezing_Trap",
+          "Ice_Bite_I"
+        ],
+        [
+          "Shroud"
+        ]
+      ],
+      "title": "Start from stealth",
+      "tip": "Use Shroud, throw Ethereal Knives and follow with Freezing Trap once available. Use your dagger for Viper Strike.",
+      "note": "Fubgun looks for a Clay Trap before the Rust King fight. Concussive Trap comes after that encounter.",
+      "gear": [
+        [
+          "Basket_Trap",
+          "Basket Trap",
+          "Compare attack damage and the level of the granted Shrapnel Trap skill."
+        ],
+        [
+          "Shabby_Hood",
+          "Shabby Hood",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        null,
+        [
+          "Crimson_Amulet",
+          "Crimson Amulet",
+          "Check your attributes and life when changing amulets."
+        ],
+        [
+          "Leather_Vest",
+          "Leather Vest",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Iron_Ring",
+          "Iron Ring",
+          "Look for added damage to attacks."
+        ],
+        [
+          "Iron_Ring",
+          "Iron Ring",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Suede_Bracers",
+          "Suede Bracers",
+          "Compare added damage to attacks and attack speed."
+        ],
+        [
+          "Rawhide_Belt",
+          "Rawhide Belt",
+          "Look for life, resistances and useful charm slots."
+        ],
+        [
+          "Rawhide_Boots",
+          "Rawhide Boots",
+          "Look for movement speed first, then life and resistances."
+        ],
+        [
+          "Lesser_Life_Flask",
+          "Lesser Life Flask",
+          "Check recovery per use and refill rate."
+        ],
+        null,
+        null,
+        null,
+        [
+          "Lesser_Mana_Flask",
+          "Lesser Mana Flask",
+          "Keep a current mana flask for long boss fights."
+        ]
+      ]
+    },
+    {
+      "label": "Lv. 6–14",
+      "skills": [
+        [
+          "Concussive_Trap",
+          "Elemental_Armament_I"
+        ],
+        [
+          "Freezing_Trap",
+          "Ice_Bite_I"
+        ],
+        [
+          "Shroud"
+        ],
+        [
+          "Ethereal_Knives"
+        ]
+      ],
+      "title": "Add Concussive Trap",
+      "tip": "Lead packs onto traps and use Shroud after kills. Check the vendor for a Clamping Trap at level 11.",
+      "note": "Fubgun saves crafting resources for the level 16 base and checks gloves for added attack damage.",
+      "gear": [
+        [
+          "Clay_Trap",
+          "Clay Trap",
+          "Compare attack damage and the level of the granted Shrapnel Trap skill."
+        ],
+        [
+          "Shabby_Hood",
+          "Shabby Hood",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        null,
+        [
+          "Crimson_Amulet",
+          "Crimson Amulet",
+          "Check your attributes and life when changing amulets."
+        ],
+        [
+          "Leather_Vest",
+          "Leather Vest",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Iron_Ring",
+          "Iron Ring",
+          "Look for added damage to attacks."
+        ],
+        [
+          "Iron_Ring",
+          "Iron Ring",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Suede_Bracers",
+          "Suede Bracers",
+          "Compare added damage to attacks and attack speed."
+        ],
+        [
+          "Rawhide_Belt",
+          "Rawhide Belt",
+          "Look for life, resistances and useful charm slots."
+        ],
+        [
+          "Rawhide_Boots",
+          "Rawhide Boots",
+          "Look for movement speed first, then life and resistances."
+        ],
+        [
+          "Medium_Life_Flask",
+          "Medium Life Flask",
+          "Check recovery per use and refill rate."
+        ],
+        null,
+        null,
+        null,
+        [
+          "Medium_Mana_Flask",
+          "Medium Mana Flask",
+          "Keep a current mana flask for long boss fights."
+        ]
+      ]
+    },
+    {
+      "label": "Lv. 15–30",
+      "skills": [
+        [
+          "Concussive_Trap",
+          "Elemental_Armament_I"
+        ],
+        [
+          "Freezing_Trap",
+          "Ice_Bite_I"
+        ],
+        [
+          "Shroud"
+        ],
+        [
+          "Frost_Bomb"
+        ]
+      ],
+      "title": "Craft a better trap",
+      "tip": "Compare an Urn Trap from level 16. Check socket space and the damage roll before investing.",
+      "note": "Fubgun targets a two-socket Urn Trap for this part of the campaign.",
+      "gear": [
+        [
+          "Urn_Trap",
+          "Urn Trap",
+          "Compare attack damage and the level of the granted Shrapnel Trap skill."
+        ],
+        [
+          "Lace_Hood",
+          "Lace Hood",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        null,
+        [
+          "Crimson_Amulet",
+          "Crimson Amulet",
+          "Check your attributes and life when changing amulets."
+        ],
+        [
+          "Shrouded_Vest",
+          "Shrouded Vest",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Lazuli_Ring",
+          "Lazuli Ring",
+          "Look for added damage to attacks."
+        ],
+        [
+          "Ruby_Ring",
+          "Ruby Ring",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Firm_Bracers",
+          "Firm Bracers",
+          "Compare added damage to attacks and attack speed."
+        ],
+        [
+          "Rawhide_Belt",
+          "Rawhide Belt",
+          "Look for life, resistances and useful charm slots."
+        ],
+        [
+          "Laced_Boots",
+          "Laced Boots",
+          "Look for movement speed first, then life and resistances."
+        ],
+        [
+          "Grand_Life_Flask",
+          "Grand Life Flask",
+          "Check recovery per use and refill rate."
+        ],
+        null,
+        null,
+        null,
+        [
+          "Grand_Mana_Flask",
+          "Grand Mana Flask",
+          "Keep a current mana flask for long boss fights."
+        ]
+      ]
+    },
+    {
+      "label": "Lv. 31–51",
+      "skills": [
+        [
+          "Concussive_Trap",
+          "Elemental_Armament_I"
+        ],
+        [
+          "Freezing_Trap",
+          "Ice_Bite_I"
+        ],
+        [
+          "Shroud"
+        ],
+        [
+          "Shrapnel_Trap"
+        ]
+      ],
+      "title": "Stay ahead of the pack",
+      "tip": "Throw traps in front of moving enemies. Compare the new base against your crafted Urn Trap.",
+      "note": "Fubgun checks movement speed on boots and added damage on gloves throughout the campaign.",
+      "gear": [
+        [
+          "Bladed_Trap",
+          "Bladed Trap",
+          "Compare attack damage and the level of the granted Shrapnel Trap skill."
+        ],
+        [
+          "Hunter_Hood",
+          "Hunter Hood",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        null,
+        [
+          "Bloodstone_Amulet",
+          "Bloodstone Amulet",
+          "Check your attributes and life when changing amulets."
+        ],
+        [
+          "Scouts_Vest",
+          "Scouts Vest",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Lazuli_Ring",
+          "Lazuli Ring",
+          "Look for added damage to attacks."
+        ],
+        [
+          "Amethyst_Ring",
+          "Amethyst Ring",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Sectioned_Bracers",
+          "Sectioned Bracers",
+          "Compare added damage to attacks and attack speed."
+        ],
+        [
+          "Rawhide_Belt",
+          "Rawhide Belt",
+          "Look for life, resistances and useful charm slots."
+        ],
+        [
+          "Studded_Boots",
+          "Studded Boots",
+          "Look for movement speed first, then life and resistances."
+        ],
+        [
+          "Colossal_Life_Flask",
+          "Colossal Life Flask",
+          "Check recovery per use and refill rate."
+        ],
+        null,
+        null,
+        null,
+        [
+          "Colossal_Mana_Flask",
+          "Colossal Mana Flask",
+          "Keep a current mana flask for long boss fights."
+        ]
+      ]
+    },
+    {
+      "label": "Lv. 52+",
+      "skills": [
+        [
+          "Concussive_Trap",
+          "Elemental_Armament_I"
+        ],
+        [
+          "Freezing_Trap",
+          "Ice_Bite_I"
+        ],
+        [
+          "Shroud"
+        ],
+        [
+          "Frost_Bomb"
+        ]
+      ],
+      "title": "Finish the campaign",
+      "tip": "Check your last flask upgrades and leave the next gear purchase for your chosen mapping build.",
+      "note": "Fubgun ends this leveling route after the campaign and recommends moving to a dedicated endgame setup.",
+      "gear": [
+        [
+          "Spike_Trap",
+          "Spike Trap",
+          "Compare attack damage and the level of the granted Shrapnel Trap skill."
+        ],
+        [
+          "Hunter_Hood",
+          "Hunter Hood",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        null,
+        [
+          "Bloodstone_Amulet",
+          "Bloodstone Amulet",
+          "Check your attributes and life when changing amulets."
+        ],
+        [
+          "Scouts_Vest",
+          "Scouts Vest",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Lazuli_Ring",
+          "Lazuli Ring",
+          "Look for added damage to attacks."
+        ],
+        [
+          "Amethyst_Ring",
+          "Amethyst Ring",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Sectioned_Bracers",
+          "Sectioned Bracers",
+          "Compare added damage to attacks and attack speed."
+        ],
+        [
+          "Rawhide_Belt",
+          "Rawhide Belt",
+          "Look for life, resistances and useful charm slots."
+        ],
+        [
+          "Studded_Boots",
+          "Studded Boots",
+          "Look for movement speed first, then life and resistances."
+        ],
+        [
+          "Gargantuan_Life_Flask",
+          "Gargantuan Life Flask",
+          "Check recovery per use and refill rate."
+        ],
+        null,
+        null,
+        null,
+        [
+          "Gargantuan_Mana_Flask",
+          "Gargantuan Mana Flask",
+          "Keep a current mana flask for long boss fights."
+        ]
+      ]
+    }
+  ],
+  "fgkorbyn-eviscerate-duelist": [
+    {
+      "label": "Act 1",
+      "skills": [
+        [
+          "Charged_Slash",
+          "Elemental_Armament_I",
+          "Lightning_Attunement"
+        ],
+        [
+          "Bloodied_Blade",
+          "Rage_I",
+          "Rapid_Attacks_I"
+        ]
+      ],
+      "title": "Enter Ready Stance",
+      "tip": "Hold Bloodied Blade into Ready Stance. Use Charged Slash for a wider hit.",
+      "note": "FGKorbyn uses Bloodied Blade to build Rage and set up the next attack.",
+      "gear": [
+        [
+          "Corroded_Longsword",
+          "Corroded Longsword",
+          "Prioritize a high-DPS sword with physical damage, melee skill levels, or attack speed"
+        ],
+        [
+          "Rusted_Greathelm",
+          "Rusted Greathelm",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        null,
+        [
+          "Crimson_Amulet",
+          "Crimson Amulet",
+          "Check your attributes and life when changing amulets."
+        ],
+        [
+          "Rusted_Cuirass",
+          "Rusted Cuirass",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Iron_Ring",
+          "Iron Ring",
+          "Look for added damage to attacks."
+        ],
+        [
+          "Iron_Ring",
+          "Iron Ring",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Stocky_Mitts",
+          "Stocky Mitts",
+          "Compare added damage to attacks and attack speed."
+        ],
+        [
+          "Rawhide_Belt",
+          "Rawhide Belt",
+          "Look for life, resistances and useful charm slots."
+        ],
+        [
+          "Rough_Greaves",
+          "Rough Greaves",
+          "Look for movement speed first, then life and resistances."
+        ],
+        [
+          "Lesser_Life_Flask",
+          "Lesser Life Flask",
+          "Check recovery per use and refill rate."
+        ],
+        null,
+        null,
+        null,
+        [
+          "Lesser_Mana_Flask",
+          "Lesser Mana Flask",
+          "Keep a current mana flask for long boss fights."
+        ]
+      ]
+    },
+    {
+      "label": "Act 2",
+      "skills": [
+        [
+          "Charged_Slash",
+          "Elemental_Armament_I",
+          "Lightning_Attunement"
+        ],
+        [
+          "Bloodied_Blade",
+          "Rage_I",
+          "Rapid_Attacks_I"
+        ],
+        [
+          "Intimidate"
+        ]
+      ],
+      "title": "Open with Intimidate",
+      "tip": "Compare physical damage and attack speed at the vendor. Upgrade movement speed as you progress.",
+      "note": "FGKorbyn uses Intimidate before Charged Slash to increase its damage and coverage.",
+      "gear": [
+        [
+          "Vampiric_Longsword",
+          "Vampiric Longsword",
+          "Prioritize a high-DPS sword with physical damage, melee skill levels, or attack speed"
+        ],
+        [
+          "Rusted_Greathelm",
+          "Rusted Greathelm",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        null,
+        [
+          "Crimson_Amulet",
+          "Crimson Amulet",
+          "Check your attributes and life when changing amulets."
+        ],
+        [
+          "Rusted_Cuirass",
+          "Rusted Cuirass",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Lazuli_Ring",
+          "Lazuli Ring",
+          "Look for added damage to attacks."
+        ],
+        [
+          "Ruby_Ring",
+          "Ruby Ring",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Stocky_Mitts",
+          "Stocky Mitts",
+          "Compare added damage to attacks and attack speed."
+        ],
+        [
+          "Rawhide_Belt",
+          "Rawhide Belt",
+          "Look for life, resistances and useful charm slots."
+        ],
+        [
+          "Rough_Greaves",
+          "Rough Greaves",
+          "Look for movement speed first, then life and resistances."
+        ],
+        [
+          "Greater_Life_Flask",
+          "Greater Life Flask",
+          "Check recovery per use and refill rate."
+        ],
+        null,
+        null,
+        null,
+        [
+          "Greater_Mana_Flask",
+          "Greater Mana Flask",
+          "Keep a current mana flask for long boss fights."
+        ]
+      ]
+    },
+    {
+      "label": "Act 3",
+      "skills": [
+        [
+          "Charged_Slash",
+          "Elemental_Armament_I",
+          "Lightning_Attunement"
+        ],
+        [
+          "Bloodied_Blade",
+          "Rage_I",
+          "Rapid_Attacks_I"
+        ],
+        [
+          "Intimidate"
+        ]
+      ],
+      "title": "Build your sword set",
+      "tip": "Check attributes and start collecting Greentusk for the charge setup. Keep using Charged Slash for now.",
+      "note": "FGKorbyn prioritises a strong physical weapon and melee skill levels.",
+      "gear": [
+        [
+          "Ritual_Sword",
+          "Ritual Sword",
+          "Prioritize a high-DPS sword with physical damage, melee skill levels, or attack speed"
+        ],
+        [
+          "Wrapped_Greathelm",
+          "Wrapped Greathelm",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        null,
+        [
+          "Crimson_Amulet",
+          "Crimson Amulet",
+          "Check your attributes and life when changing amulets."
+        ],
+        [
+          "Iron_Cuirass",
+          "Iron Cuirass",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Lazuli_Ring",
+          "Lazuli Ring",
+          "Look for added damage to attacks."
+        ],
+        [
+          "Ruby_Ring",
+          "Ruby Ring",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Tempered_Mitts",
+          "Tempered Mitts",
+          "Compare added damage to attacks and attack speed."
+        ],
+        [
+          "Rawhide_Belt",
+          "Rawhide Belt",
+          "Look for life, resistances and useful charm slots."
+        ],
+        [
+          "Iron_Greaves",
+          "Iron Greaves",
+          "Look for movement speed first, then life and resistances."
+        ],
+        [
+          "Grand_Life_Flask",
+          "Grand Life Flask",
+          "Check recovery per use and refill rate."
+        ],
+        null,
+        null,
+        null,
+        [
+          "Grand_Mana_Flask",
+          "Grand Mana Flask",
+          "Keep a current mana flask for long boss fights."
+        ]
+      ]
+    },
+    {
+      "label": "Acts 4–6",
+      "skills": [
+        [
+          "Charged_Slash",
+          "Elemental_Armament_I",
+          "Lightning_Attunement"
+        ],
+        [
+          "Bloodied_Blade",
+          "Rage_I",
+          "Rapid_Attacks_I"
+        ],
+        [
+          "Engage"
+        ]
+      ],
+      "title": "Test Frenzy generation",
+      "tip": "Use Engage with Greentusk. Wait for reliable Frenzy Charges before changing the main attack.",
+      "note": "FGKorbyn relies on Greentusk for the Eviscerate loop.",
+      "pair": true,
+      "gear": [
+        [
+          "Ritual_Sword",
+          "Ritual Sword",
+          "Prioritize a high-DPS sword with physical damage, melee skill levels, or attack speed"
+        ],
+        [
+          "Spired_Greathelm",
+          "Spired Greathelm",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        null,
+        [
+          "Bloodstone_Amulet",
+          "Bloodstone Amulet",
+          "Check your attributes and life when changing amulets."
+        ],
+        [
+          "Full_Plate",
+          "Full Plate",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Lazuli_Ring",
+          "Lazuli Ring",
+          "Look for added damage to attacks."
+        ],
+        [
+          "Amethyst_Ring",
+          "Amethyst Ring",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Bolstered_Mitts",
+          "Bolstered Mitts",
+          "Compare added damage to attacks and attack speed."
+        ],
+        [
+          "Rawhide_Belt",
+          "Rawhide Belt",
+          "Look for life, resistances and useful charm slots."
+        ],
+        [
+          "Iron_Greaves",
+          "Iron Greaves",
+          "Look for movement speed first, then life and resistances."
+        ],
+        [
+          "Gargantuan_Life_Flask",
+          "Gargantuan Life Flask",
+          "Check recovery per use and refill rate."
+        ],
+        null,
+        null,
+        null,
+        [
+          "Gargantuan_Mana_Flask",
+          "Gargantuan Mana Flask",
+          "Keep a current mana flask for long boss fights."
+        ]
+      ]
+    },
+    {
+      "label": "Swap · 41+",
+      "skills": [
+        [
+          "Eviscerate",
+          "Rapid_Attacks_I"
+        ],
+        [
+          "Engage"
+        ],
+        [
+          "Intimidate"
+        ]
+      ],
+      "title": "Spend charges with Eviscerate",
+      "tip": "Check skill requirements first. Use Engage to build charges and switch back to your damage sword to attack.",
+      "note": "FGKorbyn separates the campaign swap from a later transition if the gear is not ready.",
+      "pair": true,
+      "gear": [
+        [
+          "Ritual_Sword",
+          "Ritual Sword",
+          "Prioritize a high-DPS sword with physical damage, melee skill levels, or attack speed"
+        ],
+        [
+          "Spired_Greathelm",
+          "Spired Greathelm",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        null,
+        [
+          "Bloodstone_Amulet",
+          "Bloodstone Amulet",
+          "Check your attributes and life when changing amulets."
+        ],
+        [
+          "Full_Plate",
+          "Full Plate",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Lazuli_Ring",
+          "Lazuli Ring",
+          "Look for added damage to attacks."
+        ],
+        [
+          "Amethyst_Ring",
+          "Amethyst Ring",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Bolstered_Mitts",
+          "Bolstered Mitts",
+          "Compare added damage to attacks and attack speed."
+        ],
+        [
+          "Rawhide_Belt",
+          "Rawhide Belt",
+          "Look for life, resistances and useful charm slots."
+        ],
+        [
+          "Iron_Greaves",
+          "Iron Greaves",
+          "Look for movement speed first, then life and resistances."
+        ],
+        [
+          "Gargantuan_Life_Flask",
+          "Gargantuan Life Flask",
+          "Check recovery per use and refill rate."
+        ],
+        null,
+        null,
+        null,
+        [
+          "Gargantuan_Mana_Flask",
+          "Gargantuan Mana Flask",
+          "Keep a current mana flask for long boss fights."
+        ]
+      ]
+    },
+    {
+      "label": "Maps",
+      "skills": [
+        [
+          "Eviscerate",
+          "Rapid_Attacks_I"
+        ],
+        [
+          "Engage"
+        ],
+        [
+          "Intimidate"
+        ],
+        [
+          "Whispers_of_the_Damned"
+        ]
+      ],
+      "title": "Improve the boss rotation",
+      "tip": "Activate Whispers before a durable target. A rare chest with life and defences is a practical first choice.",
+      "note": "FGKorbyn keeps a rare chest until a unique upgrade is affordable.",
+      "pair": true,
+      "gear": [
+        [
+          "Greatsword",
+          "Greatsword",
+          "Prioritize a high-DPS sword with physical damage, melee skill levels, or attack speed"
+        ],
+        [
+          "Spired_Greathelm",
+          "Spired Greathelm",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        null,
+        [
+          "Bloodstone_Amulet",
+          "Bloodstone Amulet",
+          "Check your attributes and life when changing amulets."
+        ],
+        [
+          "Full_Plate",
+          "Full Plate",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Lazuli_Ring",
+          "Lazuli Ring",
+          "Look for added damage to attacks."
+        ],
+        [
+          "Amethyst_Ring",
+          "Amethyst Ring",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Bolstered_Mitts",
+          "Bolstered Mitts",
+          "Compare added damage to attacks and attack speed."
+        ],
+        [
+          "Rawhide_Belt",
+          "Rawhide Belt",
+          "Look for life, resistances and useful charm slots."
+        ],
+        [
+          "Iron_Greaves",
+          "Iron Greaves",
+          "Look for movement speed first, then life and resistances."
+        ],
+        [
+          "Ultimate_Life_Flask",
+          "Ultimate Life Flask",
+          "Check recovery per use and refill rate."
+        ],
+        null,
+        null,
+        null,
+        [
+          "Ultimate_Mana_Flask",
+          "Ultimate Mana Flask",
+          "Keep a current mana flask for long boss fights."
+        ]
+      ]
+    },
+    {
+      "label": "High investment",
+      "skills": [
+        [
+          "Eviscerate",
+          "Rapid_Attacks_I"
+        ],
+        [
+          "Engage"
+        ],
+        [
+          "Intimidate"
+        ],
+        [
+          "Whispers_of_the_Damned"
+        ]
+      ],
+      "title": "Choose your chest",
+      "tip": "Compare survivability on a familiar map before choosing a faster chest. Check Spirit needs for banners.",
+      "note": "FGKorbyn prefers Morior Invictus for defence and The Fallen Formation for speed and damage.",
+      "pair": true,
+      "gear": [
+        [
+          "Greatsword",
+          "Greatsword",
+          "Prioritize a high-DPS sword with physical damage, melee skill levels, or attack speed"
+        ],
+        [
+          "Spired_Greathelm",
+          "Spired Greathelm",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        null,
+        [
+          "Bloodstone_Amulet",
+          "Bloodstone Amulet",
+          "Check your attributes and life when changing amulets."
+        ],
+        [
+          "Morior_Invictus",
+          "Morior Invictus",
+          "Defensive option for difficult maps."
+        ],
+        [
+          "Lazuli_Ring",
+          "Lazuli Ring",
+          "Look for added damage to attacks."
+        ],
+        [
+          "Amethyst_Ring",
+          "Amethyst Ring",
+          "Compare maximum life and elemental resistances with your current piece."
+        ],
+        [
+          "Bolstered_Mitts",
+          "Bolstered Mitts",
+          "Compare added damage to attacks and attack speed."
+        ],
+        [
+          "Rawhide_Belt",
+          "Rawhide Belt",
+          "Look for life, resistances and useful charm slots."
+        ],
+        [
+          "Iron_Greaves",
+          "Iron Greaves",
+          "Look for movement speed first, then life and resistances."
+        ],
+        [
+          "Ultimate_Life_Flask",
+          "Ultimate Life Flask",
+          "Check recovery per use and refill rate."
+        ],
+        null,
+        null,
+        null,
+        [
+          "Ultimate_Mana_Flask",
+          "Ultimate Mana Flask",
+          "Keep a current mana flask for long boss fights."
+        ]
+      ]
+    }
+  ],
+  "ronarray-cyclone-master-at-arms": [
+    {
+      "label": "Lv. 1–10",
+      "title": "Start with Charged Slash",
+      "tip": "Hold Bloodied Blade for Ready Stance, then use Charged Slash to hit a group.",
+      "note": "Ronarray prioritises Charged Slash upgrades. Bloodied Blade sets up the attack and helps build Rage.",
+      "advice": [
+        "Equip any usable sword. Check the vendor for a stronger weapon before fighting the next boss.",
+        "Try a Bastard Sword at level 5 or a Vampiric Longsword at 9 if either improves your damage."
+      ],
+      "gear": [
+        [
+          "Corroded_Longsword",
+          "Corroded Longsword",
+          "A sample two-handed sword. Compare physical damage and attack speed with your current weapon."
+        ],
+        [
+          "Rusted_Greathelm",
+          "Rusted Greathelm",
+          "Look for life and whichever elemental resistance you lack."
+        ],
+        null,
+        [
+          "Crimson_Amulet",
+          "Crimson Amulet",
+          "Life regeneration helps between fights."
+        ],
+        [
+          "Rusted_Cuirass",
+          "Rusted Cuirass",
+          "Prioritise life, armour and resistances. Keep a lighter base if you lack Strength."
+        ],
+        [
+          "Iron_Ring",
+          "Iron Ring",
+          "Adds flat physical damage to attacks. Replace it if you need more resistances."
+        ],
+        [
+          "Iron_Ring",
+          "Iron Ring",
+          "A second ring is optional. Save currency for weapon upgrades."
+        ],
+        [
+          "Stocky_Mitts",
+          "Stocky Mitts",
+          "Attack speed helps both sword attacks. Check life and resistances as well."
+        ],
+        [
+          "Rawhide_Belt",
+          "Rawhide Belt",
+          "Improves life recovery from flasks. Check available charm slots."
+        ],
+        [
+          "Rough_Greaves",
+          "Rough Greaves",
+          "Look for movement speed. A faster pair is often worth more than a small armour upgrade."
+        ],
+        [
+          "Lesser_Life_Flask",
+          "Lesser Life Flask",
+          "Upgrade life recovery as new flask bases become available."
+        ],
+        null,
+        null,
+        null,
+        [
+          "Lesser_Mana_Flask",
+          "Lesser Mana Flask",
+          "Upgrade if you run out of mana while attacking."
+        ]
+      ],
+      "skills": [
+        [
+          "Charged_Slash",
+          "Lightning_Attunement",
+          "Rapid_Attacks_I"
+        ],
+        [
+          "Bloodied_Blade",
+          "Rage_I"
+        ]
+      ],
+      "pair": false
+    },
+    {
+      "label": "Lv. 11–20",
+      "title": "Improve your sword",
+      "tip": "Keep Charged Slash as your main attack. Look for a faster sword and movement speed on boots.",
+      "note": "Ronarray’s vendor search highlights movement speed, physical damage, melee skill levels and attack speed.",
+      "advice": [
+        "Use Lightning Attunement for damage. Try Chain I for packs if you have a second socket.",
+        "At 16, look for Wake of Destruction. You can continue with regular boots while you save up."
+      ],
+      "gear": [
+        [
+          "Vampiric_Longsword",
+          "Vampiric Longsword",
+          "A sample two-handed sword. Compare physical damage and attack speed with your current weapon."
+        ],
+        [
+          "Rusted_Greathelm",
+          "Rusted Greathelm",
+          "Look for life and whichever elemental resistance you lack."
+        ],
+        null,
+        [
+          "Amber_Amulet",
+          "Amber Amulet",
+          "Extra Strength can help you equip a heavier sword."
+        ],
+        [
+          "Iron_Cuirass",
+          "Iron Cuirass",
+          "Prioritise life, armour and resistances. Keep a lighter base if you lack Strength."
+        ],
+        [
+          "Iron_Ring",
+          "Iron Ring",
+          "Adds flat physical damage to attacks. Replace it if you need more resistances."
+        ],
+        [
+          "Iron_Ring",
+          "Iron Ring",
+          "A second ring is optional. Save currency for weapon upgrades."
+        ],
+        [
+          "Riveted_Mitts",
+          "Riveted Mitts",
+          "Attack speed helps both sword attacks. Check life and resistances as well."
+        ],
+        [
+          "Rawhide_Belt",
+          "Rawhide Belt",
+          "Improves life recovery from flasks. Check available charm slots."
+        ],
+        [
+          "Iron_Greaves",
+          "Iron Greaves",
+          "Look for movement speed. A faster pair is often worth more than a small armour upgrade."
+        ],
+        [
+          "Greater_Life_Flask",
+          "Greater Life Flask",
+          "Upgrade life recovery as new flask bases become available."
+        ],
+        null,
+        null,
+        null,
+        [
+          "Greater_Mana_Flask",
+          "Greater Mana Flask",
+          "Upgrade if you run out of mana while attacking."
+        ]
+      ],
+      "skills": [
+        [
+          "Charged_Slash",
+          "Lightning_Attunement",
+          "Chain_I"
+        ],
+        [
+          "Bloodied_Blade",
+          "Rage_I"
+        ]
+      ],
+      "pair": false
+    },
+    {
+      "label": "Lv. 21–30",
+      "title": "Prepare for Cyclone",
+      "tip": "Cyclone becomes available at 22. Keep Charged Slash until the new setup feels stronger.",
+      "note": "Ronarray recommends pairing Hiltless with Wake of Destruction. He suggests finishing the campaign with Charged Slash if the swap feels weak.",
+      "advice": [
+        "Check your Strength and Dexterity before buying Hiltless. Use your existing sword until level 27.",
+        "Gladiator’s Prowess becomes available at level 31. Save two Greentusks for the stance setup."
+      ],
+      "gear": [
+        [
+          "Rippled_Longsword",
+          "Rippled Longsword",
+          "A sample two-handed sword. Compare physical damage and attack speed with your current weapon."
+        ],
+        [
+          "Wrapped_Greathelm",
+          "Wrapped Greathelm",
+          "Look for life and whichever elemental resistance you lack."
+        ],
+        null,
+        [
+          "Amber_Amulet",
+          "Amber Amulet",
+          "Extra Strength can help you equip a heavier sword."
+        ],
+        [
+          "Maraketh_Cuirass",
+          "Maraketh Cuirass",
+          "Prioritise life, armour and resistances. Keep a lighter base if you lack Strength."
+        ],
+        [
+          "Iron_Ring",
+          "Iron Ring",
+          "Adds flat physical damage to attacks. Replace it if you need more resistances."
+        ],
+        [
+          "Iron_Ring",
+          "Iron Ring",
+          "Look for life and resistances. Consider life leech once you move to physical attacks."
+        ],
+        [
+          "Tempered_Mitts",
+          "Tempered Mitts",
+          "Attack speed helps both sword attacks. Check life and resistances as well."
+        ],
+        [
+          "Rawhide_Belt",
+          "Rawhide Belt",
+          "Improves life recovery from flasks. Check available charm slots."
+        ],
+        [
+          "Wake_of_Destruction",
+          "Wake of Destruction",
+          "Level 16 · 14 Str, 14 Int. These boots help create shocked ground."
+        ],
+        [
+          "Grand_Life_Flask",
+          "Grand Life Flask",
+          "Upgrade life recovery as new flask bases become available."
+        ],
+        null,
+        null,
+        null,
+        [
+          "Grand_Mana_Flask",
+          "Grand Mana Flask",
+          "Upgrade if you run out of mana while attacking."
+        ]
+      ],
+      "skills": [
+        [
+          "Charged_Slash",
+          "Lightning_Attunement",
+          "Elemental_Armament_II"
+        ],
+        [
+          "Bloodied_Blade",
+          "Rage_I",
+          "Defensive_Stance"
+        ]
+      ],
+      "pair": false
+    },
+    {
+      "label": "Lv. 31–45",
+      "title": "Learn the stance combo",
+      "tip": "Use Engage, then Gladiator’s Prowess, then return to Cyclone.",
+      "note": "Ronarray puts two Greentusks in set 3 for stance skills. The two-handed sword and Cyclone stay in set 1. Refresh the stances about every 6–8 seconds.",
+      "advice": [
+        "Put Engage and Gladiator’s Prowess on set 3 only. Check that Cyclone switches you back to set 1.",
+        "If you cannot use set 3 or the paired swords yet, choose Charged Slash above."
+      ],
+      "gear": [
+        [
+          "Hiltless",
+          "Hiltless",
+          "Level 27 · 33 Str, 24 Dex. Use this two-handed sword in set 1."
+        ],
+        [
+          "Spired_Greathelm",
+          "Spired Greathelm",
+          "Look for life and whichever elemental resistance you lack."
+        ],
+        null,
+        [
+          "Bloodstone_Amulet",
+          "Bloodstone Amulet",
+          "Use the extra life to increase your margin for mistakes."
+        ],
+        [
+          "Steel_Plate",
+          "Steel Plate",
+          "Prioritise life, armour and resistances. Keep a lighter base if you lack Strength."
+        ],
+        [
+          "Iron_Ring",
+          "Iron Ring",
+          "Adds flat physical damage to attacks. Replace it if you need more resistances."
+        ],
+        [
+          "Iron_Ring",
+          "Iron Ring",
+          "Look for life and resistances. Consider life leech once you move to physical attacks."
+        ],
+        [
+          "Bolstered_Mitts",
+          "Bolstered Mitts",
+          "Attack speed helps both sword attacks. Check life and resistances as well."
+        ],
+        [
+          "Rawhide_Belt",
+          "Rawhide Belt",
+          "Improves life recovery from flasks. Check available charm slots."
+        ],
+        [
+          "Wake_of_Destruction",
+          "Wake of Destruction",
+          "Level 16 · 14 Str, 14 Int. These boots help create shocked ground."
+        ],
+        [
+          "Colossal_Life_Flask",
+          "Colossal Life Flask",
+          "Upgrade life recovery as new flask bases become available."
+        ],
+        null,
+        null,
+        null,
+        [
+          "Colossal_Mana_Flask",
+          "Colossal Mana Flask",
+          "Upgrade if you run out of mana while attacking."
+        ]
+      ],
+      "skills": [
+        [
+          "Cyclone",
+          "Rapid_Attacks_I",
+          "Rage_I"
+        ],
+        [
+          "Engage",
+          "Rage_I"
+        ],
+        [
+          "Gladiators_Prowess"
+        ]
+      ],
+      "pair": true,
+      "alternative": {
+        "label": "Lv. 31–45",
+        "title": "Stay with Charged Slash",
+        "tip": "Use Bloodied Blade to enter Ready Stance before attacking.",
+        "note": "Ronarray recommends pairing Hiltless with Wake of Destruction. He suggests finishing the campaign with Charged Slash if the swap feels weak.",
+        "advice": [
+          "Prioritise a sword upgrade and keep the Charged Slash setup while gathering the other pieces.",
+          "Switch when your stance skills, two Greentusks and Cyclone gear are ready."
+        ],
+        "gear": [
+          [
+            "Ritual_Sword",
+            "Ritual Sword",
+            "A sample two-handed sword. Compare physical damage and attack speed with your current weapon."
+          ],
+          [
+            "Spired_Greathelm",
+            "Spired Greathelm",
+            "Look for life and whichever elemental resistance you lack."
+          ],
+          null,
+          [
+            "Bloodstone_Amulet",
+            "Bloodstone Amulet",
+            "Use the extra life to increase your margin for mistakes."
+          ],
+          [
+            "Steel_Plate",
+            "Steel Plate",
+            "Prioritise life, armour and resistances. Keep a lighter base if you lack Strength."
+          ],
+          [
+            "Iron_Ring",
+            "Iron Ring",
+            "Adds flat physical damage to attacks. Replace it if you need more resistances."
+          ],
+          [
+            "Iron_Ring",
+            "Iron Ring",
+            "Look for life and resistances. Consider life leech once you move to physical attacks."
+          ],
+          [
+            "Bolstered_Mitts",
+            "Bolstered Mitts",
+            "Attack speed helps both sword attacks. Check life and resistances as well."
+          ],
+          [
+            "Rawhide_Belt",
+            "Rawhide Belt",
+            "Improves life recovery from flasks. Check available charm slots."
+          ],
+          [
+            "Wake_of_Destruction",
+            "Wake of Destruction",
+            "Level 16 · 14 Str, 14 Int. These boots help create shocked ground."
+          ],
+          [
+            "Colossal_Life_Flask",
+            "Colossal Life Flask",
+            "Upgrade life recovery as new flask bases become available."
+          ],
+          null,
+          null,
+          null,
+          [
+            "Colossal_Mana_Flask",
+            "Colossal Mana Flask",
+            "Upgrade if you run out of mana while attacking."
+          ]
+        ],
+        "skills": [
+          [
+            "Charged_Slash",
+            "Lightning_Attunement",
+            "Elemental_Armament_II"
+          ],
+          [
+            "Bloodied_Blade",
+            "Rage_I",
+            "Defensive_Stance"
+          ]
+        ],
+        "pair": false
+      }
+    },
+    {
+      "label": "Lv. 46–65",
+      "title": "Finish the campaign",
+      "tip": "Keep the stance combo and test damage against a boss before replacing gear.",
+      "note": "Ronarray suggests Ancestral Call I for Cyclone if damage is low. For survivability, he recommends improving life, armour and resistances.",
+      "advice": [
+        "Check your support capacity before adding Ancestral Call I. Keep a spare socket free if you are still testing.",
+        "Blood Price is an optional upgrade from 51. Recheck your resources before switching to Blood Magic."
+      ],
+      "gear": [
+        [
+          "Hiltless",
+          "Hiltless",
+          "Level 27 · 33 Str, 24 Dex. Use this two-handed sword in set 1."
+        ],
+        [
+          "Blood_Price",
+          "Blood Price",
+          "Level 51 · 73 Str. Check life costs and recovery before equipping."
+        ],
+        null,
+        [
+          "Bloodstone_Amulet",
+          "Bloodstone Amulet",
+          "Use the extra life to increase your margin for mistakes."
+        ],
+        [
+          "Full_Plate",
+          "Full Plate",
+          "Prioritise life, armour and resistances. Keep a lighter base if you lack Strength."
+        ],
+        [
+          "Iron_Ring",
+          "Iron Ring",
+          "Adds flat physical damage to attacks. Replace it if you need more resistances."
+        ],
+        [
+          "Iron_Ring",
+          "Iron Ring",
+          "Look for life and resistances. Consider life leech once you move to physical attacks."
+        ],
+        [
+          "Detailed_Mitts",
+          "Detailed Mitts",
+          "Attack speed helps both sword attacks. Check life and resistances as well."
+        ],
+        [
+          "Rawhide_Belt",
+          "Rawhide Belt",
+          "Improves life recovery from flasks. Check available charm slots."
+        ],
+        [
+          "Wake_of_Destruction",
+          "Wake of Destruction",
+          "Level 16 · 14 Str, 14 Int. These boots help create shocked ground."
+        ],
+        [
+          "Gargantuan_Life_Flask",
+          "Gargantuan Life Flask",
+          "Upgrade life recovery as new flask bases become available."
+        ],
+        null,
+        null,
+        null,
+        null
+      ],
+      "skills": [
+        [
+          "Cyclone",
+          "Rapid_Attacks_I",
+          "Ancestral_Call_I"
+        ],
+        [
+          "Engage",
+          "Rage_I"
+        ],
+        [
+          "Gladiators_Prowess",
+          "Ancestral_Advantage"
+        ]
+      ],
+      "pair": true,
+      "alternative": {
+        "label": "Lv. 46–65",
+        "title": "Stay with Charged Slash",
+        "tip": "Use Bloodied Blade to enter Ready Stance before attacking.",
+        "note": "Ronarray recommends pairing Hiltless with Wake of Destruction. He suggests finishing the campaign with Charged Slash if the swap feels weak.",
+        "advice": [
+          "Prioritise a sword upgrade and keep the Charged Slash setup while gathering the other pieces.",
+          "Switch when your stance skills, two Greentusks and Cyclone gear are ready."
+        ],
+        "gear": [
+          [
+            "Ritual_Sword",
+            "Ritual Sword",
+            "A sample two-handed sword. Compare physical damage and attack speed with your current weapon."
+          ],
+          [
+            "Elite_Greathelm",
+            "Elite Greathelm",
+            "Look for life and whichever elemental resistance you lack."
+          ],
+          null,
+          [
+            "Bloodstone_Amulet",
+            "Bloodstone Amulet",
+            "Use the extra life to increase your margin for mistakes."
+          ],
+          [
+            "Full_Plate",
+            "Full Plate",
+            "Prioritise life, armour and resistances. Keep a lighter base if you lack Strength."
+          ],
+          [
+            "Iron_Ring",
+            "Iron Ring",
+            "Adds flat physical damage to attacks. Replace it if you need more resistances."
+          ],
+          [
+            "Iron_Ring",
+            "Iron Ring",
+            "Look for life and resistances. Consider life leech once you move to physical attacks."
+          ],
+          [
+            "Detailed_Mitts",
+            "Detailed Mitts",
+            "Attack speed helps both sword attacks. Check life and resistances as well."
+          ],
+          [
+            "Rawhide_Belt",
+            "Rawhide Belt",
+            "Improves life recovery from flasks. Check available charm slots."
+          ],
+          [
+            "Wake_of_Destruction",
+            "Wake of Destruction",
+            "Level 16 · 14 Str, 14 Int. These boots help create shocked ground."
+          ],
+          [
+            "Gargantuan_Life_Flask",
+            "Gargantuan Life Flask",
+            "Upgrade life recovery as new flask bases become available."
+          ],
+          null,
+          null,
+          null,
+          [
+            "Gargantuan_Mana_Flask",
+            "Gargantuan Mana Flask",
+            "Upgrade if you run out of mana while attacking."
+          ]
+        ],
+        "skills": [
+          [
+            "Charged_Slash",
+            "Lightning_Attunement",
+            "Elemental_Armament_II"
+          ],
+          [
+            "Bloodied_Blade",
+            "Rage_I",
+            "Defensive_Stance"
+          ]
+        ],
+        "pair": false
+      }
+    },
+    {
+      "label": "Early maps",
+      "title": "Make mapping reliable",
+      "tip": "Aim for 75% elemental resistances. Replace weak defensive pieces before raising the map tier.",
+      "note": "Ronarray recommends checking life leech across your weapon, rings and gloves and avoiding reduced life recovery maps while sustain is weak.",
+      "advice": [
+        "Run a familiar map. If you lose life while spinning, check leech and the life cost of your attacks.",
+        "Compare a high physical DPS sword against Hiltless before spending on the speed setup."
+      ],
+      "gear": [
+        [
+          "Hiltless",
+          "Hiltless",
+          "Level 27 · 33 Str, 24 Dex. Use this two-handed sword in set 1."
+        ],
+        [
+          "Blood_Price",
+          "Blood Price",
+          "Level 51 · 73 Str. Check life costs and recovery before equipping."
+        ],
+        null,
+        [
+          "Bloodstone_Amulet",
+          "Bloodstone Amulet",
+          "Use the extra life to increase your margin for mistakes."
+        ],
+        [
+          "Full_Plate",
+          "Full Plate",
+          "Prioritise life, armour and resistances. Keep a lighter base if you lack Strength."
+        ],
+        [
+          "Iron_Ring",
+          "Iron Ring",
+          "Adds flat physical damage to attacks. Replace it if you need more resistances."
+        ],
+        [
+          "Iron_Ring",
+          "Iron Ring",
+          "Look for life and resistances. Consider life leech once you move to physical attacks."
+        ],
+        [
+          "Detailed_Mitts",
+          "Detailed Mitts",
+          "Attack speed helps both sword attacks. Check life and resistances as well."
+        ],
+        [
+          "Rawhide_Belt",
+          "Rawhide Belt",
+          "Improves life recovery from flasks. Check available charm slots."
+        ],
+        [
+          "Wake_of_Destruction",
+          "Wake of Destruction",
+          "Level 16 · 14 Str, 14 Int. These boots help create shocked ground."
+        ],
+        [
+          "Ultimate_Life_Flask",
+          "Ultimate Life Flask",
+          "Upgrade life recovery as new flask bases become available."
+        ],
+        null,
+        null,
+        null,
+        null
+      ],
+      "skills": [
+        [
+          "Cyclone",
+          "Rapid_Attacks_I",
+          "Ancestral_Call_I"
+        ],
+        [
+          "Engage",
+          "Rage_I"
+        ],
+        [
+          "Gladiators_Prowess",
+          "Ancestral_Advantage"
+        ]
+      ],
+      "pair": true
+    },
+    {
+      "label": "Speed",
+      "title": "Speed · No jewel",
+      "tip": "Use set 1 for Cyclone and set 3 for the stance combo.",
+      "note": "Ronarray uses a Bat Idol in the boots to help maintain Blood Stance. Without it, he suggests replacing Brutality II on Herald of Blood with Sevira’s Devotion.",
+      "advice": [
+        "Check Enduring Legacy on The Fallen Formation. The guide targets level 18 or higher.",
+        "Review your Spirit budget before adding more persistent skills."
+      ],
+      "gear": [
+        [
+          "Greatsword",
+          "Greatsword",
+          "Look for extra melee skill levels, high physical DPS and attack speed."
+        ],
+        [
+          "Constricting_Command",
+          "Constricting Command",
+          "Choose the roll that reduces the number of enemies needed to count as surrounded by four."
+        ],
+        [
+          "Greatsword",
+          "Greatsword",
+          "Check the requirements for wielding two greatswords before switching to this setup."
+        ],
+        [
+          "Solar_Amulet",
+          "Solar Amulet",
+          "Prioritise skill levels and Spirit, then maximum life and armour."
+        ],
+        [
+          "The_Fallen_Formation",
+          "The Fallen Formation",
+          "Grants Enduring Legacy. Check its level before buying the armour."
+        ],
+        [
+          "Amethyst_Ring",
+          "Amethyst Ring",
+          "Look for life, resistances and added physical damage."
+        ],
+        [
+          "Amethyst_Ring",
+          "Amethyst Ring",
+          "Cover missing resistances. Aim for life leech on one ring."
+        ],
+        [
+          "Gloves",
+          "Bracers",
+          "Look for extra melee skill levels, attack speed and life."
+        ],
+        [
+          "Ryslathas_Coil",
+          "Ryslatha’s Coil",
+          "A damage-focused choice for physical attacks."
+        ],
+        [
+          "Boots",
+          "Boots",
+          "Start with movement speed, then cover resistances and life."
+        ],
+        [
+          "Ultimate_Life_Flask",
+          "Ultimate Life Flask",
+          "Use for emergency life recovery."
+        ],
+        [
+          "Beiras_Anguish",
+          "Beira’s Anguish",
+          "Triggers when you are ignited and creates ignited ground."
+        ],
+        [
+          "Stone_Charm",
+          "Stone Charm",
+          "Helps protect against stuns."
+        ],
+        [
+          "Thawing_Charm",
+          "Thawing Charm",
+          "Helps protect against freezing."
+        ],
+        [
+          "Uhtreds_Chalice",
+          "Uhtred’s Chalice",
+          "Mana recovery can overflow. Watch for life loss while you have no Runic Ward."
+        ]
+      ],
+      "skills": [
+        [
+          "Cyclone",
+          "Burgeon_II",
+          "Brutality_II",
+          "Medveds_Felling",
+          "Heft",
+          "Voranas_Siege"
+        ],
+        [
+          "Gladiators_Prowess",
+          "Uruks_Smelting",
+          "Eroding_Sands",
+          "Ancestral_Advantage",
+          "Open_Wound_II",
+          "Rage_III"
+        ],
+        [
+          "Engage",
+          "Rapid_Attacks_II",
+          "Rage_III",
+          "Ancestral_Call_II",
+          "Charge_Profusion_II",
+          "Maim"
+        ],
+        [
+          "Herald_of_Blood",
+          "Magnified_Area_II",
+          "Life_Leech_III",
+          "Brutality_II",
+          "Amanamus_Tithe",
+          "Culling_Strike_II"
+        ]
+      ],
+      "pair": true
+    }
+  ]
+}

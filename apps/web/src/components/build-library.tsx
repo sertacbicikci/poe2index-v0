@@ -7,7 +7,7 @@ import { ArrowRight, Bookmark, ChevronLeft, ChevronRight, Flame, Heart, Search, 
 import { builds, type BuildDefinition } from "@poe2/core";
 import { SaveBuild, useSavedBuilds } from "./saved-builds";
 
-const cardDetails: Record<string, [string, string]> = {
+export const cardDetails: Record<string, [string, string]> = {
   "fubgun-lightning-arrow-endgame": ["Lightning Arrow Deadeye", "Fubgun"],
   "ronarray-whirling-martial-artist": ["Whirling Trinity Monk", "Ronarray"],
   "fubgun-lightning-arrow-leveling": ["Lightning Arrow Leveling", "Fubgun"],
@@ -28,7 +28,7 @@ export function BuildCard({ build, compact = false }: { build: BuildDefinition; 
   const [title, author] = cardDetails[build.id] ?? [build.name, "Mobalytics"];
   const kind = build.class.toLowerCase();
   return <article className={"guide-card " + kind}>
-    <Link href={"/builds/" + build.id} target="_blank" rel="noopener" title={build.name + " · Open guide in a new tab"}>
+    <Link href={"/builds/" + build.id} title={build.name}>
       <div className="guide-art">
         <img alt="" src={"/images/" + kind + ".webp"} width="764" height="337" loading={compact ? "eager" : "lazy"}/>
         <span className="class-tag">{build.class}</span>
@@ -38,7 +38,7 @@ export function BuildCard({ build, compact = false }: { build: BuildDefinition; 
         {!compact && <>
           <div className="guide-type">{build.ascendancy} <i/> {build.playstyle}</div>
           <p>{build.summary}</p>
-          <div className="guide-stage">{build.stage}</div>
+          <div className="guide-stage">{build.stage} · Gear, gems &amp; tree</div>
         </>}
         <div className="guide-meta">
           <span><UserRound size={14}/>{author}</span>

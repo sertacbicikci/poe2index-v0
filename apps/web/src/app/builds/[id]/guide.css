@@ -1,0 +1,949 @@
+.poe-guide #equipment {
+  display: flex;
+  flex-direction: column;
+}
+.poe-guide .closet {
+  flex: 1;
+  display: grid;
+  place-items: center;
+  padding: 10px 12px;
+}
+.poe-guide .inventory {
+  position: relative;
+  width: min(100%, 440px);
+  aspect-ratio: 440/362;
+  container-type: inline-size;
+}
+.poe-guide .item {
+  position: absolute;
+  display: grid;
+  place-items: center;
+  background: #0e1013;
+  border: 1px solid #303238;
+  border-radius: 5px;
+  transition:
+    border-color 0.15s,
+    background 0.15s;
+}
+.poe-guide .item img {
+  position: absolute;
+  width: 94%;
+  height: 94%;
+  object-fit: contain;
+  filter: drop-shadow(0 2px 2px #0007);
+}
+.poe-guide .item:hover,
+.poe-guide .item[aria-pressed="true"] {
+  border-color: #b99461;
+  background: #211e1a;
+}
+.poe-guide .item img.flip {
+  transform: scaleX(-1);
+}
+.poe-guide .details {
+  padding: 13px 18px;
+  min-height: 89px;
+  border-top: 1px solid var(--line);
+  gap: 16px;
+}
+.poe-guide .details p {
+  font-size: 13px;
+  color: #b8bbc4;
+  margin-top: 4px;
+}
+.poe-guide .details b {
+  font-size: 15px;
+  color: var(--gold);
+  font-weight: 500;
+}
+.poe-guide .details small {
+  font-size: 12px;
+  margin-left: 10px;
+}
+.poe-guide .details a {
+  white-space: nowrap;
+  margin-left: auto;
+  font-size: 12px;
+  color: #cbced7;
+}
+.poe-guide #skills {
+  display: flex;
+  flex-direction: column;
+}
+.poe-guide .pgroup {
+  padding: 14px 18px 12px;
+  flex: 1;
+}
+.poe-guide .pgroup + .pgroup {
+  border-top: 1px solid var(--line);
+}
+.poe-guide .mainSkill {
+  text-align: left;
+  gap: 10px;
+  width: 100%;
+  font-weight: 600;
+  font-size: 16px;
+}
+.poe-guide .mainSkill img {
+  width: 35px;
+  height: 35px;
+  border-radius: 5px;
+}
+.poe-guide .mainSkill .stone {
+  width: 32px;
+  height: 32px;
+  margin-left: auto;
+}
+.poe-guide .mainSkill small {
+  font-size: 12px;
+}
+.poe-guide .slots {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 2px;
+  margin-top: 5px;
+}
+.poe-guide .slots button {
+  font-size: 12px;
+  color: #c5c8cf;
+  line-height: 1.25;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  text-wrap: balance;
+  gap: 2px;
+  padding: 1px 2px;
+}
+.poe-guide .slots img {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+  transition: transform 0.15s;
+}
+.poe-guide .slots button:hover,
+.poe-guide .mainSkill:hover {
+  color: var(--gold);
+}
+.poe-guide .slots button:hover img {
+  transform: scale(1.11);
+}
+.poe-guide dialog {
+  width: min(405px, 92vw);
+  background: #191a1f;
+  color: #edf0f4;
+  border: 1px solid #393b43;
+  border-radius: 12px;
+  padding: 22px;
+}
+.poe-guide dialog::backdrop {
+  background: #040509bc;
+}
+.poe-guide dialog button {
+  font-size: 24px;
+  color: #bbc0c8;
+  float: right;
+  line-height: 1;
+}
+.poe-guide dialog img {
+  width: 58px;
+  height: 58px;
+}
+.poe-guide dialog p {
+  color: #c8cbd1;
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 14px 0;
+}
+.poe-guide dialog b {
+  font-size: 18px;
+  display: block;
+}
+.poe-guide dialog a {
+  font-size: 13px;
+}
+.poe-guide .caption {
+  gap: 12px;
+}
+.poe-guide .pbar {
+  gap: 12px;
+}
+.poe-guide .pbar small {
+  display: block;
+  font-size: 13px;
+}
+.poe-guide .pbar b {
+  font-weight: 500;
+  color: var(--gold);
+}
+.poe-guide #stages {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  border: 1px solid #303138;
+  border-radius: 8px;
+  background: #141519;
+  overflow: hidden;
+}
+.poe-guide #stages button {
+  padding: 11px 4px;
+  color: #b6bac4;
+  font-size: 14px;
+  border-right: 1px solid #292b31;
+}
+.poe-guide #stages button:last-child {
+  border: 0;
+}
+.poe-guide #stages button:hover,
+.poe-guide .switch button:hover {
+  color: #f6eedf;
+}
+.poe-guide #stages button[aria-pressed="true"],
+.poe-guide .switch button[aria-pressed="true"] {
+  color: #efc484;
+  background: #2b241b;
+  box-shadow: inset 0 -2px #d4a557;
+}
+.poe-guide #stages button:focus-visible {
+  outline-offset: -3px;
+}
+.poe-guide .guidebox {
+  margin: 17px 0 19px;
+}
+.poe-guide .guidebox .lead {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+.poe-guide .lead img {
+  width: 40px;
+  height: 40px;
+  border-radius: 6px;
+}
+.poe-guide .lead strong {
+  font-size: 17px;
+}
+.poe-guide .lead p {
+  font-size: 14px;
+  color: #b8bdc6;
+  margin-top: 3px;
+}
+.poe-guide .lead > div:nth-child(2) {
+  flex: 1;
+}
+.poe-guide details {
+  margin-top: 11px;
+  color: #c0c3cb;
+  font-size: 14px;
+}
+.poe-guide summary {
+  color: var(--gold);
+  cursor: pointer;
+  width: fit-content;
+  font-size: 13px;
+}
+.poe-guide details p {
+  max-width: 85ch;
+  margin-top: 8px;
+}
+.poe-guide details a {
+  font-size: 13px;
+}
+.poe-guide .switch {
+  display: flex;
+  align-items: center;
+  border: 1px solid #35373c;
+  border-radius: 5px;
+  overflow: hidden;
+}
+.poe-guide .switch button {
+  font-size: 13px;
+  padding: 8px 11px;
+  color: #babcc3;
+}
+.poe-guide .switch[hidden] {
+  display: none;
+}
+.poe-guide #skills .pgroup {
+  flex: 0 0 auto;
+}
+.poe-guide .guideTip {
+  padding: 15px 18px;
+  color: #b6b9c2;
+  font-size: 13px;
+  border-top: 1px solid var(--line);
+}
+.poe-guide .guideTip b {
+  display: block;
+  color: #eceeef;
+  margin-bottom: 4px;
+  font-size: 14px;
+}
+.poe-guide .guideTip p + p {
+  margin-top: 8px;
+}
+.poe-guide .guideTip strong {
+  color: #d5d6da;
+}
+.poe-guide #skills .few .slots {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin: 10px 0 0 0;
+}
+.poe-guide .few .slots button {
+  flex-direction: row;
+  gap: 4px;
+  padding-right: 6px;
+}
+.poe-guide .few .slots img {
+  width: 33px;
+  height: 33px;
+}
+.poe-guide #pair {
+  font-size: 12px;
+  color: #edc182;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.poe-guide #pair img {
+  width: 24px;
+  height: 30px;
+  object-fit: contain;
+}
+.poe-guide #pair[hidden] {
+  display: none;
+}
+.poe-guide .pairbox {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.poe-guide #equipment .details {
+  min-height: 104px;
+}
+.poe-guide #gear .item[aria-pressed="true"] {
+  box-shadow: 0 0 0 1px #be914e;
+}
+.poe-guide .item:only-child {
+  justify-self: center;
+}
+.poe-guide #stageBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0 0 8px;
+  font-size: 13px;
+  color: #aeb3bf;
+}
+.poe-guide #stageBar div {
+  display: flex;
+  gap: 16px;
+}
+.poe-guide #stageBar div a {
+  color: #aaaeba;
+}
+.poe-guide #stageBar div a:hover {
+  color: #edc182;
+}
+.poe-guide #gear .solo {
+  display: flex;
+  position: absolute;
+  justify-content: center;
+  align-items: center;
+  border-radius: 6px;
+  border: 1px dashed #34363c;
+  color: #868994;
+  text-align: center;
+  top: 1.1%;
+  width: 19.09%;
+  height: 51.38%;
+  right: 0;
+  font-size: 12px;
+  line-height: 1.5;
+}
+.poe-guide #equipment .details {
+  align-items: center;
+}
+.poe-guide .guideTip:last-child {
+  flex: 1;
+}
+@media (max-width: 800px) {
+  .poe-guide .guidebox .lead {
+    flex-wrap: wrap;
+    align-items: start;
+  }
+  .poe-guide .lead > div:nth-child(2) {
+    min-width: 70%;
+  }
+  .poe-guide .switch {
+    margin-left: 52px;
+  }
+  .poe-guide #stages button {
+    font-size: 13px;
+  }
+  .poe-guide #stages {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  .poe-guide #stages button:nth-child(4) {
+    border-right: 0;
+  }
+  .poe-guide #stages button:nth-child(n + 5) {
+    border-top: 1px solid #292b31;
+  }
+  .poe-guide #stages button:nth-child(5) {
+    grid-column: span 2;
+  }
+  .poe-guide .guidebox {
+    margin: 14px 0;
+  }
+  .poe-guide #stageBar div {
+    gap: 10px;
+  }
+  .poe-guide #stageBar {
+    font-size: 12px;
+  }
+  .poe-guide .lead p {
+    font-size: 13px;
+  }
+  .poe-guide .lead strong {
+    font-size: 16px;
+  }
+  .poe-guide .guideTip {
+    padding: 12px 14px;
+  }
+  .poe-guide .few .slots button {
+    font-size: 12px;
+  }
+  .poe-guide #skills .few .slots {
+    gap: 4px;
+  }
+  .poe-guide .guidebox details {
+    font-size: 13px;
+  }
+  .poe-guide #gear .solo {
+    font-size: 10px;
+  }
+  .poe-guide .pairbox small {
+    display: none;
+  }
+}
+.poe-guide article > div {
+  min-width: 0;
+}
+.poe-guide #scene {
+  position: relative;
+  overflow: hidden;
+  background: #0e100f;
+  isolation: isolate;
+}
+.poe-guide #scene:before {
+  position: absolute;
+  content: "";
+  inset: 0;
+  pointer-events: none;
+  box-shadow:
+    inset 0 0 35px 8px #020303c2,
+    inset 0 0 0 1px #88664277;
+  z-index: 1;
+}
+.poe-guide canvas {
+  display: block;
+  width: 100%;
+  height: 420px;
+  touch-action: none;
+  cursor: grab;
+}
+.poe-guide #panel {
+  border-color: #4a3b2a;
+}
+.poe-guide #panel.big {
+  border: none;
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  flex-direction: column;
+  border-radius: 0;
+}
+.poe-guide .big #scene {
+  flex: 1;
+  min-height: 0;
+}
+.poe-guide .big canvas {
+  position: absolute;
+  inset: 0;
+  height: 100%;
+}
+.poe-guide .pbar {
+  min-height: 82px;
+  padding: 12px 16px;
+}
+.poe-guide .pbar img {
+  height: 46px;
+  width: 46px;
+  border: 0;
+}
+.poe-guide .pbar small {
+  white-space: pre-line;
+}
+.poe-guide #zoom,
+.poe-guide #stops,
+.poe-guide .ptools {
+  position: absolute;
+  z-index: 2;
+  display: flex;
+  gap: 0;
+  background: #0d0d0eeb;
+  border: 1px solid #6b5130;
+  box-shadow: 0 2px 6px #0009;
+  border-radius: 4px;
+  overflow: hidden;
+}
+.poe-guide #zoom {
+  bottom: 12px;
+  right: 12px;
+  flex-direction: column;
+}
+.poe-guide #zoom button,
+.poe-guide .ptools button {
+  height: 31px;
+  width: 32px;
+  font: 20px Georgia;
+  color: #e6c995;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+}
+.poe-guide #zoom button + button {
+  border-top: 1px solid #473722;
+}
+.poe-guide #stops {
+  bottom: 12px;
+  left: 12px;
+  font-size: 12px;
+  color: #d6cebf;
+}
+.poe-guide #stops button {
+  padding: 9px 10px;
+}
+.poe-guide #stops button + button {
+  border-left: 1px solid #473722;
+}
+.poe-guide #stops button.on,
+.poe-guide #scene button:hover {
+  background: #372715;
+  color: #ffcf7a;
+}
+.poe-guide #tip {
+  position: absolute;
+  background: #09090af5;
+  box-shadow: 0 4px 18px #000;
+  border: 1px solid #88673b;
+  padding: 10px 12px;
+  text-align: center;
+  pointer-events: none;
+  max-width: 245px;
+  z-index: 4;
+  font-size: 13px;
+  color: #c3caee;
+  white-space: pre-line;
+  line-height: 1.45;
+}
+.poe-guide #tip strong {
+  display: block;
+  color: #edcf94;
+  font: 17px Georgia;
+  border-bottom: 1px solid #634927;
+  padding-bottom: 6px;
+  margin-bottom: 6px;
+}
+@media (max-width: 540px) {
+  .poe-guide canvas {
+    height: 420px;
+  }
+  .poe-guide #stops button {
+    padding: 8px 6px;
+    font-size: 11px;
+  }
+  .poe-guide #stops {
+    left: 7px;
+  }
+  .poe-guide #zoom {
+    right: 7px;
+  }
+  .poe-guide .big .pbar {
+    padding-bottom: calc(10px + env(safe-area-inset-bottom));
+  }
+}
+
+.poe-guide {
+  --gold: #e9bc77;
+  --line: #2a2c31;
+  --muted: #a6a9b3;
+  background: transparent;
+  color: #f0f0f2;
+  max-width: 1160px;
+  padding: 22px 0 52px;
+  font-size: 15px;
+  line-height: 1.46;
+}
+.poe-guide button {
+  cursor: pointer;
+}
+.poe-guide button:focus-visible,
+.poe-guide a:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+}
+.poe-guide a:hover,
+.poe-guide summary:hover {
+  color: #ffda93;
+}
+.poe-guide section,
+.poe-guide details,
+.poe-guide #top {
+  scroll-margin-top: 105px;
+}
+.poe-guide .ptrail,
+.poe-guide .ptrail a,
+.poe-guide .plink,
+.poe-guide h2,
+.poe-guide .mainSkill,
+.poe-guide .details,
+.poe-guide .pbar,
+.poe-guide .caption,
+.poe-guide .pcredit {
+  display: flex;
+  align-items: center;
+}
+.poe-guide .ptrail {
+  gap: 14px;
+  font-size: 13px;
+  color: var(--muted);
+}
+.poe-guide .ptrail span {
+  color: #5c6168;
+}
+.poe-guide .plink {
+  gap: 3px;
+  width: fit-content;
+  font-size: 13px;
+  color: #cecfd6;
+}
+.poe-guide .ptrail .plink,
+.poe-guide .pcredit a:last-child,
+.poe-guide h2 .plink {
+  margin-left: auto;
+}
+.poe-guide .ptitle {
+  isolation: isolate;
+  display: flex;
+  align-items: center;
+  position: relative;
+  padding: 24px 0 28px;
+  overflow: hidden;
+}
+.poe-guide .ptitle img {
+  position: absolute;
+  z-index: -1;
+  right: 3%;
+  width: 410px;
+  top: 38%;
+  transform: translateY(-40%);
+  mask-image: radial-gradient(ellipse, #000c 5%, transparent 70%);
+  pointer-events: none;
+}
+.poe-guide .ptitle .save-guide {
+  top: calc(50% - 18px);
+  right: 0;
+}
+.poe-guide h1 {
+  font-size: clamp(26px, 3.1vw, 38px);
+  line-height: 1.16;
+  letter-spacing: -0.035em;
+  font-weight: 660;
+  color: #f6f6f7;
+  padding-right: 48px;
+}
+.poe-guide .ptitle p {
+  font-size: 14px;
+  margin-top: 7px;
+  color: #b4b7bf;
+}
+.poe-guide .picon {
+  display: block;
+  flex-shrink: 0;
+  background-position: center;
+  background-size: contain;
+  background-repeat: no-repeat;
+}
+.poe-guide .pcolumns {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 18px;
+}
+.poe-guide .pcard {
+  min-width: 0;
+  border: 1px solid var(--line);
+  background: #141519;
+  overflow: hidden;
+  border-radius: 11px;
+}
+.poe-guide h2 {
+  font-weight: 610;
+  font-size: 17px;
+  letter-spacing: -0.015em;
+  min-height: 54px;
+  justify-content: space-between;
+  padding: 10px 18px;
+  border-bottom: 1px solid var(--line);
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.poe-guide small {
+  color: var(--muted);
+  font-weight: 400;
+  letter-spacing: normal;
+  font-size: 12px;
+}
+.poe-guide .plink {
+  font-weight: 400;
+  letter-spacing: normal;
+}
+.poe-guide #stages {
+  display: flex;
+  flex-wrap: wrap;
+}
+.poe-guide #stages button {
+  flex: 1 0 100px;
+  min-height: 42px;
+  border-radius: 0;
+}
+.poe-guide .lead .picon {
+  width: 40px;
+  height: 40px;
+  border-radius: 6px;
+}
+.poe-guide .mainSkill .picon {
+  width: 35px;
+  height: 35px;
+  border-radius: 5px;
+}
+.poe-guide .mainSkill .picon:last-child {
+  margin-left: auto;
+}
+.poe-guide .slots .picon {
+  width: 38px;
+  height: 38px;
+}
+.poe-guide .few .picon {
+  width: 33px;
+  height: 33px;
+}
+.poe-guide .pgroup button:hover {
+  color: var(--gold);
+}
+.poe-guide #pair .picon {
+  width: 24px;
+  height: 29px;
+}
+.poe-guide .guidebox details a,
+.poe-guide .pnotes details a {
+  margin-top: 8px;
+  color: var(--gold);
+}
+.poe-guide .guidebox summary {
+  list-style: revert;
+  display: list-item;
+}
+.poe-guide #gear .left {
+  left: 0;
+  right: auto;
+}
+.poe-guide .inventory .item {
+  padding: 0;
+}
+.poe-guide .inventory .item .picon {
+  position: absolute;
+  inset: 4%;
+  filter: drop-shadow(0 2px 2px #0009);
+}
+.poe-guide .pcredit {
+  flex-wrap: wrap;
+  color: #a4a8b3;
+  font-size: 12px;
+  gap: 8px;
+  margin-top: 12px;
+}
+.poe-guide #passive-tree {
+  margin: 16px 0;
+}
+.poe-guide #passive-tree h2 {
+  padding-inline: 0;
+  justify-content: flex-start;
+  gap: 12px;
+  border: 0;
+}
+.poe-guide #panel {
+  border-radius: 10px;
+  background: #0c0e0f;
+}
+.poe-guide #panel.big {
+  border-radius: 0;
+  z-index: 200;
+}
+.poe-guide #panel:not(.big) canvas {
+  height: clamp(390px, 43vw, 550px);
+}
+.poe-guide #panel:not([data-state="ready"]) :is(.ptools, #zoom, #stops, .pbar) {
+  display: none;
+}
+.poe-guide .pload {
+  position: absolute;
+  top: 48%;
+  width: 100%;
+  text-align: center;
+  color: var(--muted);
+}
+.poe-guide .ptools {
+  top: 12px;
+  right: 12px;
+}
+.poe-guide .ptools button {
+  display: grid;
+  place-items: center;
+}
+.poe-guide .pbar {
+  background: #141519;
+  font-size: 14px;
+}
+.poe-guide .pnotes {
+  border-block: 1px solid var(--line);
+  margin: 24px 0;
+}
+.poe-guide .pnotes details {
+  margin: 0;
+  padding: 14px 0;
+}
+.poe-guide .pnotes details + details {
+  border-top: 1px solid var(--line);
+}
+.poe-guide .pnotes summary {
+  font-size: 15px;
+  font-weight: 520;
+  color: #e5e5e9;
+  width: 100%;
+}
+.poe-guide .pnotes summary::marker {
+  color: var(--gold);
+}
+.poe-guide .pnotes ul {
+  list-style: disc;
+  padding-left: 18px;
+}
+.poe-guide .pnotes details[open] summary {
+  margin-bottom: 12px;
+}
+.poe-guide dialog {
+  margin: auto;
+}
+.poe-guide dialog .picon {
+  width: 56px;
+  height: 56px;
+}
+.poe-guide dialog::backdrop {
+  background: #000a;
+}
+@media (max-width: 920px) {
+  .poe-guide .pcolumns {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+  .poe-guide {
+    max-width: 640px;
+  }
+  .poe-guide #stages button {
+    flex: 1 0 24%;
+    border-block-end: 1px solid #292b31;
+  }
+  .poe-guide
+    #stages:has(button:nth-child(5)):not(:has(button:nth-child(7)))
+    button {
+    flex-basis: 32%;
+  }
+  .poe-guide .ptitle img {
+    right: 0;
+    width: 330px;
+    opacity: 0.65;
+  }
+}
+@media (max-width: 570px) {
+  .poe-guide {
+    padding-top: 16px;
+  }
+  .poe-guide .ptitle {
+    padding: 20px 0;
+  }
+  .poe-guide .ptitle p {
+    font-size: 12px;
+  }
+  .poe-guide .ptitle img {
+    right: -44px;
+    width: 254px;
+    opacity: 0.46;
+  }
+  .poe-guide h2 {
+    padding: 10px 13px;
+    font-size: 16px;
+    min-height: 48px;
+  }
+  .poe-guide .mainSkill {
+    font-size: 14px;
+    gap: 7px;
+  }
+  .poe-guide .mainSkill small {
+    font-size: 11px;
+  }
+  .poe-guide .pgroup {
+    padding: 11px 10px;
+  }
+  .poe-guide .slots button {
+    font-size: 11px;
+    overflow-wrap: anywhere;
+  }
+  .poe-guide .slots .picon {
+    width: 30px;
+    height: 30px;
+  }
+  .poe-guide .details {
+    padding: 12px;
+    gap: 4px;
+  }
+  .poe-guide #stops {
+    max-width: calc(100% - 52px);
+  }
+  .poe-guide #stops button {
+    line-height: 1.15;
+  }
+  .poe-guide #stageBar {
+    font-size: 11px;
+  }
+  .poe-guide #stageBar div {
+    gap: 7px;
+  }
+  .poe-guide .pbar {
+    padding: 10px;
+  }
+  .poe-guide #passive-tree h2 {
+    column-gap: 8px;
+  }
+  .poe-guide .pcredit {
+    font-size: 11px;
+  }
+  .poe-guide .switch {
+    margin-left: 0;
+  }
+  .poe-guide .lead strong {
+    font-size: 15px;
+  }
+}
