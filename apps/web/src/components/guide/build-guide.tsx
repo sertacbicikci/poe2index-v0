@@ -1,5 +1,5 @@
 "use client";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import type { BuildDefinition } from "@poe2/core";
 import Link from "next/link";
 import { ArrowUpRight, ChevronLeft, Maximize, X } from "lucide-react";
@@ -10,7 +10,7 @@ import positions from "./positions.json";
 import gems from "./gems.json";
 
 export type Stage = {
-  route?: string[];
+  treeLevel?: number;
   label: string;
   title: string;
   tip: string;
@@ -419,7 +419,12 @@ function Skills({ stage, open, build }: Props) {
     </section>
   );
 }
-function Tree({ build, stage }: { build: BuildDefinition; stage?: Stage | undefined }) {
+// Preview estimates only. The quest total depends on which books the player used.
+function estimatedBonus(level: number) {
+  return [7,13,20,29,34,40,45,50,54,59,62,65].filter(x=>level>=x).length * 2;
+}
+
+function Tree({build, route, label}: {build: BuildDefinition; route: string[]; label: string}) {
   const ref = useRef<HTMLDivElement>(null);
   const [state, set] = useState("idle");
   useEffect(() => {
@@ -438,7 +443,7 @@ function Tree({ build, stage }: { build: BuildDefinition; stage?: Stage | undefi
               build.class,
               build.ascendancy,
               ctrl.signal,
-              stage?.route,
+              route,
             ),
           )
           .then((stop) => {
@@ -461,11 +466,11 @@ function Tree({ build, stage }: { build: BuildDefinition; stage?: Stage | undefi
       observer.disconnect();
       cleanup?.();
     };
-  }, [build.class, build.ascendancy, stage?.route]);
+  }, [build.class, build.ascendancy, route]);
   return (
     <section id="passive-tree">
       <h2>
-        Passive tree <small>{stage?.label} · Example route</small>
+        Passive tree <small>{label} · Example route</small>
         <External href={build.sourceUrl}>Author’s planner</External>
       </h2>
       <div id="panel" ref={ref} className="pcard" data-state={state}>
@@ -509,18 +514,43 @@ function Tree({ build, stage }: { build: BuildDefinition; stage?: Stage | undefi
 export function BuildGuide({
   build,
   stages,
+  allocation,
 }: {
+  allocation: string[];
   build: BuildDefinition;
   stages: Stage[];
 }) {
   const [name, author] = cardDetails[build.id] ?? [build.name, "Mobalytics"];
   const kind = build.class.toLowerCase();
-  const [step, select] = useState(0),
+  const [step, setStep] = useState(0),
     [alternate, switchTo] = useState(false);
   const [detail, show] = useState<Info | null>(null);
   const modal = useRef<HTMLDialogElement>(null);
   const active = stages[step],
     stage = alternate && active?.alternative ? active.alternative : active;
+  const [level, setLevel] = useState(stages[0]?.treeLevel ?? 1);
+  const [manualBonus, setManualBonus] = useState<number | null>(null);
+  const bonus = manualBonus ?? estimatedBonus(level);
+  const points = level - 1 + bonus;
+  // The class start is always visible and costs no points.
+  const route = useMemo(() => allocation.slice(0, points + 1), [allocation, points]);
+  function select(index: number) {
+    setStep(index);
+    setLevel(stages[index]?.treeLevel ?? 1);
+    setManualBonus(null);
+    switchTo(false);
+  }
+  function changeLevel(value: number) {
+    const next = stages.findIndex(s => (s.treeLevel ?? 100) >= value);
+    const index = next < 0 ? stages.length - 1 : next;
+    if(index !== step) {
+      setStep(index);
+      switchTo(false);
+    }
+    setLevel(value);
+    if (value === 1) setManualBonus(null);
+  }
+  const minLevel = (stages[0]?.treeLevel ?? 1) >= 65 ? 65 : 1;
   function open(d: Info) {
     show(d);
     modal.current?.showModal();
@@ -588,7 +618,6 @@ export function BuildGuide({
                 aria-pressed={i === step}
                 onClick={() => {
                   select(i);
-                  switchTo(false);
                 }}
               >
                 {s.label}
@@ -660,7 +689,6 @@ export function BuildGuide({
             value={step}
             onChange={(e) => {
               select(Number(e.target.value));
-              switchTo(false);
             }}
           >
             {stages.map((v, i) => (
@@ -670,11 +698,22 @@ export function BuildGuide({
             ))}
           </select>
         </label>
-        <span aria-live="polite">
-          {(stage?.route?.length ?? 1) - 1} nodes · PoE2Index example
-        </span>
+        <label>Level
+          <select aria-label="Character level" value={level} onChange={e=>changeLevel(Number(e.target.value))}>
+            {Array.from({length:101-minLevel},(_,i)=><option key={i} value={minLevel+i}>{minLevel+i}</option>)}
+          </select>
+        </label>
+        <label>Bonus points
+          <select aria-label="Bonus points" disabled={level===1} value={manualBonus ?? "auto"}
+            onChange={e=>setManualBonus(e.target.value==="auto"?null:Number(e.target.value))}>
+            <option value="auto">Est. +{estimatedBonus(level)}</option>
+            {Array.from({length:27},(_,i)=><option key={i} value={i}>+{i}</option>)}
+          </select>
+        </label>
+        <strong aria-live="polite">{points} passives · {level-1} level + {bonus} bonus</strong>
       </div>
-      <Tree key={step} build={build} stage={stage} />
+      <p className="treeHint">Set the bonus to the points you earned from quests and endgame. Count weapon set points once. Ascendancy is separate.</p>
+      <Tree key={points} build={build} label={active?.label ?? ""} route={route} />
 
       <div className="pnotes">
         <details>
@@ -685,7 +724,6 @@ export function BuildGuide({
                 href="#stageBar"
                 onClick={() => {
                   select(i);
-                  switchTo(false);
                 }}
               >
                 {v.label} · {v.title}

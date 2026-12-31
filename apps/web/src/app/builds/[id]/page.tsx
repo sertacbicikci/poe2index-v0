@@ -3,6 +3,7 @@ import { builds } from "@poe2/core";
 import Link from "next/link";
 import { seo, origin } from "@/lib/seo";
 import { BuildGuide, type Stage } from "@/components/guide/build-guide";
+import allocations from "@/components/guide/allocations.json";
 import plans from "@/components/guide/stages.json";
 import "./guide.css";
 
@@ -49,7 +50,7 @@ export default async function Page(props: Props) {
           __html: JSON.stringify(crumbs).replace(/</g, "\\u003c"),
         }}
       />
-      <BuildGuide key={build.id} build={build} stages={stages ?? []} />
+      <BuildGuide key={build.id} build={build} stages={stages ?? []} allocation={allocations[build.id as keyof typeof allocations]} />
       <nav aria-label="Related builds" className="wrap relatedBuilds">
         <b>More PoE 2 builds</b>
         {related.map((b) => (

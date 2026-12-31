@@ -42,6 +42,7 @@ export async function mountTree(panel, kind, ascendancy, signal, route) {
     last,
   ];
   panel.dataset.nodes = R.join(",");
+  const order = new Map(R.map((id, i) => [id, i]));
   const xs = R.map((id) => N[id][0]),
     ys = R.map((id) => N[id][1]);
   const fit = () =>
@@ -241,7 +242,7 @@ export async function mountTree(panel, kind, ascendancy, signal, route) {
     chosen = id;
     let [x, y, r, k, n, st] = N[id];
     info.firstChild.src = G[k] || G.JewelFrameUnallocated;
-    info.querySelector("b").textContent = n;
+    info.querySelector("b").textContent = order.get(id) ? `#${order.get(id)} · ${n}` : n;
     info.querySelector("small").textContent =
       st.join("\n") || (r === 55 ? "Socket a jewel here." : "");
     later();
@@ -259,7 +260,7 @@ export async function mountTree(panel, kind, ascendancy, signal, route) {
     update();
   }
   function focusNode(id) {
-    select(id === pins[0] ? 1 : 2);
+    select(id === last ? 2 : 1);
     let [x, y] = N[id];
     cx = x;
     cy = y;
@@ -316,6 +317,7 @@ export async function mountTree(panel, kind, ascendancy, signal, route) {
   window.addEventListener("keydown", esc);
   buttons[0].onclick = home;
   pins.forEach((id, i) => {
+    buttons[i + 1].hidden = id === start || (!i && id === last);
     buttons[i + 1].onclick = () => focusNode(id);
     buttons[i + 1].textContent = (i ? "End · " : "") + N[id][4];
   });
@@ -397,7 +399,7 @@ export async function mountTree(panel, kind, ascendancy, signal, route) {
     let v = N[id];
     tip.replaceChildren();
     let name = document.createElement("strong");
-    name.textContent = v[4];
+    name.textContent = order.get(id) ? `#${order.get(id)} · ${v[4]}` : v[4];
     tip.append(name, document.createTextNode(v[5].join("\n")));
     tip.hidden = false;
     tip.style.left =

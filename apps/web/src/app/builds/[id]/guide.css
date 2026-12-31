@@ -966,3 +966,13 @@
 .relatedBuilds a,.poe-guide .pnotes a{color:#e7bf82}
 .poe-guide #stops{max-width:95%;overflow-x:auto}
 .poe-guide #stops button{white-space:nowrap}
+
+.poe-guide .treeStages{justify-content:flex-start;gap:10px 16px}
+.poe-guide .treeStages strong{margin-left:auto;color:#edc684;font-weight:500}
+.poe-guide .treeHint{font-size:12px;color:#aaaeb6;margin:8px 0 0;line-height:1.5}
+.poe-guide #stops button[hidden]{display:none}
+@media(max-width:680px){
+ .poe-guide .treeStages strong{margin-left:0}
+ .poe-guide .treeStages label:first-child{width:100%}
+ .poe-guide .treeStages select{max-width:55vw}
+}
