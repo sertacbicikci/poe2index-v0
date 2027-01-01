@@ -445,6 +445,8 @@ function Tree({build, step, author, level}: {level: number; build: BuildDefiniti
               build.class,
               build.ascendancy,
               ctrl.signal,
+              build.id,
+              level,
             ),
           )
           .then((stop) => {
@@ -467,34 +469,27 @@ function Tree({build, step, author, level}: {level: number; build: BuildDefiniti
       observer.disconnect();
       cleanup?.();
     };
-  }, [build.class, build.ascendancy]);
+  }, [build.class, build.ascendancy, build.id, level]);
   return (
     <section id="passive-tree">
       <h2>
         Passive tree <small>{author}</small>
-        <External href={build.sourceUrl.split("#")[0] + "#:~:text=Passive%20Tree"}>Open interactive tree</External>
+        <External href={build.sourceUrl.split("#")[0] + "#:~:text=Passive%20Tree"}>Author’s planner</External>
       </h2>
-      <div className="pcard" style={{padding:18}}>
-        <div className="treeStages" style={{paddingTop:0}}>
-          <label>Planner variant
-            <select value={index} onChange={e=>choose(Number(e.target.value))}>
-              {plan.tabs.map((name,i)=><option key={name} value={i}>{name}</option>)}
-            </select>
-          </label>
-          <strong aria-live="polite">{tab}</strong>
-        </div>
-        <p style={{marginTop:14}}>Open {author}’s planner and select <b>{tab}</b> under Passive Tree to see the exact nodes and weapon sets.</p>
-        <p className="treeHint">{plan.note}</p>
-        {cyclone && index >= 2 && <>
-          {tab === "Lvl 46-65" && <div className="treeStages" style={{paddingTop:0}} aria-label="Allocated points by set">
-            <b>Main 37</b><b style={{color:"#ff9494"}}>Set 1 · 16</b><b>Set 2 · 30</b><b style={{color:"#8fcaff"}}>Set 3 · 16</b>
-          </div>}
-          <p style={{marginTop:12}}><b style={{color:"#ff9494"}}>Red · Set 1</b> — Cyclone damage</p>
-          <p><b style={{color:"#8fcaff"}}>Blue · Set 3</b> — Parry with Greentusk, Engage and Gladiator’s Prowess</p>
+      <div className="treeStages" style={{padding:"0 0 10px"}}>
+        <strong style={{marginLeft:0}}>
+          {cyclone ? "Cyclone · Lv. 46–65 reference" : "PoE2Index example · Lv. " + level}
+        </strong>
+        {cyclone && <>
+          <span style={{color:"#ff879b"}}>● Set 1 · Damage</span>
+          <span style={{color:"#7ac6ff"}}>● Set 3 · Parry</span>
         </>}
       </div>
-      <details style={{marginTop:14}}>
-        <summary style={{cursor:"pointer",color:"#efc17c"}}>Explore {build.class} nodes · unallocated reference map</summary>
+      <p className="treeHint" style={{marginBottom:12}}>
+        {cyclone
+          ? "Traced from Ronarray’s Lv. 46–65 screenshot. Colours show visible branches only. For other stages and exact allocations, use the author’s planner."
+          : "Illustrative path for this build and level. Check the author’s planner for exact nodes and weapon sets."}
+      </p>
         <div id="panel" ref={ref} className="pcard" data-state={state}>
         <div id="scene">
           <canvas aria-label={build.class + " passive tree"} />
@@ -516,7 +511,7 @@ function Tree({build, step, author, level}: {level: number; build: BuildDefiniti
             <button aria-label="Reset tree">↺</button>
           </div>
           <div id="stops">
-            <button>{build.class}</button>
+            <button>{cyclone ? "All paths" : build.class}</button>
             <button />
             <button />
           </div>
@@ -530,7 +525,23 @@ function Tree({build, step, author, level}: {level: number; build: BuildDefiniti
           </div>
         </div>
       </div>
-      </details>
+      <div className="pcard" style={{padding:16,marginTop:14}}>
+        <div className="treeStages" style={{paddingTop:0}}>
+          <label>Author’s planner variant
+            <select value={index} onChange={e=>choose(Number(e.target.value))}>
+              {plan.tabs.map((name,i)=><option key={name} value={i}>{name}</option>)}
+            </select>
+          </label>
+          <External href={build.sourceUrl.split("#")[0] + "#:~:text=Passive%20Tree"}>Open {author}’s guide</External>
+        </div>
+        <p aria-live="polite" style={{marginTop:12}}>Select <b>{tab}</b> under Passive Tree in the guide.</p>
+        <p className="treeHint">{plan.note}</p>
+        {cyclone && tab === "Lvl 46-65" &&
+          <div className="treeStages" style={{paddingTop:0}} aria-label="Allocated points by set">
+            <b>Main 37</b><b style={{color:"#ff9494"}}>Set 1 · 16</b><b>Set 2 · 30</b><b style={{color:"#8fcaff"}}>Set 3 · 16</b>
+          </div>}
+        {cyclone && index >= 2 && <p style={{marginTop:12}}>Use Cyclone in Set 1 and Greentusk, Engage and Gladiator’s Prowess in Set 3.</p>}
+      </div>
     </section>
   );
 }

@@ -1,6 +1,8 @@
-// Coordinates and artwork from PoB Community and PoE2DB. The highlighted
-// map is unallocated. Only the source planner supplies build paths.
-export async function mountTree(panel, kind, ascendancy, signal) {
+import examples from "./allocations.json";
+import cycloneTrace from "./cyclone-46-65.json";
+
+// The trace records visible line colours, not pathing order or hidden set 2 nodes.
+export async function mountTree(panel, kind, ascendancy, signal, buildId, level) {
   const root = "/guides/tree/";
   const get = async (name) => {
     const res = await fetch(root + name + ".json", { signal });
@@ -15,9 +17,17 @@ export async function mountTree(panel, kind, ascendancy, signal) {
       ...Array.from({ length: 7 }, (_, i) => "icons-" + i),
     ].map(get),
   );
-  const [start] = routes[kind],
-    R = [start],
-    G = Object.assign({}, ...sheets);
+  const [start] = routes[kind];
+  const traced = buildId === "ronarray-cyclone-master-at-arms";
+  const { gold, red, blue } = cycloneTrace;
+  const estimatedBonus = [7,13,20,29,34,40,45,50,54,59,62,65].filter(x => x <= level).length * 2;
+  const R = traced ? [...gold, ...red, ...blue] : examples[buildId].slice(0, level + estimatedBonus);
+  const colours = new Map();
+  if (traced) {
+    for (const id of red) colours.set(id, "red");
+    for (const id of blue) colours.set(id, "blue");
+  }
+  const G = Object.assign({}, ...sheets);
   const portrait = ascendancy === "Leveling guide" ? kind : ascendancy;
   G.portrait =
     ascendancy === "Invoker"
@@ -33,8 +43,8 @@ export async function mountTree(panel, kind, ascendancy, signal) {
   N[start][2] = 80;
   N[start][3] = "portrait";
   N[start][4] = kind;
-  const last = R.at(-1);
-  const pins = [
+  const last = traced ? gold.at(-1) : R.at(-1);
+  const pins = traced ? ["51867", "33400"] : [
     R.slice(1, -1)
       .reverse()
       .find((id) => N[id][2] === 49 || N[id][2] === 69) ||
@@ -42,14 +52,17 @@ export async function mountTree(panel, kind, ascendancy, signal) {
     last,
   ];
   panel.dataset.nodes = R.join(",");
-  const order = new Map(R.map((id, i) => [id, i]));
+  function title(id, name) {
+    if (colours.has(id)) return (colours.get(id) === "red" ? "Set 1 · " : "Set 3 · ") + name;
+    return name;
+  }
   const xs = R.map((id) => N[id][0]),
     ys = R.map((id) => N[id][1]);
   const fit = () =>
     Math.max(
-      6500,
+      2400,
       Math.max(...xs) - Math.min(...xs) + 1150,
-      ((Math.max(...ys) - Math.min(...ys) + 1600) * W) / H,
+      ((Math.max(...ys) - Math.min(...ys) + 2750) * W) / H,
     );
   const map = panel.querySelector("canvas"),
     info = panel.querySelector("#info"),
@@ -77,7 +90,12 @@ export async function mountTree(panel, kind, ascendancy, signal) {
     Object.entries(G).map(async ([k, url]) => {
       const a = (I[k] = new Image());
       a.src = url;
-      await a.decode();
+      // A single missing portrait or icon must not hide the entire tree.
+      try {
+        await a.decode();
+      } catch {
+        delete I[k];
+      }
     }),
   );
   if (signal.aborted) return;
@@ -85,7 +103,7 @@ export async function mountTree(panel, kind, ascendancy, signal) {
     N[a],
     N[b],
     new Path2D(d),
-    active.has(a) && active.has(b),
+    active.has(a) && active.has(b) ? colours.get(a) || colours.get(b) || "gold" : "off",
   ]);
   const noise = document.createElement("canvas");
   noise.width = noise.height = 384;
@@ -150,11 +168,11 @@ export async function mountTree(panel, kind, ascendancy, signal) {
       if (r === 69) pic("PSGroupBackground2", x, y, 610, 0.94);
       else if (r === 49 && !e) pic("PSGroupBackground1", x, y, 310, 0.66);
     }
-    let off = new Path2D(),
-      on = new Path2D();
+    const paths = { off: new Path2D(), gold: new Path2D(), red: new Path2D(), blue: new Path2D() };
+    const {off} = paths;
     for (const [a, b, d, lit] of links) {
       if (!visible(a[0], a[1], 1400) && !visible(b[0], b[1], 1400)) continue;
-      (lit ? on : off).addPath(d);
+      paths[lit].addPath(d);
     }
     function stroke(d, width, c) {
       ctx.lineWidth = Math.max(width, 0.6 / z);
@@ -167,12 +185,17 @@ export async function mountTree(panel, kind, ascendancy, signal) {
     stroke(off, 16, "#827153");
     stroke(off, 10, "#28241c");
     stroke(off, 3, "#433c2e");
-    ctx.shadowBlur = 6 * p;
-    ctx.shadowColor = "#ff9b2a";
-    stroke(on, 20, "#885627");
-    stroke(on, 11, "#ffbd4c");
-    ctx.shadowBlur = 0;
-    stroke(on, 5, "#fff1b5");
+    for (const [key, accent, core] of [
+      ["gold", "#ffb948", "#fff3b4"],
+      ["red", "#ff315e", "#ff91a8"],
+      ["blue", "#198eff", "#89daff"],
+    ]) {
+      ctx.shadowBlur = 5 * p;
+      ctx.shadowColor = accent;
+      stroke(paths[key], Math.max(16, 2 / z), accent);
+      ctx.shadowBlur = 0;
+      stroke(paths[key], Math.max(6, 0.85 / z), core);
+    }
     for (let [i, [x, y, r, k, n, st, e, custom]] of visibleNodes) {
       const lit = active.has(i),
         hot = hover === i || chosen === i;
@@ -224,8 +247,8 @@ export async function mountTree(panel, kind, ascendancy, signal) {
       }
       pic(frame, x, y, size, lit || hot ? 1 : 0.94);
       if (r === 41) pic(k, x, y, size * 0.78, hot ? 1 : 0.86);
-      if (hot) {
-        ctx.strokeStyle = "#ffe19a";
+      if (hot || colours.has(i)) {
+        ctx.strokeStyle = hot ? "#ffe19a" : colours.get(i) === "red" ? "#ff5073" : "#50baff";
         ctx.lineWidth = 2 / z;
         ctx.beginPath();
         ctx.arc(x, y, size * 0.55, 0, Math.PI * 2);
@@ -242,7 +265,7 @@ export async function mountTree(panel, kind, ascendancy, signal) {
     chosen = id;
     let [x, y, r, k, n, st] = N[id];
     info.firstChild.src = G[k] || G.JewelFrameUnallocated;
-    info.querySelector("b").textContent = order.get(id) ? `#${order.get(id)} · ${n}` : n;
+    info.querySelector("b").textContent = title(id, n);
     info.querySelector("small").textContent =
       st.join("\n") || (r === 55 ? "Socket a jewel here." : "");
     later();
@@ -260,7 +283,7 @@ export async function mountTree(panel, kind, ascendancy, signal) {
     update();
   }
   function focusNode(id) {
-    select(id === last ? 2 : 1);
+    select(pins.indexOf(id) + 1);
     let [x, y] = N[id];
     cx = x;
     cy = y;
@@ -319,7 +342,7 @@ export async function mountTree(panel, kind, ascendancy, signal) {
   pins.forEach((id, i) => {
     buttons[i + 1].hidden = id === start || (!i && id === last);
     buttons[i + 1].onclick = () => focusNode(id);
-    buttons[i + 1].textContent = (i ? "End · " : "") + N[id][4];
+    buttons[i + 1].textContent = traced ? (i ? "Set 3" : "Set 1") : N[id][4];
   });
   const controls = panel.querySelectorAll("#zoom button");
   controls[0].onclick = () => zoom(0.76);
@@ -399,7 +422,7 @@ export async function mountTree(panel, kind, ascendancy, signal) {
     let v = N[id];
     tip.replaceChildren();
     let name = document.createElement("strong");
-    name.textContent = order.get(id) ? `#${order.get(id)} · ${v[4]}` : v[4];
+    name.textContent = title(id, v[4]);
     tip.append(name, document.createTextNode(v[5].join("\n")));
     tip.hidden = false;
     tip.style.left =
