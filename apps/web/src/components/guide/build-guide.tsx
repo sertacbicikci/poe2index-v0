@@ -691,6 +691,10 @@ export function BuildGuide({
         <label>Character level
           <select value={level} onChange={e=>{
             const value = Number(e.target.value);
+            if (build.id === "ronarray-cyclone-master-at-arms" && value > 65) {
+              select(5, value);
+              return;
+            }
             const next = stages.findIndex(s => (s.treeLevel ?? 100) >= value);
             select(next < 0 ? stages.length - 1 : next, value);
           }}>
