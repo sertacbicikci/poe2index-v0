@@ -1,0 +1,238 @@
+{
+  "fubgun-lightning-arrow-endgame": {
+    "tabs": [
+      "Early",
+      "midgame",
+      "Hybrid",
+      "Endgame",
+      "Uber Endgame"
+    ],
+    "defaults": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "note": "Meet gem and equipment requirements first. Put spare attribute points into Dexterity."
+  },
+  "ronarray-whirling-martial-artist": {
+    "tabs": [
+      "Lvl 1-23",
+      "23+ Unarmed",
+      "Act 3-6",
+      "Campaign End / Early Maps",
+      "Early Endgame",
+      "Mid Endgame (CI)",
+      "Uber Full Screen AOE"
+    ],
+    "defaults": [
+      0,
+      0,
+      1,
+      3,
+      4,
+      5
+    ],
+    "note": "If damage falls behind, consider moving points from Resolute Reach into damage before expanding area of effect."
+  },
+  "fubgun-lightning-arrow-leveling": {
+    "tabs": [
+      "lvl 1-14",
+      "lvl 15-27",
+      "lvl 28-40",
+      "lvl 40-52",
+      "lvl 53+"
+    ],
+    "defaults": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "note": "Meet gem and equipment requirements first. Put spare attribute points into Dexterity."
+  },
+  "deadrabb1t-ed-contagion-lich": {
+    "tabs": [
+      "ACT 1",
+      "ACT 2",
+      "ACT 3",
+      "ACT 4 - Endgame",
+      "EARLY ENDGAME",
+      "ENDGAME (LOW LIFE)"
+    ],
+    "defaults": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "note": "Start with damage from Potent Incantation and Lingering Horror. Once your gear provides Energy Shield, check Melding and Heavy Buffer."
+  },
+  "animeprincess-spark-comet-stormweaver": {
+    "tabs": [
+      "Act 1",
+      "Act 2",
+      "Act 3",
+      "Act 4",
+      "Act 5",
+      "Act 6",
+      "Endgame - Spark Swap",
+      "Endgame - CoA Comet"
+    ],
+    "defaults": [
+      0,
+      1,
+      2,
+      3,
+      6,
+      7
+    ],
+    "note": "Acts 4, 5 and 6 each have their own tree. Switch from Spark to Comet when you change your trigger setup."
+  },
+  "ronarray-cyclone-master-at-arms": {
+    "tabs": [
+      "Lvl 1-23",
+      "Lvl 23-46",
+      "Lvl 46-65",
+      "Early Endgame",
+      "Endgame",
+      "Late Endgame (Full screen)",
+      "Speed (NO JEWEL)",
+      "Speed (High-end)"
+    ],
+    "defaults": [
+      0,
+      0,
+      1,
+      1,
+      2,
+      3,
+      6
+    ],
+    "note": "For Cyclone, check the weapon set on each skill before allocating its matching passives."
+  },
+  "deadrabb1t-ed-contagion-infernalist": {
+    "tabs": [
+      "ACT 1",
+      "ACT 2",
+      "ACT 3",
+      "ACT 4-6",
+      "Early Endgame",
+      "Endgame"
+    ],
+    "defaults": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "note": "Use the Infernalist tree for Blackflame. The Lich version has a separate progression."
+  },
+  "screamheart-shadow-daggers": {
+    "tabs": [
+      "Start Here",
+      "Lvl 22-32",
+      "Lvl 33-40",
+      "Lvl 41-Maps",
+      "Maps",
+      "Budget Overkill",
+      "Overkill (Un-tested)"
+    ],
+    "defaults": [
+      0,
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "note": "Prioritise early damage and attribute requirements. The author marks the final Overkill setup as untested."
+  },
+  "fubgun-shadow-leveling": {
+    "tabs": [
+      "lvl 1-5",
+      "lvl 6-14",
+      "lvl 15-30",
+      "lvl 31-51",
+      "lvl 52+"
+    ],
+    "defaults": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "note": "Meet gem and equipment requirements first. Put spare attribute points into Dexterity."
+  },
+  "fgkorbyn-eviscerate-duelist": {
+    "tabs": [
+      "Act 1",
+      "Act 2",
+      "Act 3",
+      "Act 4",
+      "Act 5 / 6",
+      "Campaign Eviscerate Swap",
+      "Early Endgame (Pre Eviscerate)",
+      "Endgame Eviscerate Swap",
+      "Eviscerate Mid Investment",
+      "Eviscerate High Investment",
+      "Current Character"
+    ],
+    "defaults": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      7,
+      9
+    ],
+    "note": "Choose the swap tree only after switching to Eviscerate. A separate early endgame option covers the pre-swap setup."
+  },
+  "ice-strike-invoker": {
+    "tabs": [
+      "ACT 1",
+      "ACT 2",
+      "ACT 3",
+      "LVL 90"
+    ],
+    "defaults": [
+      0,
+      1,
+      1,
+      2,
+      2
+    ],
+    "note": "Choose your current act. The final tree is a level 90 target."
+  },
+  "sandblast-master-at-arms": {
+    "tabs": [
+      "Endgame",
+      "Temporalis"
+    ],
+    "defaults": [
+      0,
+      1
+    ],
+    "note": "Match the weapon sets on your skill gems to the sets in the passive planner."
+  },
+  "spark-comet-endgame": {
+    "tabs": [
+      "Budget Endgame",
+      "High Investment",
+      "Fully Minmaxed"
+    ],
+    "defaults": [
+      0,
+      1,
+      2
+    ],
+    "note": "Choose the tree that matches your gear investment. Check the trigger setup before changing passives."
+  }
+}

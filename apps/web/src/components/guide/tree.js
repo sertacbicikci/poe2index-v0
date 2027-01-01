@@ -1,6 +1,6 @@
 // Coordinates and artwork from PoB Community and PoE2DB. The highlighted
-// paths are illustrative class routes, independent of the original authors.
-export async function mountTree(panel, kind, ascendancy, signal, route) {
+// map is unallocated. Only the source planner supplies build paths.
+export async function mountTree(panel, kind, ascendancy, signal) {
   const root = "/guides/tree/";
   const get = async (name) => {
     const res = await fetch(root + name + ".json", { signal });
@@ -15,8 +15,8 @@ export async function mountTree(panel, kind, ascendancy, signal, route) {
       ...Array.from({ length: 7 }, (_, i) => "icons-" + i),
     ].map(get),
   );
-  const [start, fallback] = routes[kind],
-    R = route?.length ? route : fallback,
+  const [start] = routes[kind],
+    R = [start],
     G = Object.assign({}, ...sheets);
   const portrait = ascendancy === "Leveling guide" ? kind : ascendancy;
   G.portrait =
@@ -47,7 +47,7 @@ export async function mountTree(panel, kind, ascendancy, signal, route) {
     ys = R.map((id) => N[id][1]);
   const fit = () =>
     Math.max(
-      2200,
+      6500,
       Math.max(...xs) - Math.min(...xs) + 1150,
       ((Math.max(...ys) - Math.min(...ys) + 1600) * W) / H,
     );
