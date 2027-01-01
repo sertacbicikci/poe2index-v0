@@ -7,5 +7,5 @@ export default async function Page({ searchParams }: { searchParams: Promise<{ s
 
 import { seo } from "@/lib/seo";
 export async function generateMetadata({searchParams}: {searchParams: Promise<{saved?: string}>}) {
-  return seo("/builds", "PoE 2 Builds – Classes, Skills & Gear", "Browse Path of Exile 2 builds by class and ascendancy. Compare core skills and equipment, then save your favorites.", (await searchParams).saved !== "1");
+  return seo("/builds", "PoE 2 Builds – Leveling & Endgame Guides", "Find a Path of Exile 2 build by class or skill. Compare gear, support gems and passive trees for campaign leveling, early maps and endgame.", (await searchParams).saved !== "1");
 }

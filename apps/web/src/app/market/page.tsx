@@ -27,6 +27,7 @@ export default async function Page({
             paddingBlock: 24,
           }}
         >
+          <Link className="gold" prefetch={false} href="/prices">All items &amp; currency pairs →</Link>
           {(view === "uniques"
             ? ["Headhunter", "Indigon", "Astramentis"]
             : ["Divine to Exalted", "Mirror to Divine", "Divine to Chaos"]
