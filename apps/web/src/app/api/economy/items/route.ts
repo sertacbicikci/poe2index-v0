@@ -1,3 +1,5 @@
+import { marketCache } from "@/lib/market-cache";
+
 interface LeagueReply { id: string; name: string; }
 interface EconomyItemLine {
   id: number;
@@ -32,26 +34,31 @@ async function getCurrentLeague(): Promise<string | null> {
   return leagues.find((league) => !/standard|hardcore|ssf/i.test(league.id))?.id ?? null;
 }
 
+const headers = { Accept: "application/json", "User-Agent": "PoE2-Companion-Hub/0.1 (economy lookup)" };
+
+const readCategory = marketCache("unique-category", async (league: string, type: string) => {
+  const url = `${baseUrl}/stash/current/item/overview?${new URLSearchParams({ league, type })}`;
+  // Cache the mapped rows only. Throw on upstream errors so a stale entry survives.
+  const response = await fetch(url, { headers, cache: "no-store", signal: AbortSignal.timeout(12000) });
+  if (!response.ok) throw Error(`Market returned HTTP ${response.status}`);
+  const data = await response.json() as ItemReply;
+  if (!data.lines?.length) throw Error("Empty market category");
+  return data.lines.map(line => ({
+    id: line.id, name: line.name, base: line.baseType, slot: line.category?.replace(/\[([^|\]]+\|)?([^\]]+)\]/g,"$2") || type,
+    price: line.primaryValue, primaryValue: line.primaryValue, count: line.listingCount ?? 0, icon: line.icon,
+    variant: [line.variant, line.corrupted && "Corrupted"].filter(Boolean).join(" · "),
+    mods: line.explicitModifiers?.flatMap(m=>m.statIds??[])??[], series: line.sparkLine?.data??[], type
+  }));
+});
+
 export async function GET(request: Request) {
   const requested = new URL(request.url).searchParams.get("league");
   try {
     const league = requested?.trim() || await getCurrentLeague();
     if (!league) return Response.json({ error: "No active PoE2 league was found." }, { status: 502 });
 
-    const headers = { Accept: "application/json", "User-Agent": "PoE2-Companion-Hub/0.1 (economy lookup)" };
     const [categoryReplies, exchangeReply] = await Promise.all([
-      Promise.all(categories.map(async (type) => {
-        const url = `${baseUrl}/stash/current/item/overview?${new URLSearchParams({ league, type })}`;
-        const response = await fetch(url, { headers, next: { revalidate: 300 },signal:AbortSignal.timeout(12000) }).catch(()=>null);
-        if (!response?.ok) return [];
-        const data = await response.json() as ItemReply;
-        return (data.lines ?? []).map(line => ({
-          id: line.id, name: line.name, base: line.baseType, slot: line.category?.replace(/\[([^|\]]+\|)?([^\]]+)\]/g,"$2") || type,
-          price: line.primaryValue, primaryValue: line.primaryValue, count: line.listingCount ?? 0, icon: line.icon,
-          variant: [line.variant, line.corrupted && "Corrupted"].filter(Boolean).join(" · "),
-          mods: line.explicitModifiers?.flatMap(m=>m.statIds??[])??[], series: line.sparkLine?.data??[], type
-        }));
-      })),
+      Promise.all(categories.map(type => readCategory(league, type).catch(() => []))),
       fetch(`${baseUrl}/exchange/current/overview?${new URLSearchParams({ league, type: "Currency" })}`, { headers, next: { revalidate: 300 } })
         .then(async (response) => response.ok ? await response.json() as ExchangeReply : null)
         .catch(() => null),

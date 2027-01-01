@@ -1,10 +1,11 @@
 import { cache } from "react";
-import { unstable_cache } from "next/cache";
+import { marketCache } from "./market-cache";
 import { GET } from "@/app/api/economy/items/route";
 import type { Item, Rate } from "@/components/prices";
 import { slug } from "./slug";
 
-const read = unstable_cache(
+const read = marketCache(
+  "public-catalog",
   async () => {
     const response = await GET(
       new Request("https://www.poe2index.com/api/economy/items"),
@@ -18,8 +19,6 @@ const read = unstable_cache(
     };
     return feed;
   },
-  ["public-catalog-v1"],
-  { revalidate: 300 },
 );
 export const catalog = cache(async () => {
   const feed = await read();
