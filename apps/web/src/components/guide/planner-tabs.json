@@ -1,237 +1,810 @@
 {
   "fubgun-lightning-arrow-endgame": {
-    "tabs": [
-      "Early",
-      "midgame",
-      "Hybrid",
-      "Endgame",
-      "Uber Endgame"
+    "route": [
+      [
+        65,
+        0
+      ],
+      [
+        71,
+        1
+      ],
+      [
+        81,
+        2
+      ],
+      [
+        91,
+        3
+      ]
     ],
-    "defaults": [
-      0,
-      1,
-      2,
-      4
+    "variants": [
+      {
+        "label": "Early",
+        "sourceId": "2",
+        "example": 0,
+        "level": 70
+      },
+      {
+        "label": "midgame",
+        "sourceId": "3",
+        "example": 1,
+        "level": 80
+      },
+      {
+        "label": "Hybrid Endgame",
+        "sourceId": "1",
+        "example": 2,
+        "level": 90
+      },
+      {
+        "label": "Uber Endgame",
+        "sourceId": "4",
+        "example": 3,
+        "level": 96
+      }
     ],
     "note": "Meet gem and equipment requirements first. Put spare attribute points into Dexterity."
   },
   "ronarray-whirling-martial-artist": {
-    "tabs": [
-      "Lvl 1-23",
-      "23+ Unarmed",
-      "Act 3-6",
-      "Campaign End / Early Maps",
-      "Early Endgame",
-      "Mid Endgame (CI)",
-      "Uber Full Screen AOE"
+    "route": [
+      [
+        1,
+        1
+      ],
+      [
+        23,
+        2
+      ],
+      [
+        32,
+        3
+      ],
+      [
+        61,
+        4
+      ],
+      [
+        66,
+        5
+      ],
+      [
+        81,
+        6
+      ]
     ],
-    "defaults": [
-      0,
-      0,
-      1,
-      3,
-      4,
-      5
+    "variants": [
+      {
+        "label": "Uber Full Screen AOE",
+        "sourceId": "e3a54b71-1129-4e9d-b230-e5458863b578",
+        "example": 5,
+        "level": 98,
+        "tip": "Expand Whirling Assault’s area once damage is comfortable."
+      },
+      {
+        "label": "Lvl 1-23",
+        "sourceId": "default-variant",
+        "example": 0,
+        "level": 10,
+        "tip": "Start with Glacial Cascade and Frozen Locus. Keep a quarterstaff until the unarmed switch."
+      },
+      {
+        "label": "23+ Unarmed",
+        "sourceId": "1",
+        "example": 2,
+        "level": 23,
+        "tip": "Allocate Hollow Palm Technique before switching to unarmed Storm Wave."
+      },
+      {
+        "label": "Act 3-6",
+        "sourceId": "2",
+        "example": 2,
+        "level": 45,
+        "tip": "Use Storm Wave unarmed through the campaign. Check Hollow Palm Technique and your glove damage."
+      },
+      {
+        "label": "Campaign End / Early Maps",
+        "sourceId": "621ff37e-fab2-433e-953f-6fe55d3dd36c",
+        "example": 3,
+        "level": 65,
+        "tip": "Switch to Whirling Assault when the staff and charge setup are ready."
+      },
+      {
+        "label": "Early Endgame",
+        "sourceId": "88b14de9-4eb8-4f20-a507-5c5beb2aa5dd",
+        "example": 4,
+        "level": 72
+      },
+      {
+        "label": "Mid Endgame (CI)",
+        "sourceId": "3",
+        "example": 5,
+        "level": 90,
+        "tip": "Review your Energy Shield pool before taking Chaos Inoculation."
+      }
     ],
     "note": "If damage falls behind, consider moving points from Resolute Reach into damage before expanding area of effect."
   },
   "fubgun-lightning-arrow-leveling": {
-    "tabs": [
-      "lvl 1-14",
-      "lvl 15-27",
-      "lvl 28-40",
-      "lvl 40-52",
-      "lvl 53+"
+    "route": [
+      [
+        1,
+        0
+      ],
+      [
+        15,
+        1
+      ],
+      [
+        28,
+        2
+      ],
+      [
+        40,
+        3
+      ],
+      [
+        53,
+        4
+      ]
     ],
-    "defaults": [
-      0,
-      1,
-      2,
-      3,
-      4
+    "variants": [
+      {
+        "label": "lvl 1-14",
+        "example": 0,
+        "level": 14
+      },
+      {
+        "label": "lvl 15-27",
+        "example": 1,
+        "level": 27
+      },
+      {
+        "label": "lvl 28-40",
+        "example": 2,
+        "level": 39
+      },
+      {
+        "label": "lvl 40-52",
+        "example": 3,
+        "level": 52
+      },
+      {
+        "label": "lvl 53+",
+        "example": 4,
+        "level": 65
+      }
     ],
     "note": "Meet gem and equipment requirements first. Put spare attribute points into Dexterity."
   },
   "deadrabb1t-ed-contagion-lich": {
-    "tabs": [
-      "ACT 1",
-      "ACT 2",
-      "ACT 3",
-      "ACT 4 - Endgame",
-      "EARLY ENDGAME",
-      "ENDGAME (LOW LIFE)"
+    "route": [
+      [
+        1,
+        0
+      ],
+      [
+        16,
+        1
+      ],
+      [
+        31,
+        2
+      ],
+      [
+        41,
+        3
+      ],
+      [
+        66,
+        4
+      ],
+      [
+        81,
+        5
+      ]
     ],
-    "defaults": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5
+    "variants": [
+      {
+        "label": "ACT 1",
+        "sourceId": "1",
+        "example": 0,
+        "level": 15
+      },
+      {
+        "label": "ACT 2",
+        "sourceId": "2",
+        "example": 1,
+        "level": 30
+      },
+      {
+        "label": "ACT 3",
+        "sourceId": "3",
+        "example": 2,
+        "level": 40
+      },
+      {
+        "label": "ACT 4 - Endgame",
+        "sourceId": "4",
+        "example": 3,
+        "level": 65
+      },
+      {
+        "label": "EARLY ENDGAME",
+        "sourceId": "default-variant",
+        "example": 4,
+        "level": 72
+      },
+      {
+        "label": "ENDGAME (LOW LIFE)",
+        "sourceId": "1bde2724-6aae-4e79-8e8b-fab71ebdb04e",
+        "example": 5,
+        "level": 92
+      }
     ],
     "note": "Start with damage from Potent Incantation and Lingering Horror. Once your gear provides Energy Shield, check Melding and Heavy Buffer."
   },
   "animeprincess-spark-comet-stormweaver": {
-    "tabs": [
-      "Act 1",
-      "Act 2",
-      "Act 3",
-      "Act 4",
-      "Act 5",
-      "Act 6",
-      "Endgame - Spark Swap",
-      "Endgame - CoA Comet"
+    "route": [
+      [
+        1,
+        0
+      ],
+      [
+        16,
+        1
+      ],
+      [
+        31,
+        2
+      ],
+      [
+        41,
+        3
+      ],
+      [
+        49,
+        4
+      ],
+      [
+        57,
+        5
+      ],
+      [
+        66,
+        6
+      ],
+      [
+        81,
+        7
+      ]
     ],
-    "defaults": [
-      0,
-      1,
-      2,
-      3,
-      6,
-      7
+    "variants": [
+      {
+        "label": "Act 1",
+        "example": 0,
+        "level": 15
+      },
+      {
+        "label": "Act 2",
+        "example": 1,
+        "level": 30
+      },
+      {
+        "label": "Act 3",
+        "example": 2,
+        "level": 40
+      },
+      {
+        "label": "Act 4",
+        "example": 3,
+        "level": 48,
+        "tip": "Continue using Ember Fusillade and Orb of Storms. Check Act 4 supports."
+      },
+      {
+        "label": "Act 5",
+        "example": 3,
+        "level": 56,
+        "tip": "Review the Act 5 passive route before spending new points."
+      },
+      {
+        "label": "Act 6",
+        "example": 3,
+        "level": 65,
+        "tip": "Finish the campaign and check your gear before the Spark swap."
+      },
+      {
+        "label": "Endgame - Spark Swap",
+        "example": 4,
+        "level": 75
+      },
+      {
+        "label": "Endgame - CoA Comet",
+        "example": 5,
+        "level": 92
+      }
     ],
     "note": "Acts 4, 5 and 6 each have their own tree. Switch from Spark to Comet when you change your trigger setup."
   },
   "ronarray-cyclone-master-at-arms": {
-    "tabs": [
-      "Lvl 1-23",
-      "Lvl 23-46",
-      "Lvl 46-65",
-      "Early Endgame",
-      "Endgame",
-      "Late Endgame (Full screen)",
-      "Speed (NO JEWEL)",
-      "Speed (High-end)"
+    "route": [
+      [
+        1,
+        2
+      ],
+      [
+        23,
+        3
+      ],
+      [
+        46,
+        4
+      ],
+      [
+        66,
+        5
+      ],
+      [
+        81,
+        6
+      ],
+      [
+        91,
+        7
+      ]
     ],
-    "defaults": [
-      0,
-      0,
-      1,
-      1,
-      2,
-      3,
-      6
+    "variants": [
+      {
+        "label": "Speed (NO JEWEL)",
+        "sourceId": "ecba7775-5ba4-41fa-8783-b820f34135a8",
+        "example": 6,
+        "level": 95
+      },
+      {
+        "label": "Speed (High-end)",
+        "sourceId": "74ffcc17-0c04-4303-8960-31e9c8d9689e",
+        "example": 6,
+        "level": 98,
+        "tip": "High-end Speed uses a different jewel setup. Open the variant to check the jewels, links and Blood Magic source."
+      },
+      {
+        "label": "Lvl 1-23",
+        "sourceId": "default-variant",
+        "example": 0,
+        "level": 10
+      },
+      {
+        "label": "Lvl 23-46",
+        "sourceId": "5",
+        "example": 2,
+        "level": 23,
+        "tip": "Use Charged Slash and Bloodied Blade until Wake of Destruction and Hiltless are ready."
+      },
+      {
+        "label": "Lvl 46-65",
+        "sourceId": "6",
+        "example": 4,
+        "level": 65
+      },
+      {
+        "label": "Early Endgame",
+        "sourceId": "7",
+        "example": 5,
+        "level": 72
+      },
+      {
+        "label": "Endgame",
+        "sourceId": "3",
+        "example": 5,
+        "level": 85,
+        "tip": "Use a high physical damage sword for Cyclone and dual wield in Set 3 for Gladiator’s Prowess."
+      },
+      {
+        "label": "Late Endgame (Full screen)",
+        "sourceId": "e06252b3-655f-447d-bcb0-4f59b7504cef",
+        "example": 5,
+        "level": 93,
+        "tip": "Scale area of effect. Check Berek’s Grip for Shocked Ground if you replace Wake of Destruction."
+      },
+      {
+        "label": "My Character Ninja Link",
+        "sourceId": "8",
+        "example": null,
+        "level": 100,
+        "tip": "View Ronarray’s character link in the guide. This is a character snapshot."
+      }
     ],
     "note": "For Cyclone, check the weapon set on each skill before allocating its matching passives."
   },
   "deadrabb1t-ed-contagion-infernalist": {
-    "tabs": [
-      "ACT 1",
-      "ACT 2",
-      "ACT 3",
-      "ACT 4-6",
-      "Early Endgame",
-      "Endgame"
+    "route": [
+      [
+        1,
+        0
+      ],
+      [
+        16,
+        1
+      ],
+      [
+        31,
+        2
+      ],
+      [
+        41,
+        3
+      ],
+      [
+        66,
+        4
+      ],
+      [
+        81,
+        5
+      ]
     ],
-    "defaults": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      5
+    "variants": [
+      {
+        "label": "ACT 1",
+        "sourceId": "default-variant",
+        "example": 0,
+        "level": 15
+      },
+      {
+        "label": "ACT 2",
+        "sourceId": "1",
+        "example": 1,
+        "level": 30
+      },
+      {
+        "label": "ACT 3",
+        "sourceId": "2",
+        "example": 2,
+        "level": 40
+      },
+      {
+        "label": "ACT 4-6",
+        "sourceId": "3",
+        "example": 3,
+        "level": 65
+      },
+      {
+        "label": "Early Endgame",
+        "sourceId": "2eac0fbe-fcb9-4ccc-ad10-c1e2a821af7a",
+        "example": 4,
+        "level": 72
+      },
+      {
+        "label": "Endgame",
+        "sourceId": "a4ba38a3-cf5c-4ea5-87a6-dfe5336eeffa",
+        "example": 5,
+        "level": 92
+      }
     ],
     "note": "Use the Infernalist tree for Blackflame. The Lich version has a separate progression."
   },
   "screamheart-shadow-daggers": {
-    "tabs": [
-      "Start Here",
-      "Lvl 22-32",
-      "Lvl 33-40",
-      "Lvl 41-Maps",
-      "Maps",
-      "Budget Overkill",
-      "Overkill (Un-tested)"
+    "route": [
+      [
+        1,
+        0
+      ],
+      [
+        22,
+        1
+      ],
+      [
+        33,
+        2
+      ],
+      [
+        41,
+        3
+      ],
+      [
+        66,
+        4
+      ]
     ],
-    "defaults": [
-      0,
-      0,
-      1,
-      2,
-      3,
-      4
+    "variants": [
+      {
+        "label": "🔰Start Here",
+        "example": 0,
+        "level": 10
+      },
+      {
+        "label": "🔰Lvl 22-32",
+        "example": 2,
+        "level": 32
+      },
+      {
+        "label": "🔰Lvl 33-40",
+        "example": 3,
+        "level": 40
+      },
+      {
+        "label": "🔰Lvl 41-Maps",
+        "example": 4,
+        "level": 65
+      },
+      {
+        "label": "⭐Maps",
+        "example": 5,
+        "level": 82
+      },
+      {
+        "label": "💀Budget Overkill",
+        "example": 5,
+        "level": 90,
+        "tip": "Compare the budget gem priorities with your mapping setup before investing."
+      },
+      {
+        "label": "💀Overkill (Un-tested)",
+        "example": 5,
+        "level": 96,
+        "tip": "The author marks this variant as untested. Check the full setup before buying gear."
+      }
     ],
     "note": "Prioritise early damage and attribute requirements. The author marks the final Overkill setup as untested."
   },
   "fubgun-shadow-leveling": {
-    "tabs": [
-      "lvl 1-5",
-      "lvl 6-14",
-      "lvl 15-30",
-      "lvl 31-51",
-      "lvl 52+"
+    "route": [
+      [
+        1,
+        0
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        15,
+        2
+      ],
+      [
+        31,
+        3
+      ],
+      [
+        52,
+        4
+      ]
     ],
-    "defaults": [
-      0,
-      1,
-      2,
-      3,
-      4
+    "variants": [
+      {
+        "label": "lvl 1-5",
+        "sourceId": "default-variant",
+        "example": 0,
+        "level": 5
+      },
+      {
+        "label": "lvl 6-14",
+        "sourceId": "1",
+        "example": 1,
+        "level": 14
+      },
+      {
+        "label": "lvl 15-30",
+        "sourceId": "2",
+        "example": 2,
+        "level": 30
+      },
+      {
+        "label": "lvl 31-51",
+        "sourceId": "3",
+        "example": 3,
+        "level": 51
+      },
+      {
+        "label": "lvl 52+",
+        "sourceId": "5",
+        "example": 4,
+        "level": 65
+      }
     ],
     "note": "Meet gem and equipment requirements first. Put spare attribute points into Dexterity."
   },
   "fgkorbyn-eviscerate-duelist": {
-    "tabs": [
-      "Act 1",
-      "Act 2",
-      "Act 3",
-      "Act 4",
-      "Act 5 / 6",
-      "Campaign Eviscerate Swap",
-      "Early Endgame (Pre Eviscerate)",
-      "Endgame Eviscerate Swap",
-      "Eviscerate Mid Investment",
-      "Eviscerate High Investment",
-      "Current Character"
+    "route": [
+      [
+        1,
+        0
+      ],
+      [
+        23,
+        1
+      ],
+      [
+        31,
+        2
+      ],
+      [
+        41,
+        3
+      ],
+      [
+        51,
+        4
+      ],
+      [
+        66,
+        6
+      ]
     ],
-    "defaults": [
-      0,
-      1,
-      2,
-      3,
-      5,
-      7,
-      9
+    "variants": [
+      {
+        "label": "Act 1",
+        "example": 0,
+        "level": 22
+      },
+      {
+        "label": "Act 2",
+        "example": 1,
+        "level": 30
+      },
+      {
+        "label": "Act 3",
+        "example": 2,
+        "level": 40
+      },
+      {
+        "label": "Act 4",
+        "example": 3,
+        "level": 50,
+        "tip": "Use the Act 4 route while preparing your charge setup."
+      },
+      {
+        "label": "Act 5 / 6",
+        "example": 3,
+        "level": 65,
+        "tip": "Continue with Charged Slash if you have not switched to Eviscerate."
+      },
+      {
+        "label": "Campaign Eviscerate Swap",
+        "example": 4,
+        "level": 41
+      },
+      {
+        "label": "Early Endgame (Pre Eviscerate)",
+        "example": 3,
+        "level": 70,
+        "tip": "Keep Charged Slash for early maps while preparing Greentusk and a physical two-handed sword."
+      },
+      {
+        "label": "Endgame Eviscerate Swap",
+        "example": 5,
+        "level": 75
+      },
+      {
+        "label": "Eviscerate Mid Investment",
+        "example": 5,
+        "level": 85,
+        "tip": "Check Frenzy generation and the mid-investment links before upgrading your chest."
+      },
+      {
+        "label": "Eviscerate High Investment",
+        "example": 6,
+        "level": 92
+      },
+      {
+        "label": "Current Character",
+        "example": null,
+        "level": 100,
+        "tip": "See the author’s current equipment and passive choices in the guide."
+      }
     ],
     "note": "Choose the swap tree only after switching to Eviscerate. A separate early endgame option covers the pre-swap setup."
   },
   "ice-strike-invoker": {
-    "tabs": [
-      "ACT 1",
-      "ACT 2",
-      "ACT 3",
-      "LVL 90"
+    "route": [
+      [
+        1,
+        0
+      ],
+      [
+        16,
+        1
+      ],
+      [
+        31,
+        2
+      ],
+      [
+        90,
+        3
+      ]
     ],
-    "defaults": [
-      0,
-      1,
-      1,
-      2,
-      2
+    "variants": [
+      {
+        "label": "ACT 1",
+        "example": 0,
+        "level": 13
+      },
+      {
+        "label": "ACT 2",
+        "example": 2,
+        "level": 26
+      },
+      {
+        "label": "ACT 3",
+        "example": 3,
+        "level": 40
+      },
+      {
+        "label": "LVL 90",
+        "example": 4,
+        "level": 90,
+        "tip": "Check the level 90 tree and your unarmed gear before committing to the final setup."
+      }
     ],
     "note": "Choose your current act. The final tree is a level 90 target."
   },
   "sandblast-master-at-arms": {
-    "tabs": [
-      "Endgame",
-      "Temporalis"
+    "route": [
+      [
+        1,
+        2
+      ],
+      [
+        66,
+        0
+      ]
     ],
-    "defaults": [
-      0,
-      1
+    "variants": [
+      {
+        "label": "Endgame",
+        "example": 0,
+        "level": 85
+      },
+      {
+        "label": "Temporalis",
+        "example": 1,
+        "level": 96
+      },
+      {
+        "label": "Campaign Setup",
+        "example": null,
+        "level": 45,
+        "tip": "Use the Campaign Setup tab for leveling gear, weapon sets and gems before moving to the endgame setup."
+      }
     ],
-    "note": "Match the weapon sets on your skill gems to the sets in the passive planner."
+    "note": "Match the weapon sets on your skill gems to the sets in the passive planner.",
+    "initial": 0
   },
   "spark-comet-endgame": {
-    "tabs": [
-      "Budget Endgame",
-      "High Investment",
-      "Fully Minmaxed"
+    "route": [
+      [
+        65,
+        0
+      ],
+      [
+        76,
+        1
+      ],
+      [
+        89,
+        2
+      ]
     ],
-    "defaults": [
-      0,
-      1,
-      2
+    "variants": [
+      {
+        "label": "Budget Endgame",
+        "sourceId": "55aa8f17-04bf-4800-99ce-003fc4fe1711",
+        "example": 0,
+        "level": 75
+      },
+      {
+        "label": "High Investment",
+        "sourceId": "c2977691-92e1-49de-a15c-831185cf948c",
+        "example": 1,
+        "level": 88
+      },
+      {
+        "label": "Fully Minmaxed",
+        "sourceId": "312ee11f-ae6e-4829-879b-fd20cb6a28d6",
+        "example": 2,
+        "level": 96
+      }
     ],
     "note": "Choose the tree that matches your gear investment. Check the trigger setup before changing passives."
   }

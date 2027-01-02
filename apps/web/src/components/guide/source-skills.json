@@ -1,0 +1,2235 @@
+{
+ "fubgun-lightning-arrow-endgame": {
+  "Early": [
+   [
+    "Lightning Arrow",
+    "Set 1",
+    "elemental-armament-ii",
+    "rapid-attacks-ii",
+    "innervate",
+    "heavy-projectiles-ii"
+   ],
+   [
+    "Lightning Rod",
+    "Set 1",
+    "concentrated-area",
+    "elemental-armament-ii",
+    "deliberation",
+    "lightning-attunement",
+    "heavy-projectiles-ii"
+   ],
+   [
+    "Tornado Shot",
+    "Set 1",
+    "rapid-attacks-ii",
+    "overabundance-ii",
+    "durability"
+   ],
+   [
+    "Electrocuting Arrow",
+    "Set 1",
+    "rapid-attacks-ii"
+   ],
+   [
+    "Voltaic Mark",
+    "Set 2",
+    "prolonged-duration-ii",
+    "eternal-mark",
+    "charged-mark"
+   ],
+   [
+    "Barrage",
+    "Set 1",
+    "rapid-casting-ii",
+    "cooldown-recovery-ii"
+   ],
+   [
+    "Wind Dancer",
+    "",
+    "knockback"
+   ],
+   [
+    "Herald of Thunder",
+    "",
+    "elemental-focus",
+    "longshot-ii",
+    "lightning-attunement",
+    "elemental-armament-ii"
+   ],
+   [
+    "Projected Mirage",
+    "",
+    "lightning-arrow",
+    "elemental-armament-ii",
+    "deliberation",
+    "rapid-attacks-ii"
+   ],
+   [
+    "Mirage Deadeye",
+    "",
+    "lightning-arrow",
+    "elemental-armament-ii",
+    "deliberation",
+    "rapid-attacks-ii"
+   ]
+  ],
+  "midgame": [
+   [
+    "Lightning Arrow",
+    "Set 1",
+    "rapid-attacks-ii",
+    "innervate",
+    "dominus-grasp",
+    "elemental-armament-ii",
+    "heavy-projectiles-ii"
+   ],
+   [
+    "Lightning Rod",
+    "Set 1",
+    "concentrated-area",
+    "elemental-armament-ii",
+    "hyrris-draw",
+    "deliberation",
+    "heavy-projectiles-ii"
+   ],
+   [
+    "Blazing Vortex",
+    "Set 1",
+    "multishot-ii",
+    "cooldown-recovery-ii",
+    "durability-ii",
+    "concentrated-area"
+   ],
+   [
+    "Electrocuting Arrow",
+    "Set 1",
+    "rapid-attacks-ii"
+   ],
+   [
+    "Voltaic Mark",
+    "Set 2",
+    "prolonged-duration-ii",
+    "eternal-mark",
+    "charged-mark",
+    "innervate"
+   ],
+   [
+    "Barrage",
+    "Set 1",
+    "rapid-casting-ii",
+    "cooldown-recovery-ii"
+   ],
+   [
+    "Wind Dancer",
+    "",
+    "knockback"
+   ],
+   [
+    "Herald of Thunder",
+    "",
+    "elemental-armament-ii",
+    "lightning-attunement",
+    "longshot-ii",
+    "elemental-focus",
+    "concentrated-area"
+   ],
+   [
+    "Projected Mirage",
+    "",
+    "lightning-arrow",
+    "elemental-armament-ii",
+    "deliberation",
+    "rapid-attacks-ii",
+    "cooldown-recovery-ii"
+   ],
+   [
+    "Mirage Deadeye",
+    "",
+    "lightning-arrow",
+    "elemental-armament-ii",
+    "rapid-attacks-ii",
+    "deliberation",
+    "cooldown-recovery-ii"
+   ]
+  ],
+  "Hybrid Endgame": [
+   [
+    "Lightning Arrow",
+    "Set 1",
+    "rapid-attacks-ii",
+    "innervate",
+    "dominus-grasp",
+    "elemental-armament-ii",
+    "heavy-projectiles-ii"
+   ],
+   [
+    "Lightning Rod",
+    "Set 1",
+    "concentrated-area",
+    "elemental-armament-ii",
+    "hyrris-draw",
+    "deliberation",
+    "heavy-projectiles-ii"
+   ],
+   [
+    "Blazing Vortex",
+    "Set 2",
+    "multishot-ii",
+    "cooldown-recovery-ii",
+    "durability-ii",
+    "concentrated-area",
+    "rapid-attacks-ii"
+   ],
+   [
+    "Electrocuting Arrow",
+    "Set 2",
+    "rapid-attacks-ii"
+   ],
+   [
+    "Voltaic Mark",
+    "Set 2",
+    "prolonged-duration-ii",
+    "eternal-mark",
+    "charged-mark",
+    "innervate"
+   ],
+   [
+    "Ghost Dance",
+    "",
+    "cooldown-recovery-ii"
+   ],
+   [
+    "Herald of Thunder",
+    "",
+    "elemental-armament-ii",
+    "lightning-attunement",
+    "concentrated-area",
+    "elemental-focus",
+    "longshot-ii"
+   ],
+   [
+    "Projected Mirage",
+    "",
+    "lightning-arrow",
+    "elemental-armament-ii",
+    "deliberation",
+    "heavy-projectiles-ii",
+    "cooldown-recovery-ii"
+   ],
+   [
+    "Mirage Deadeye",
+    "",
+    "lightning-arrow",
+    "elemental-armament-ii",
+    "deliberation",
+    "heavy-projectiles-ii",
+    "cooldown-recovery-ii"
+   ],
+   [
+    "Wind Dancer",
+    "",
+    "knockback"
+   ]
+  ],
+  "Uber Endgame": [
+   [
+    "Lightning Arrow",
+    "Set 1",
+    "rapid-attacks-ii",
+    "innervate",
+    "dominus-grasp",
+    "elemental-armament-ii",
+    "heavy-projectiles-ii"
+   ],
+   [
+    "Lightning Rod",
+    "Set 1",
+    "concentrated-area",
+    "elemental-armament-ii",
+    "hyrris-draw",
+    "deliberation",
+    "heavy-projectiles-ii"
+   ],
+   [
+    "Blazing Vortex",
+    "Set 2",
+    "multishot-ii",
+    "cooldown-recovery-ii",
+    "durability-ii",
+    "concentrated-area",
+    "rapid-attacks-ii"
+   ],
+   [
+    "Frost Bomb",
+    "Set 2",
+    "potent-exposure",
+    "prolonged-duration-ii",
+    "magnified-area-ii",
+    "efficiency-ii"
+   ],
+   [
+    "Voltaic Mark",
+    "Set 2",
+    "prolonged-duration-ii",
+    "eternal-mark",
+    "charged-mark",
+    "innervate"
+   ],
+   [
+    "Electrocuting Arrow",
+    "Set 2",
+    "rapid-attacks-ii"
+   ],
+   [
+    "Ghost Dance",
+    "",
+    "cooldown-recovery-ii"
+   ],
+   [
+    "Herald of Thunder",
+    "",
+    "elemental-armament-ii",
+    "lightning-attunement",
+    "concentrated-area",
+    "elemental-focus",
+    "longshot-ii"
+   ],
+   [
+    "Projected Mirage",
+    "",
+    "lightning-arrow",
+    "elemental-armament-ii",
+    "deliberation",
+    "heavy-projectiles-ii",
+    "cooldown-recovery-ii"
+   ],
+   [
+    "Mirage Deadeye",
+    "",
+    "lightning-arrow",
+    "elemental-armament-ii",
+    "deliberation",
+    "heavy-projectiles-ii",
+    "cooldown-recovery-ii"
+   ],
+   [
+    "Wind Dancer",
+    "",
+    "knockback"
+   ]
+  ]
+ },
+ "ronarray-whirling-martial-artist": {
+  "Uber Full Screen AOE": [
+   [
+    "Whirling Assault",
+    "",
+    "efficiency-ii",
+    "voranas-siege",
+    "rigwalds-ferocity",
+    "ancestral-call-ii",
+    "elemental-armament-ii"
+   ],
+   [
+    "Hollow Focus",
+    "",
+    "magnified-area-ii",
+    "cooldown-recovery-ii",
+    "elemental-armament-ii",
+    "oisins-oath"
+   ],
+   [
+    "Trinity",
+    "",
+    "fire-mastery"
+   ],
+   [
+    "Ghost Dance",
+    "",
+    "cooldown-recovery-ii"
+   ],
+   [
+    "Charged Staff",
+    "",
+    "prolonged-duration-ii",
+    "culling-strike-ii",
+    "blazing-critical",
+    "embitter",
+    "innervate"
+   ],
+   [
+    "Killing Palm",
+    "",
+    "thrill-of-the-kill",
+    "charge-profusion-ii",
+    "blazing-critical",
+    "rage-iii"
+   ],
+   [
+    "Wind Dancer",
+    "",
+    "magnified-area-ii",
+    "maim",
+    "life-leech-ii"
+   ],
+   [
+    "Tempest Bell",
+    "",
+    "magnified-area-ii",
+    "durability-ii",
+    "close-combat-ii",
+    "ancestral-call-ii",
+    "elemental-armament-ii"
+   ],
+   [
+    "Hollow Resonance",
+    "",
+    "cooldown-recovery-ii",
+    "magnified-area-ii",
+    "close-combat-ii",
+    "stun-ii",
+    "elemental-armament-ii"
+   ],
+   [
+    "Mantra of Destruction",
+    "",
+    "ailiths-chimes",
+    "delayed-gratification",
+    "charge-profusion-ii",
+    "chaos-mastery",
+    "infernal-empowerment"
+   ]
+  ],
+  "Lvl 1-23": [
+   [
+    "Glacial Cascade",
+    "",
+    "concentrated-area",
+    "cold-attunement",
+    "elemental-armament-ii"
+   ],
+   [
+    "Frozen Locus",
+    "",
+    "ice-bite-i",
+    "cold-attunement"
+   ],
+   [
+    "Quarterstaff Strike",
+    ""
+   ],
+   [
+    "Frost Bomb",
+    ""
+   ],
+   [
+    "Herald of Ice",
+    ""
+   ],
+   [
+    "Freezing Mark",
+    ""
+   ]
+  ],
+  "23+ Unarmed": [
+   [
+    "Storm Wave",
+    "",
+    "rage-i",
+    "lightning-attunement",
+    "upheaval-i"
+   ],
+   [
+    "Charged Staff",
+    "",
+    "prolonged-duration-i",
+    "innervate"
+   ],
+   [
+    "Herald of Ash",
+    "",
+    "magnified-area-i"
+   ],
+   [
+    "Killing Palm",
+    "",
+    "thrill-of-the-kill",
+    "charge-profusion-i"
+   ],
+   [
+    "Falling Thunder",
+    "",
+    "lightning-attunement",
+    "elemental-armament-ii"
+   ],
+   [
+    "Rend",
+    "Set 2",
+    "prolonged-duration-i",
+    "heightened-charges"
+   ],
+   [
+    "Devour",
+    "Set 2"
+   ],
+   [
+    "Siphoning Strike",
+    ""
+   ],
+   [
+    "Hollow Focus",
+    "",
+    "magnified-area-ii",
+    "cooldown-recovery-ii"
+   ]
+  ],
+  "Act 3-6": [
+   [
+    "Storm Wave",
+    "",
+    "elemental-armament-ii",
+    "lightning-attunement",
+    "rage-ii",
+    "upheaval-ii"
+   ],
+   [
+    "Wind Dancer",
+    "",
+    "magnified-area-ii"
+   ],
+   [
+    "Charged Staff",
+    "",
+    "prolonged-duration-i",
+    "innervate"
+   ],
+   [
+    "Herald of Ash",
+    "",
+    "magnified-area-ii"
+   ],
+   [
+    "Killing Palm",
+    "",
+    "charge-profusion-ii",
+    "blazing-critical",
+    "thrill-of-the-kill"
+   ],
+   [
+    "Falling Thunder",
+    "",
+    "lightning-attunement",
+    "elemental-armament-ii",
+    "perpetual-charge"
+   ],
+   [
+    "Rend",
+    "Set 2",
+    "prolonged-duration-i",
+    "heightened-charges"
+   ],
+   [
+    "Devour",
+    "Set 2"
+   ],
+   [
+    "Hollow Focus",
+    "",
+    "magnified-area-ii",
+    "cooldown-recovery-ii"
+   ]
+  ],
+  "Campaign End / Early Maps": [
+   [
+    "Whirling Assault",
+    "",
+    "rage-iii",
+    "ancestral-call-ii",
+    "efficiency-ii",
+    "elemental-armament-ii"
+   ],
+   [
+    "Charged Staff",
+    "",
+    "prolonged-duration-ii",
+    "innervate"
+   ],
+   [
+    "Falling Thunder",
+    "",
+    "culmination-ii",
+    "fist-of-war-iii",
+    "nova-projectiles-i",
+    "ricochet-ii"
+   ],
+   [
+    "Wind Dancer",
+    "",
+    "magnified-area-ii",
+    "maim"
+   ],
+   [
+    "Herald of Ash",
+    "",
+    "magnified-area-ii"
+   ],
+   [
+    "Herald of Ice",
+    ""
+   ],
+   [
+    "Tempest Bell",
+    "",
+    "magnified-area-ii",
+    "ancestral-call-ii",
+    "close-combat-ii",
+    "durability"
+   ],
+   [
+    "Killing Palm",
+    "",
+    "charge-profusion-ii",
+    "blazing-critical",
+    "thrill-of-the-kill"
+   ],
+   [
+    "Rend",
+    "Set 2",
+    "prolonged-duration-ii",
+    "heightened-charges"
+   ],
+   [
+    "Hollow Focus",
+    "",
+    "magnified-area-ii",
+    "cooldown-recovery-ii",
+    "close-combat-ii"
+   ],
+   [
+    "Hollow Resonance",
+    "",
+    "magnified-area-ii",
+    "cooldown-recovery-ii",
+    "stun-ii"
+   ],
+   [
+    "Mantra of Destruction",
+    "",
+    "delayed-gratification",
+    "charge-profusion-ii"
+   ]
+  ],
+  "Early Endgame": [
+   [
+    "Whirling Assault",
+    "",
+    "rage-iii",
+    "elemental-penetration",
+    "ancestral-call-ii",
+    "elemental-armament-ii",
+    "efficiency-ii"
+   ],
+   [
+    "Killing Palm",
+    "",
+    "thrill-of-the-kill-ii",
+    "charge-profusion-ii",
+    "blazing-critical",
+    "rage-iii"
+   ],
+   [
+    "Tempest Bell",
+    "",
+    "magnified-area-ii",
+    "ancestral-call-ii",
+    "heavy-swing",
+    "overabundance-ii",
+    "close-combat-ii"
+   ],
+   [
+    "Hollow Focus",
+    "",
+    "close-combat-ii",
+    "magnified-area-ii",
+    "cooldown-recovery-ii",
+    "oisins-oath"
+   ],
+   [
+    "Hollow Resonance",
+    "",
+    "magnified-area-ii",
+    "cooldown-recovery-ii",
+    "close-combat-ii",
+    "stun-ii"
+   ],
+   [
+    "Herald of Ash",
+    "",
+    "magnified-area-ii",
+    "vitality-i"
+   ],
+   [
+    "Charged Staff",
+    "",
+    "prolonged-duration-ii",
+    "perpetual-charge",
+    "innervate"
+   ],
+   [
+    "Wind Dancer",
+    "",
+    "maim",
+    "life-leech-iii",
+    "magnified-area-ii"
+   ],
+   [
+    "Ghost Dance",
+    "",
+    "cooldown-recovery-ii"
+   ],
+   [
+    "Mantra of Destruction",
+    "",
+    "ailiths-chimes",
+    "delayed-gratification",
+    "charge-profusion-ii"
+   ]
+  ]
+ },
+ "fubgun-lightning-arrow-leveling": {
+  "lvl 1-14": [
+   [
+    "Lightning Arrow",
+    "",
+    "innervate",
+    "elemental-armament-i"
+   ],
+   [
+    "Lightning Rod",
+    "",
+    "concentrated-area",
+    "elemental-armament-i"
+   ],
+   [
+    "Frost Bomb",
+    ""
+   ],
+   [
+    "Herald of Thunder",
+    "",
+    "concentrated-area"
+   ],
+   [
+    "Barrage",
+    ""
+   ],
+   [
+    "Electrocuting Arrow",
+    ""
+   ],
+   [
+    "Bow Shot",
+    "",
+    "chain-i"
+   ]
+  ]
+ },
+ "deadrabb1t-ed-contagion-lich": {
+  "ACT 1": [
+   [
+    "Unearth",
+    ""
+   ],
+   [
+    "Contagion",
+    "",
+    "unleash-2",
+    "magnified-area-i"
+   ],
+   [
+    "Entangle",
+    ""
+   ],
+   [
+    "Volcano",
+    "",
+    "burgeon-i"
+   ],
+   [
+    "Essence Drain",
+    "",
+    "swift-affliction-i",
+    "chain-i"
+   ],
+   [
+    "Ravenous Swarm",
+    "",
+    "corrosion"
+   ],
+   [
+    "Bonestorm",
+    "",
+    "burgeon-i",
+    "zenith-i"
+   ]
+  ],
+  "ACT 2": [
+   [
+    "Essence Drain",
+    "",
+    "swift-affliction-ii",
+    "chain-ii",
+    "zenith-i"
+   ],
+   [
+    "Contagion",
+    "",
+    "unleash-2",
+    "magnified-area-i"
+   ],
+   [
+    "Bonestorm",
+    "",
+    "zenith-i",
+    "burgeon-i",
+    "considered-casting"
+   ],
+   [
+    "Ravenous Swarm",
+    "",
+    "corrosion"
+   ],
+   [
+    "Unearth",
+    ""
+   ]
+  ],
+  "ACT 3": [
+   [
+    "Essence Drain",
+    "",
+    "swift-affliction-ii",
+    "zenith-ii",
+    "chain-ii"
+   ],
+   [
+    "Contagion",
+    "",
+    "unleash-2",
+    "magnified-area-ii",
+    "chaotic-freeze"
+   ],
+   [
+    "Dark Effigy",
+    "",
+    "overabundance-i",
+    "urgent-totems-i",
+    "controlled-destruction"
+   ],
+   [
+    "Blasphemy",
+    "",
+    "temporal-chains",
+    "magnified-area-ii",
+    "ritualistic-curse"
+   ],
+   [
+    "Despair",
+    "",
+    "heightened-curse",
+    "decaying-hex"
+   ],
+   [
+    "Bonestorm",
+    "",
+    "zenith-ii",
+    "considered-casting",
+    "burgeon-i"
+   ],
+   [
+    "Unearth",
+    ""
+   ]
+  ]
+ },
+ "animeprincess-spark-comet-stormweaver": {
+  "Act 1": [
+   [
+    "Spark",
+    "",
+    "unleash-2",
+    "controlled-destruction",
+    "rapid-casting-i"
+   ],
+   [
+    "Frost Bomb",
+    "",
+    "rapid-casting-i"
+   ],
+   [
+    "Contagion",
+    "",
+    "rapid-casting-i",
+    "magnified-area-i"
+   ],
+   [
+    "Flame Wall",
+    "",
+    "prolonged-duration-i",
+    "rapid-casting-i"
+   ],
+   [
+    "Orb of Storms",
+    "",
+    "overabundance-i",
+    "unleash-2"
+   ],
+   [
+    "Mana Remnants",
+    "",
+    "harmonic-remnants-i"
+   ],
+   [
+    "Ember Fusillade",
+    "",
+    "compressed-duration-i",
+    "swift-affliction-i"
+   ],
+   [
+    "Consecrate",
+    ""
+   ],
+   [
+    "Sigil of Power",
+    ""
+   ]
+  ]
+ },
+ "ronarray-cyclone-master-at-arms": {
+  "Speed (NO JEWEL)": [
+   [
+    "Cyclone",
+    "",
+    "burgeon-ii",
+    "brutality-ii",
+    "medveds-felling",
+    "heft",
+    "voranas-siege"
+   ],
+   [
+    "Gladiator's Prowess",
+    "",
+    "uruks-smelting",
+    "eroding-sands",
+    "ancestral-advantage",
+    "open-wound-ii",
+    "rage-iii"
+   ],
+   [
+    "Engage",
+    "",
+    "rapid-attacks-ii",
+    "rage-iii",
+    "ancestral-call-ii",
+    "charge-profusion-ii",
+    "maim"
+   ],
+   [
+    "Herald of Blood",
+    "",
+    "magnified-area-ii",
+    "life-leech-iii",
+    "brutality-ii",
+    "amanamus-tithe",
+    "culling-strike-ii"
+   ],
+   [
+    "Intimidate",
+    "",
+    "tireless",
+    "cooldown-recovery-ii",
+    "echoing-cry",
+    "brutality-ii"
+   ],
+   [
+    "Enduring Legacy",
+    "",
+    "defiance-banner",
+    "war-banner"
+   ],
+   [
+    "Blood of the Arena",
+    ""
+   ],
+   [
+    "Berserk",
+    "",
+    "vitality-i",
+    "cannibalism-i"
+   ]
+  ],
+  "Lvl 1-23": [
+   [
+    "Bloodied Blade",
+    "",
+    "rage-i",
+    "rapid-attacks-i"
+   ],
+   [
+    "Charged Slash",
+    "",
+    "rapid-attacks-i",
+    "elemental-armament-i",
+    "lightning-attunement"
+   ],
+   [
+    "Shroud",
+    ""
+   ],
+   [
+    "Intimidate",
+    "",
+    "tireless"
+   ],
+   [
+    "Sword Slash",
+    "",
+    "concentrated-area",
+    "brutality-i"
+   ],
+   [
+    "Parry",
+    ""
+   ],
+   [
+    "Herald of Ash",
+    ""
+   ]
+  ],
+  "Lvl 23-46": [
+   [
+    "Charged Slash",
+    "",
+    "lightning-attunement",
+    "elemental-armament-ii",
+    "rapid-attacks-i"
+   ],
+   [
+    "Bloodied Blade",
+    "",
+    "defensive-stance",
+    "rapid-attacks-i",
+    "ancestral-advantage"
+   ],
+   [
+    "Herald of Ash",
+    "",
+    "magnified-area-i"
+   ],
+   [
+    "Intimidate",
+    "",
+    "tireless"
+   ],
+   [
+    "Shroud",
+    ""
+   ],
+   [
+    "Parry",
+    ""
+   ]
+  ],
+  "Lvl 46-65": [
+   [
+    "Cyclone",
+    "Set 1",
+    "rapid-attacks-i",
+    "burgeon-i",
+    "ancestral-call-i",
+    "close-combat-i"
+   ],
+   [
+    "Engage",
+    "",
+    "rapid-attacks-i",
+    "rage-i"
+   ],
+   [
+    "Gladiator's Prowess",
+    "",
+    "defensive-stance",
+    "rapid-attacks-i",
+    "rage-i",
+    "ancestral-advantage"
+   ],
+   [
+    "Herald of Blood",
+    "",
+    "magnified-area-i"
+   ],
+   [
+    "Charged Slash",
+    "",
+    "lightning-attunement",
+    "elemental-armament-ii",
+    "ancestral-call-i",
+    "living-lightning"
+   ],
+   [
+    "Bloodied Blade",
+    "",
+    "defensive-stance",
+    "rapid-attacks-ii",
+    "ancestral-advantage"
+   ],
+   [
+    "Intimidate",
+    "",
+    "tireless"
+   ]
+  ],
+  "Early Endgame": [
+   [
+    "Cyclone",
+    "Set 1",
+    "rageforged-ii",
+    "burgeon-ii",
+    "rapid-attacks-ii",
+    "close-combat-ii"
+   ],
+   [
+    "Intimidate",
+    "",
+    "tireless"
+   ],
+   [
+    "Herald of Blood",
+    "",
+    "magnified-area-ii",
+    "execute-ii"
+   ],
+   [
+    "Gladiator's Prowess",
+    "",
+    "armour-demolisher-ii",
+    "eroding-sands",
+    "ancestral-advantage"
+   ],
+   [
+    "Engage",
+    "",
+    "rapid-attacks-i",
+    "rage-i"
+   ],
+   [
+    "Berserk",
+    "",
+    "vitality-ii"
+   ],
+   [
+    "Charged Slash",
+    "",
+    "lightning-attunement",
+    "elemental-armament-ii",
+    "ancestral-call-i",
+    "living-lightning"
+   ],
+   [
+    "Bloodied Blade",
+    "",
+    "defensive-stance",
+    "rapid-attacks-ii",
+    "ancestral-advantage"
+   ]
+  ],
+  "Endgame": [
+   [
+    "Cyclone",
+    "",
+    "heavy-swing",
+    "burgeon-ii",
+    "close-combat-ii",
+    "heft",
+    "medveds-felling"
+   ],
+   [
+    "Gladiator's Prowess",
+    "",
+    "uruks-smelting",
+    "eroding-sands",
+    "ancestral-advantage",
+    "rapid-attacks-ii"
+   ],
+   [
+    "Engage",
+    "",
+    "rapid-attacks-ii",
+    "rage-ii",
+    "ancestral-call-ii"
+   ],
+   [
+    "Berserk",
+    "",
+    "vitality-ii",
+    "cannibalism-i"
+   ],
+   [
+    "Herald of Blood",
+    "",
+    "magnified-area-ii",
+    "seviras-devotion",
+    "life-leech-iii"
+   ],
+   [
+    "Intimidate",
+    "",
+    "tireless",
+    "cooldown-recovery-ii"
+   ],
+   [
+    "Sword Slash",
+    "",
+    "rapid-attacks-i",
+    "close-combat-i",
+    "impaling-blade-i",
+    "wind-blades"
+   ],
+   [
+    "Parry",
+    "",
+    "rapid-attacks-i",
+    "mobility"
+   ]
+  ],
+  "Late Endgame (Full screen)": [
+   [
+    "Cyclone",
+    "",
+    "burgeon-ii",
+    "heavy-swing",
+    "medveds-felling",
+    "heft",
+    "voranas-siege"
+   ],
+   [
+    "Engage",
+    "",
+    "rapid-attacks-ii",
+    "rage-iii",
+    "ancestral-call-ii",
+    "charge-profusion-ii",
+    "maim"
+   ],
+   [
+    "Berserk",
+    "",
+    "vitality-ii",
+    "cannibalism-i"
+   ],
+   [
+    "Gladiator's Prowess",
+    "",
+    "uruks-smelting",
+    "eroding-sands",
+    "ancestral-advantage",
+    "rapid-attacks-ii",
+    "rage-iii"
+   ],
+   [
+    "Herald of Blood",
+    "",
+    "magnified-area-ii",
+    "life-leech-iii",
+    "seviras-devotion",
+    "maim",
+    "stun-ii"
+   ],
+   [
+    "Intimidate",
+    "",
+    "tireless",
+    "cooldown-recovery-ii",
+    "echoing-cry",
+    "brutality-ii"
+   ],
+   [
+    "Blood of the Arena",
+    ""
+   ]
+  ]
+ },
+ "deadrabb1t-ed-contagion-infernalist": {
+  "ACT 1": [
+   [
+    "Unearth",
+    ""
+   ],
+   [
+    "Contagion",
+    "",
+    "unleash-2",
+    "magnified-area-i"
+   ],
+   [
+    "Volcano",
+    "",
+    "burgeon-i"
+   ],
+   [
+    "Essence Drain",
+    "",
+    "swift-affliction-i",
+    "chain-i"
+   ],
+   [
+    "Withering Presence",
+    "",
+    "prolonged-duration-i"
+   ],
+   [
+    "Ember Fusillade",
+    "",
+    "concentrated-area",
+    "controlled-destruction"
+   ],
+   [
+    "Orb of Storms",
+    "",
+    "overabundance-i"
+   ]
+  ],
+  "ACT 2": [
+   [
+    "Essence Drain",
+    "",
+    "swift-affliction-i",
+    "chain-ii",
+    "zenith-i"
+   ],
+   [
+    "Contagion",
+    "",
+    "unleash-2",
+    "magnified-area-i"
+   ],
+   [
+    "Withering Presence",
+    "",
+    "prolonged-duration-i"
+   ],
+   [
+    "Ember Fusillade",
+    "",
+    "controlled-destruction",
+    "concentrated-area"
+   ],
+   [
+    "Living Bomb",
+    "",
+    "concentrated-area",
+    "fire-attunement"
+   ],
+   [
+    "Orb of Storms",
+    "",
+    "overabundance-i"
+   ],
+   [
+    "Demon Form",
+    ""
+   ]
+  ],
+  "ACT 3": [
+   [
+    "Essence Drain",
+    "",
+    "swift-affliction-ii",
+    "chain-ii",
+    "zenith-ii"
+   ],
+   [
+    "Contagion",
+    "",
+    "unleash-2",
+    "magnified-area-i"
+   ],
+   [
+    "Ember Fusillade",
+    "",
+    "controlled-destruction",
+    "concentrated-area"
+   ],
+   [
+    "Living Bomb",
+    "",
+    "concentrated-area",
+    "fire-attunement"
+   ],
+   [
+    "Dark Effigy",
+    "",
+    "overabundance-i",
+    "urgent-totems-i",
+    "controlled-destruction"
+   ],
+   [
+    "Despair",
+    "",
+    "decaying-hex",
+    "cursed-ground"
+   ],
+   [
+    "Blasphemy",
+    "",
+    "temporal-chains",
+    "slow-potency"
+   ],
+   [
+    "Demon Form",
+    ""
+   ]
+  ],
+  "ACT 4-6": [
+   [
+    "Essence Drain",
+    "Set 1",
+    "swift-affliction-ii",
+    "chain-ii",
+    "zenith-ii"
+   ],
+   [
+    "Contagion",
+    "Set 1",
+    "unleash-2",
+    "magnified-area-ii",
+    "chaotic-freeze"
+   ],
+   [
+    "Ember Fusillade",
+    "Set 1",
+    "controlled-destruction",
+    "concentrated-area"
+   ],
+   [
+    "Living Bomb",
+    "Set 1",
+    "concentrated-area",
+    "fire-attunement"
+   ],
+   [
+    "Dark Effigy",
+    "Set 1",
+    "overabundance-i",
+    "urgent-totems-i",
+    "controlled-destruction"
+   ],
+   [
+    "Despair",
+    "Set 2",
+    "decaying-hex",
+    "cursed-ground"
+   ],
+   [
+    "Blasphemy",
+    "",
+    "temporal-chains",
+    "slow-potency"
+   ],
+   [
+    "Soul Extraction",
+    "",
+    "considered-casting",
+    "zenith-ii",
+    "acrimony",
+    "swift-affliction-ii"
+   ]
+  ],
+  "Early Endgame": [
+   [
+    "Soulrend",
+    "",
+    "swift-affliction-ii",
+    "deliberation",
+    "acrimony",
+    "chaos-mastery",
+    "derange"
+   ],
+   [
+    "Essence Drain",
+    "",
+    "chain-iii",
+    "swift-affliction-ii",
+    "acrimony",
+    "zenith-ii",
+    "deliberation"
+   ],
+   [
+    "Dark Effigy",
+    "",
+    "urgent-totems-ii",
+    "withering-touch",
+    "execute-iii",
+    "efficiency-ii",
+    "overabundance-ii"
+   ],
+   [
+    "Contagion",
+    "",
+    "unleash-2",
+    "arcane-surge",
+    "decay",
+    "chaotic-freeze",
+    "rapid-casting-ii"
+   ],
+   [
+    "Despair",
+    "",
+    "decaying-hex",
+    "impending-doom",
+    "heightened-curse",
+    "efficiency-ii",
+    "doedres-undoing"
+   ],
+   [
+    "Withering Presence",
+    "",
+    "prolonged-duration-i",
+    "vitality-ii",
+    "clarity-ii"
+   ],
+   [
+    "Blasphemy",
+    "",
+    "temporal-chains",
+    "slow-potency",
+    "ritualistic-curse"
+   ],
+   [
+    "Demon Form",
+    "",
+    "cooldown-recovery-ii"
+   ],
+   [
+    "Convalescence",
+    "",
+    "cooldown-recovery-ii",
+    "rapid-casting-ii",
+    "uhtreds-constellation",
+    "prolonged-duration-ii"
+   ]
+  ],
+  "Endgame": [
+   [
+    "Demon Form",
+    "",
+    "cooldown-recovery-ii"
+   ],
+   [
+    "Soulrend",
+    "",
+    "acute-affliction",
+    "deliberation",
+    "acrimony",
+    "chaos-mastery",
+    "derange"
+   ],
+   [
+    "Blasphemy",
+    "",
+    "temporal-chains",
+    "slow-potency",
+    "ritualistic-curse",
+    "magnified-area-ii",
+    "diallas-desire"
+   ],
+   [
+    "Essence Drain",
+    "",
+    "chain-iii",
+    "swift-affliction-ii",
+    "acrimony",
+    "considered-casting",
+    "deliberation"
+   ],
+   [
+    "Dark Effigy",
+    "",
+    "urgent-totems-ii",
+    "withering-touch",
+    "execute-iii",
+    "efficiency-ii",
+    "voranas-siege"
+   ],
+   [
+    "Despair",
+    "",
+    "decaying-hex",
+    "efficiency-ii",
+    "heightened-curse",
+    "impending-doom",
+    "doedres-undoing"
+   ],
+   [
+    "Contagion",
+    "",
+    "unleash-2",
+    "arcane-surge",
+    "decay",
+    "efficiency-ii",
+    "rapid-casting-ii"
+   ],
+   [
+    "Convalescence",
+    "",
+    "cooldown-recovery-ii",
+    "rapid-casting-ii",
+    "uhtreds-constellation",
+    "prolonged-duration-ii"
+   ],
+   [
+    "Withering Presence",
+    "",
+    "prolonged-duration-ii",
+    "vitality-ii",
+    "chaos-mastery",
+    "her-declaration"
+   ]
+  ]
+ },
+ "screamheart-shadow-daggers": {
+  "🔰Start Here": [
+   [
+    "Dagger Stab",
+    "Set 2",
+    "concentrated-area",
+    "brutality-i"
+   ],
+   [
+    "Viper Strike",
+    "Set 2",
+    "magnified-area-i",
+    "brutality-i"
+   ],
+   [
+    "Ethereal Knives",
+    "Set 1",
+    "brutality-i",
+    "retreat-i"
+   ],
+   [
+    "Shroud",
+    "",
+    "conceal",
+    "second-wind-i"
+   ],
+   [
+    "Jagged Edge",
+    "",
+    "prolonged-duration-i"
+   ],
+   [
+    "Contagion",
+    "",
+    "magnified-area-i",
+    "profanity"
+   ]
+  ]
+ },
+ "fubgun-shadow-leveling": {
+  "lvl 1-5": [
+   [
+    "Shrapnel Trap",
+    ""
+   ],
+   [
+    "Viper Strike",
+    "",
+    "brutality-i"
+   ],
+   [
+    "Freezing Trap",
+    "",
+    "ice-bite-i"
+   ],
+   [
+    "Ethereal Knives",
+    ""
+   ],
+   [
+    "Frost Bomb",
+    ""
+   ],
+   [
+    "Shroud",
+    ""
+   ]
+  ],
+  "lvl 6-14": [
+   [
+    "Shrapnel Trap",
+    "",
+    "brutality-i",
+    "rearm-i"
+   ],
+   [
+    "Freezing Trap",
+    "",
+    "ice-bite-i",
+    "elemental-armament-i"
+   ],
+   [
+    "Concussive Trap",
+    "",
+    "concentrated-area",
+    "elemental-armament-i"
+   ],
+   [
+    "Frost Bomb",
+    ""
+   ],
+   [
+    "Shroud",
+    ""
+   ],
+   [
+    "Thunderstorm",
+    ""
+   ],
+   [
+    "Herald of Ice",
+    ""
+   ]
+  ],
+  "lvl 15-30": [
+   [
+    "Shrapnel Trap",
+    "",
+    "brutality-i",
+    "rearm-i"
+   ],
+   [
+    "Freezing Trap",
+    "",
+    "ice-bite-i",
+    "elemental-armament-i",
+    "magnified-area-ii"
+   ],
+   [
+    "Concussive Trap",
+    "",
+    "concentrated-area",
+    "elemental-armament-ii",
+    "elemental-focus"
+   ],
+   [
+    "Frost Bomb",
+    "",
+    "potent-exposure"
+   ],
+   [
+    "Shroud",
+    "",
+    "rapid-attacks-ii"
+   ],
+   [
+    "Freezing Mark",
+    "",
+    "prolonged-duration-i"
+   ],
+   [
+    "Herald of Ice",
+    "",
+    "magnified-area-i",
+    "elemental-armament-i"
+   ],
+   [
+    "Elemental Weakness",
+    "",
+    "prolonged-duration-i"
+   ],
+   [
+    "Fire Trap",
+    "",
+    "wildfire",
+    "elemental-armament-ii"
+   ]
+  ],
+  "lvl 31-51": [
+   [
+    "Shrapnel Trap",
+    "",
+    "brutality-ii",
+    "rearm-i",
+    "concentrated-area"
+   ],
+   [
+    "Freezing Trap",
+    "",
+    "ice-bite-ii",
+    "elemental-armament-ii",
+    "deep-freeze"
+   ],
+   [
+    "Concussive Trap",
+    "",
+    "concentrated-area",
+    "elemental-armament-ii",
+    "elemental-focus"
+   ],
+   [
+    "Frost Bomb",
+    "Set 2",
+    "potent-exposure"
+   ],
+   [
+    "Elemental Weakness",
+    "Set 2",
+    "heightened-curse",
+    "efficiency-i"
+   ],
+   [
+    "Freezing Mark",
+    "Set 1",
+    "prolonged-duration-i",
+    "eternal-mark"
+   ],
+   [
+    "Fire Trap",
+    "",
+    "wildfire",
+    "ignite-ii",
+    "elemental-armament-ii"
+   ],
+   [
+    "Shroud",
+    "",
+    "conceal"
+   ],
+   [
+    "Herald of Ice",
+    "",
+    "magnified-area-i",
+    "elemental-armament-i"
+   ],
+   [
+    "Scrap Collector",
+    "",
+    "harmonic-remnants-ii"
+   ],
+   [
+    "Dart Traps",
+    "",
+    "living-lightning-ii",
+    "chain-ii",
+    "fork"
+   ]
+  ],
+  "lvl 52+": [
+   [
+    "Shrapnel Trap",
+    "Set 1",
+    "brutality-ii",
+    "rearm-i",
+    "concentrated-area"
+   ],
+   [
+    "Freezing Trap",
+    "Set 1",
+    "ice-bite-ii",
+    "elemental-armament-ii",
+    "deep-freeze"
+   ],
+   [
+    "Concussive Trap",
+    "Set 1",
+    "concentrated-area",
+    "elemental-armament-ii",
+    "elemental-focus",
+    "cold-attunement"
+   ],
+   [
+    "Frost Bomb",
+    "Set 2",
+    "potent-exposure"
+   ],
+   [
+    "Elemental Weakness",
+    "Set 2",
+    "prolonged-duration-i",
+    "efficiency-i"
+   ],
+   [
+    "Freezing Mark",
+    "Set 1",
+    "prolonged-duration-i",
+    "eternal-mark"
+   ],
+   [
+    "Null Trap",
+    "Set 1",
+    "chaos-attunement",
+    "magnified-area-ii",
+    "rearm-ii"
+   ],
+   [
+    "Shroud",
+    "Set 2",
+    "conceal"
+   ],
+   [
+    "Herald of Ice",
+    "",
+    "magnified-area-i",
+    "elemental-armament-i"
+   ],
+   [
+    "Scrap Collector",
+    "",
+    "harmonic-remnants-ii"
+   ],
+   [
+    "Dart Traps",
+    "",
+    "living-lightning-ii",
+    "chain-ii",
+    "fork"
+   ]
+  ]
+ },
+ "fgkorbyn-eviscerate-duelist": {
+  "Act 1": [
+   [
+    "Bloodied Blade",
+    "",
+    "rage-i",
+    "rapid-attacks-i"
+   ],
+   [
+    "Charged Slash",
+    "",
+    "elemental-armament-i",
+    "lightning-attunement"
+   ],
+   [
+    "Intimidate",
+    "",
+    "tireless"
+   ],
+   [
+    "War Banner",
+    "",
+    "prolonged-duration-i",
+    "magnified-area-i"
+   ]
+  ]
+ },
+ "ice-strike-invoker": {
+  "ACT 1": [
+   [
+    "Ice Strike",
+    "",
+    "rapid-attacks-i",
+    "crescendo-i"
+   ],
+   [
+    "Tempest Bell",
+    "",
+    "overabundance-i",
+    "rage-i"
+   ],
+   [
+    "Glacial Cascade",
+    "",
+    "concentrated-area",
+    "cold-attunement"
+   ],
+   [
+    "Frozen Locus",
+    "",
+    "freeze",
+    "cold-attunement"
+   ],
+   [
+    "Herald of Ice",
+    "",
+    "elemental-armament-ii",
+    "magnified-area-i"
+   ]
+  ]
+ },
+ "sandblast-master-at-arms": {
+  "Endgame": [
+   [
+    "Blood Pool",
+    "",
+    "encroaching-ground",
+    "swift-affliction-ii",
+    "acrimony",
+    "pure-brutality",
+    "persistent-ground-i"
+   ],
+   [
+    "Sand of the Dunes",
+    "",
+    "voranas-siege",
+    "uruks-smelting",
+    "eroding-sands",
+    "rigwalds-ferocity",
+    "prolonged-duration-ii"
+   ],
+   [
+    "Sandblast",
+    "",
+    "zerphis-infamy",
+    "stun-ii",
+    "expanse",
+    "rageforged-ii",
+    "heavy-swing"
+   ],
+   [
+    "Shock and Awe",
+    "",
+    "dominus-grasp",
+    "hyrris-draw",
+    "retreat-iii",
+    "blazing-critical",
+    "glorious-carnage"
+   ],
+   [
+    "Herald of Ash",
+    "",
+    "elemental-armament-ii",
+    "combustion",
+    "magnified-area-ii",
+    "fire-exposure",
+    "fire-mastery"
+   ],
+   [
+    "Eviscerate",
+    "",
+    "ataluis-bloodletting",
+    "close-combat-ii",
+    "momentum",
+    "rakiatas-flow",
+    "heavy-swing"
+   ],
+   [
+    "Berserk",
+    "",
+    "uhtreds-exodus"
+   ],
+   [
+    "Shroud",
+    "",
+    "uhtreds-rite",
+    "deatheater",
+    "rapid-attacks-ii",
+    "efficiency-ii",
+    "rage-iii"
+   ],
+   [
+    "Overwhelming Presence",
+    "",
+    "her-declaration",
+    "diallas-desire",
+    "cool-headed",
+    "clarity-i"
+   ],
+   [
+    "Infernal Cry",
+    "",
+    "echoing-cry",
+    "raging-cry",
+    "infernal-empowerment",
+    "lifetap",
+    "cooldown-recovery-ii"
+   ],
+   [
+    "Engage",
+    "",
+    "rapid-attacks-ii",
+    "relentless-stun",
+    "ancestral-call-ii",
+    "reprieve",
+    "rage-iii"
+   ]
+  ]
+ },
+ "spark-comet-endgame": {
+  "Budget Endgame": [
+   [
+    "Sigil of Power",
+    "",
+    "prolonged-duration-ii",
+    "magnified-area-ii"
+   ],
+   [
+    "Spark",
+    "",
+    "shifting-rapid-casting",
+    "controlled-destruction",
+    "considered-casting",
+    "vilentas-propulsion",
+    "ice-bite-ii"
+   ],
+   [
+    "Mana Tempest",
+    "",
+    "shifting-rapid-casting",
+    "cooldown-recovery-ii",
+    "reprieve",
+    "efficiency-ii",
+    "morganas-tempest"
+   ],
+   [
+    "Elemental Weakness",
+    "",
+    "focused-curse",
+    "expanse",
+    "heightened-curse",
+    "cursed-ground",
+    "efficiency-ii"
+   ],
+   [
+    "Orb of Storms",
+    "",
+    "unleash-2",
+    "overabundance-ii",
+    "considered-casting",
+    "arcane-surge",
+    "innervate"
+   ],
+   [
+    "Mana Remnants",
+    "",
+    "abundant-remnants-ii",
+    "harmonic-remnants-ii",
+    "remnant-potency",
+    "atmospheric-mana"
+   ],
+   [
+    "Frost Bomb",
+    "",
+    "shifting-rapid-casting",
+    "potent-exposure",
+    "cooldown-recovery-ii",
+    "abundant-remnants-ii"
+   ],
+   [
+    "Convalescence",
+    "",
+    "prolonged-duration-ii",
+    "cooldown-recovery-ii"
+   ],
+   [
+    "Firestorm",
+    "",
+    "shifting-rapid-casting",
+    "controlled-destruction",
+    "rising-tempest",
+    "fire-mastery",
+    "considered-casting"
+   ],
+   [
+    "Cast on Elemental Ailment",
+    "",
+    "snap",
+    "comet",
+    "elemental-focus",
+    "uhtreds-augury",
+    "spell-cascade"
+   ],
+   [
+    "Sigil of Power",
+    ""
+   ],
+   [
+    "Heart of Ice",
+    "",
+    "cold-mastery",
+    "cool-headed"
+   ]
+  ],
+  "High Investment": [
+   [
+    "Convalescence",
+    "",
+    "prolonged-duration-ii",
+    "cooldown-recovery-ii",
+    "second-wind-ii"
+   ],
+   [
+    "Mana Tempest",
+    "",
+    "shifting-rapid-casting",
+    "cooldown-recovery-ii",
+    "reprieve",
+    "efficiency-ii",
+    "morganas-tempest"
+   ],
+   [
+    "Elemental Weakness",
+    "",
+    "focused-curse",
+    "magnified-area-ii",
+    "heightened-curse",
+    "cursed-ground",
+    "burning-inscription"
+   ],
+   [
+    "Cast on Elemental Ailment",
+    "",
+    "snap",
+    "comet",
+    "elemental-focus",
+    "spell-cascade",
+    "uhtreds-augury"
+   ],
+   [
+    "Frost Bomb",
+    "",
+    "shifting-rapid-casting",
+    "potent-exposure",
+    "cooldown-recovery-ii",
+    "abundant-remnants-ii"
+   ],
+   [
+    "Orb of Storms",
+    "",
+    "unleash-2",
+    "overabundance-ii",
+    "considered-casting",
+    "arcane-surge",
+    "innervate"
+   ],
+   [
+    "Mana Remnants",
+    "",
+    "abundant-remnants-ii",
+    "harmonic-remnants-ii",
+    "remnant-potency",
+    "atmospheric-mana",
+    "diallas-desire"
+   ],
+   [
+    "Spark",
+    "",
+    "shifting-rapid-casting",
+    "considered-casting",
+    "vilentas-propulsion",
+    "rising-tempest",
+    "ice-bite-ii"
+   ],
+   [
+    "Firestorm",
+    "",
+    "shifting-rapid-casting",
+    "controlled-destruction",
+    "rising-tempest",
+    "fire-mastery",
+    "considered-casting"
+   ]
+  ]
+ }
+}

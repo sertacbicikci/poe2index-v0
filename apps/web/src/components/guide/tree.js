@@ -2,7 +2,7 @@ import examples from "./allocations.json";
 import cycloneTrace from "./cyclone-46-65.json";
 
 // The trace records visible line colours, not pathing order or hidden set 2 nodes.
-export async function mountTree(panel, kind, ascendancy, signal, buildId, level) {
+export async function mountTree(panel, kind, ascendancy, signal, buildId, level, traced = false) {
   const root = "/guides/tree/";
   const get = async (name) => {
     const res = await fetch(root + name + ".json", { signal });
@@ -18,7 +18,6 @@ export async function mountTree(panel, kind, ascendancy, signal, buildId, level)
     ].map(get),
   );
   const [start] = routes[kind];
-  const traced = buildId === "ronarray-cyclone-master-at-arms";
   const { gold, red, blue } = cycloneTrace;
   const estimatedBonus = [7,13,20,29,34,40,45,50,54,59,62,65].filter(x => x <= level).length * 2;
   const R = traced ? [...gold, ...red, ...blue] : examples[buildId].slice(0, level + estimatedBonus);

@@ -8,8 +8,13 @@ import { BuildCost } from "../prices";
 import { SaveBuild } from "../saved-builds";
 import positions from "./positions.json";
 import planners from "./planner-tabs.json";
+import { byLevel, exampleAt, guideUrl } from "./variant";
+import sourceSkills from "./source-skills.json";
 import gems from "./gems.json";
 
+type Variant = {label:string; example:number | null; level:number; tip?:string; sourceId?:string};
+type Plan = {initial?:number; route:number[][]; variants:Variant[]; note:string};
+const snapshots: Record<string, Record<string, string[][]>> = sourceSkills;
 export type Stage = {
   treeLevel?: number;
   label: string;
@@ -155,7 +160,7 @@ function Gear(props: Props) {
     gear[2] = right ? [right, right.replaceAll("_", " "), note] : null;
   }
   const runes = sockets(stage, build, set);
-  const [slug, title, desc] = gear[index]!;
+  const [slug, title, desc] = gear[index] ?? gear.find(item => item != null)!;
   return (
     <section id="equipment" className="pcard">
       <h2>
@@ -171,7 +176,7 @@ function Gear(props: Props) {
                 aria-pressed={set === n}
                 onClick={() => {
                   pick(n);
-                  setIndex(sets[n]![0] || n === 1 ? 0 : 2);
+                  setIndex(n === 1 ? (stage.unarmed ? 7 : 0) : sets[n]![0] ? 0 : 2);
                 }}
               >
                 Set {n}
@@ -270,8 +275,16 @@ function Gear(props: Props) {
 const thresholds = [
   1, 3, 6, 10, 14, 18, 22, 26, 31, 36, 41, 46, 52, 58, 64, 66, 72, 78, 84, 90,
 ];
-function Skills({ stage, open, build }: Props) {
-  const range = stage.label.match(/^Lv. (\d+)–(\d+)/);
+const normal = (s:string) => s.toLowerCase().replace(/[^a-z0-9]/g, "");
+const gemKeys = new Map(Object.entries(gemList).map(([id,v])=>[normal(v[0]!),id]));
+function gemKey(name:string) {
+  return gemKeys.get(normal(name)) ?? name;
+}
+function gemName(name:string) {
+  return gemList[name]?.[0] ?? name.split("-").map(w=>/^i{1,3}$/.test(w)?w.toUpperCase():w.charAt(0).toUpperCase()+w.slice(1)).join(" ");
+}
+function Skills({ stage, open, build, rows, label }: Props & {rows:string[][] | undefined; label:string}) {
+  const range = rows ? label.match(/lvl (\d+)-(\d+)/i) : stage.label.match(/^Lv. (\d+)–(\d+)/);
   const targets: Record<string, number> =
     build.id === "sandblast-master-at-arms" && stage.label === "Endgame"
       ? {
@@ -312,13 +325,14 @@ function Skills({ stage, open, build }: Props) {
   return (
     <section className="pcard" id="skills">
       <h2>
-        Skills &amp; gems <small>Suggested links</small>
+        Skills &amp; gems <small>{rows ? "Guide links" : "Example links"}</small>
       </h2>
-      {stage.skills.map(([key, ...linked], i) => {
-        const id = key!,
-          [title, , level] = gemList[id]!;
-        const role =
-          build.id === "sandblast-master-at-arms"
+      {(rows ?? stage.skills).map((row, i) => {
+        const id = rows ? gemKey(row[0]!) : row[0]!;
+        const linked = rows ? row.slice(2).map(gemKey) : row.slice(1);
+        const title = gemName(id), level = gemList[id]?.[2];
+        const role = rows && row[1] ? row[1] :
+          rows && !build.id.includes("cyclone") ? "" : build.id === "sandblast-master-at-arms"
             ? id === "Shroud"
               ? "Set 1"
               : id === "Engage"
@@ -348,8 +362,8 @@ function Skills({ stage, open, build }: Props) {
           );
         const fixed = id === "Shroud" && build.id.includes("daggers");
         return (
-          <div key={id} className={linked.length > 3 ? "pgroup" : "pgroup few"}>
-            <button
+          <div key={id + i} className={linked.length > 3 ? "pgroup" : "pgroup few"}>
+            {gemList[id] ? <button
               className="mainSkill"
               onClick={() => detail(id, "Skill gem · " + role)}
             >
@@ -357,7 +371,7 @@ function Skills({ stage, open, build }: Props) {
               <span>{title}</span>
               <small>{role}</small>
               <Icon id={id} />
-            </button>
+            </button> : <div className="mainSkill"><span>{title}</span><small>{role}</small></div>}
             {min > 0 && id !== "Demon_Form" && (
               <details className="ranks">
                 <summary>
@@ -372,7 +386,7 @@ function Skills({ stage, open, build }: Props) {
                             steps[0]!.rank +
                             (steps.length > 1 ? " → " + steps.at(-1)!.rank : "")
                           : "Gem progression"}{" "}
-                  · {stage.label}
+                  · {label}
                 </summary>
                 <p>
                   Minimum character level → gem rank. Upgrade when you have the
@@ -390,9 +404,9 @@ function Skills({ stage, open, build }: Props) {
             )}
             {linked.length > 0 && (
               <div className="slots">
-                {linked.map((k) => (
+                {linked.map((k,j) => gemList[k] ? (
                   <button
-                    key={k}
+                    key={k+j}
                     onClick={() =>
                       detail(
                         k,
@@ -403,13 +417,13 @@ function Skills({ stage, open, build }: Props) {
                     <Icon id={k} />
                     {gemList[k]![0]}
                   </button>
-                ))}
+                ) : <span className="sourceGem" key={k+j}>{gemName(k)}</span>)}
               </div>
             )}
           </div>
         );
       })}
-      {stage.advice && (
+      {!rows && stage.advice && (
         <div className="guideTip">
           <b>PoE2Index tips</b>
           {stage.advice.map((t) => (
@@ -420,13 +434,8 @@ function Skills({ stage, open, build }: Props) {
     </section>
   );
 }
-function Tree({build, step, author, level}: {level: number; build: BuildDefinition; step: number; author: string}) {
-  const plan = planners[build.id as keyof typeof planners];
-  const [choice, choose] = useState<number | null>(null);
-  const leveling = build.id === "ronarray-cyclone-master-at-arms" && level <= 65;
-  const index = choice ?? (leveling ? (level < 23 ? 0 : level < 46 ? 1 : 2) : plan.defaults[step] ?? 0);
-  const tab = plan.tabs[index];
-  const cyclone = build.id === "ronarray-cyclone-master-at-arms";
+function Tree({build, author, level, tab, href}: {level: number; build: BuildDefinition; tab: string; author: string; href: string}) {
+  const cyclone = build.id === "ronarray-cyclone-master-at-arms" && tab === "Lvl 46-65";
   const ref = useRef<HTMLDivElement>(null);
   const [state, set] = useState("idle");
   useEffect(() => {
@@ -446,7 +455,7 @@ function Tree({build, step, author, level}: {level: number; build: BuildDefiniti
               build.ascendancy,
               ctrl.signal,
               build.id,
-              level,
+              level, cyclone,
             ),
           )
           .then((stop) => {
@@ -469,16 +478,16 @@ function Tree({build, step, author, level}: {level: number; build: BuildDefiniti
       observer.disconnect();
       cleanup?.();
     };
-  }, [build.class, build.ascendancy, build.id, level]);
+  }, [build.class, build.ascendancy, build.id, level, cyclone]);
   return (
     <section id="passive-tree">
       <h2>
         Passive tree <small>{author}</small>
-        <External href={build.sourceUrl.split("#")[0] + "#:~:text=Passive%20Tree"}>Author’s planner</External>
+        <External href={href + "#:~:text=Passive%20Tree"}>Author’s planner</External>
       </h2>
       <div className="treeStages" style={{padding:"0 0 10px"}}>
         <strong style={{marginLeft:0}}>
-          {cyclone ? "Cyclone · Lv. 46–65 reference" : "PoE2Index example · Lv. " + level}
+          {cyclone ? "Cyclone · Lv. 46–65 reference" : tab + " · PoE2Index example · Lv. " + level}
         </strong>
         {cyclone && <>
           <span style={{color:"#ff879b"}}>● Set 1 · Damage</span>
@@ -525,23 +534,9 @@ function Tree({build, step, author, level}: {level: number; build: BuildDefiniti
           </div>
         </div>
       </div>
-      <div className="pcard" style={{padding:16,marginTop:14}}>
-        <div className="treeStages" style={{paddingTop:0}}>
-          <label>Author’s planner variant
-            <select value={index} onChange={e=>choose(Number(e.target.value))}>
-              {plan.tabs.map((name,i)=><option key={name} value={i}>{name}</option>)}
-            </select>
-          </label>
-          <External href={build.sourceUrl.split("#")[0] + "#:~:text=Passive%20Tree"}>Open {author}’s guide</External>
-        </div>
-        <p aria-live="polite" style={{marginTop:12}}>Select <b>{tab}</b> under Passive Tree in the guide.</p>
-        <p className="treeHint">{plan.note}</p>
-        {cyclone && tab === "Lvl 46-65" &&
-          <div className="treeStages" style={{paddingTop:0}} aria-label="Allocated points by set">
-            <b>Main 37</b><b style={{color:"#ff9494"}}>Set 1 · 16</b><b>Set 2 · 30</b><b style={{color:"#8fcaff"}}>Set 3 · 16</b>
-          </div>}
-        {cyclone && index >= 2 && <p style={{marginTop:12}}>Use Cyclone in Set 1 and Greentusk, Engage and Gladiator’s Prowess in Set 3.</p>}
-      </div>
+      {cyclone && <div className="treeStages" aria-label="Allocated points by set">
+        <b>Main 37</b><b style={{color:"#ff9494"}}>Set 1 · 16</b><b>Set 2 · 30</b><b style={{color:"#8fcaff"}}>Set 3 · 16</b>
+      </div>}
     </section>
   );
 }
@@ -554,15 +549,21 @@ export function BuildGuide({
 }) {
   const [name, author] = cardDetails[build.id] ?? [build.name, "Mobalytics"];
   const kind = build.class.toLowerCase();
-  const [step, setStep] = useState(0),
-    [alternate, switchTo] = useState(false);
+  const plan: Plan = planners[build.id as keyof typeof planners];
+  const { variants } = plan;
+  const minLevel = plan.route[0]![0]!;
+  const [step, setStep] = useState<number>(plan.initial ?? byLevel(plan, minLevel));
+  const current = variants[step]!;
+  const [level, setLevel] = useState(current.level);
+  const [alternate, switchTo] = useState(false);
   const [detail, show] = useState<Info | null>(null);
   const modal = useRef<HTMLDialogElement>(null);
-  const active = stages[step],
-    stage = alternate && active?.alternative ? active.alternative : active;
-  const minLevel = (stages[0]?.treeLevel ?? 1) >= 65 ? 65 : 1;
-  const [level, setLevel] = useState(stages[0]?.treeLevel ?? 1);
-  function select(index: number, value = stages[index]?.treeLevel ?? 1) {
+  const example = exampleAt(build.id, current, level);
+  const active = example == null ? undefined : stages[example];
+  const stage = alternate && active?.alternative ? active.alternative : active;
+  const href = guideUrl(build.sourceUrl, current.sourceId);
+  const rows = snapshots[build.id]?.[current.label];
+  function select(index: number, value = variants[index]!.level) {
     setLevel(value);
     setStep(index);
     switchTo(false);
@@ -600,7 +601,7 @@ export function BuildGuide({
         </Link>
         <span>/</span>
         {build.class}
-        <External href={build.sourceUrl}>{author}</External>
+        <External href={href}>{author}</External>
       </div>
       <div className="ptitle" id="overview">
         <div>
@@ -617,18 +618,17 @@ export function BuildGuide({
         />
         <SaveBuild build={build} />
       </div>
-      {stage && (
-        <>
+      <>
           <div id="stageBar">
             <span>Build stage</span>
-            <div>
+            {stage && <div>
               <a href="#equipment">Equipment</a>
               <a href="#skills">Skills &amp; gems</a>
               <a href="#passive-tree">Passive tree</a>
-            </div>
+            </div>}
           </div>
           <div id="stages" role="group" aria-label="Build stage">
-            {stages.map((s, i) => (
+            {variants.map((s, i) => (
               <button
                 key={s.label}
                 aria-pressed={i === step}
@@ -640,12 +640,18 @@ export function BuildGuide({
               </button>
             ))}
           </div>
+          <div className="variantSummary" aria-live="polite">
+            <b>{current.label}</b>
+            <External href={href}>{current.sourceId ? "Open variant" : "Choose this tab in the guide"}</External>
+          </div>
+          {current.tip && <p className="treeHint">{current.tip}</p>}
+          {stage && <>
           <div className="guidebox">
             <div className="lead">
               <Icon id={stage.skills[0]![0] + "-skill"} />
               <div aria-live="polite">
-                <strong>{stage.title}</strong>
-                <p>{stage.tip}</p>
+                <strong>{current.tip ? "Example equipment" : stage.title}</strong>
+                <p>{current.tip ? "Based on " + stage.label + " gear. See the guide for exact items." : stage.tip}</p>
               </div>
               {active?.alternative && (
                 <div className="switch">
@@ -653,34 +659,36 @@ export function BuildGuide({
                     aria-pressed={!alternate}
                     onClick={() => switchTo(false)}
                   >
-                    Cyclone
+                    Cyclone gear
                   </button>
                   <button
                     aria-pressed={alternate}
                     onClick={() => switchTo(true)}
                   >
-                    Charged Slash
+                    Charged Slash gear
                   </button>
                 </div>
               )}
             </div>
-            <details>
+            {!current.tip && <details>
               <summary>{author}’s notes · Summary</summary>
               <p>{stage.note}</p>
-              <External href={build.sourceUrl}>
+              <External href={href}>
                 Read the original guide
               </External>
-            </details>
+            </details>}
           </div>
           <div className="pcolumns">
             <Gear
-              key={"gear" + step + String(alternate)}
+              key={"gear" + step + "-" + example + String(alternate)}
               stage={stage}
               open={open}
               build={build}
             />
             <Skills
-              key={"skills" + step + String(alternate)}
+              key={"skills" + step + "-" + example + String(alternate)}
+              rows={rows}
+              label={current.label}
               build={build}
               stage={stage}
               open={open}
@@ -696,49 +704,34 @@ export function BuildGuide({
               </Link>
             )}
           </div>
+          </>}
         </>
-      )}
       <div className="treeStages">
         <label>Character level
           <select value={level} onChange={e=>{
             const value = Number(e.target.value);
-            if (build.id === "ronarray-cyclone-master-at-arms" && value > 65) {
-              select(5, value);
-              return;
-            }
-            const next = stages.findIndex(s => (s.treeLevel ?? 100) >= value);
-            select(next < 0 ? stages.length - 1 : next, value);
+            const next = byLevel(plan,value);
+            select(next,value);
           }}>
             {Array.from({length:101-minLevel},(_,i)=><option key={i} value={minLevel+i}>{minLevel+i}</option>)}
           </select>
         </label>
         <label>Build stage
           <select value={step} onChange={e=>select(Number(e.target.value))}>
-            {stages.map((s,i)=><option key={i} value={i}>{s.label}</option>)}
+            {variants.map((s,i)=><option key={s.label} value={i}>{s.label}</option>)}
           </select>
         </label>
       </div>
-      <Tree key={level} level={level} build={build} step={step} author={author} />
-
-
+      <p className="treeHint">Level suggests a stage. Select swaps and investment variants manually. {plan.note}</p>
+      {stage && <Tree key={step+"-"+level} level={level} build={build} tab={current.label} href={href} author={author} />}
       <div className="pnotes">
         <details>
           <summary>All stages · {name}</summary>
-          {stages.map((v, i) => (
+          {variants.map((v, i) => (
             <p key={v.label}>
-              <a
-                href="#stageBar"
-                onClick={() => {
-                  select(i);
-                }}
-              >
-                {v.label} · {v.title}
-              </a>
+              <a href="#stageBar" onClick={() => select(i)}>{v.label}</a>
               <br />
-              {v.tip}{" "}
-              <strong>
-                {v.skills.map((row) => gemList[row[0]!]![0]).join(" · ")}
-              </strong>
+              {v.tip ?? stages[v.example ?? -1]?.tip}
             </p>
           ))}
         </details>

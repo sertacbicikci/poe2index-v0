@@ -976,3 +976,36 @@
  .poe-guide .treeStages label:first-child{width:100%}
  .poe-guide .treeStages select{max-width:55vw}
 }
+
+.poe-guide #stages[role="group"] {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(min(135px,100%),1fr));
+  gap:1px;
+  background:#303138;
+}
+.poe-guide #stages[role="group"] button {
+  background:#141519;
+  padding:10px 8px;
+  border:0;
+  line-height:1.35;
+  overflow-wrap:anywhere;
+}
+.poe-guide #stages[role="group"] button[aria-pressed="true"] {background:#2b241b}
+.poe-guide .variantSummary {
+  display:flex;
+  align-items:center;
+  flex-wrap:wrap;
+  justify-content:space-between;
+  gap:8px;
+  margin:16px 0 8px;
+  font-size:14px;
+  color:#efc484;
+}
+.poe-guide .sourceGem {font-size:12px;line-height:1.4;color:#c5c8cf;text-align:center;align-self:center}
+.poe-guide .slots > * {overflow-wrap:anywhere;min-width:0}
+.poe-guide .treeStages label {max-width:100%}
+.poe-guide .treeStages select {max-width:100%}
+@media(max-width:600px){
+  .poe-guide .treeStages label {display:flex;align-items:center;justify-content:space-between;width:100%}
+  .poe-guide .treeStages select {max-width:60%;min-width:0}
+}
